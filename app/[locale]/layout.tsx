@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { brandMetadata } from "@/lib/brand-metadata";
 import { notFound } from "next/navigation";
 import { isImplementedLocale } from "@/lib/i18n";
 import "../globals.css";
 
 export const metadata: Metadata = {
+  ...brandMetadata,
   metadataBase: new URL("https://fixworld.app"),
   title: {
     default: "FIX WORLD™ — Evidence-based troubleshooting",
@@ -17,5 +19,5 @@ export const metadata: Metadata = {
 export default async function LocaleLayout({ children, params }: Readonly<{ children: React.ReactNode; params: Promise<{ locale: string }> }>) {
   const { locale } = await params;
   if (!isImplementedLocale(locale)) notFound();
-  return <html lang={locale}><head><link rel="icon" href="data:," /></head><body>{children}</body></html>;
+  return <html lang={locale}><body>{children}</body></html>;
 }

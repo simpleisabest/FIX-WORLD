@@ -9,3 +9,7 @@ Monitor coverage, crawl errors, valid impressions, resolution quality, citation 
 ## Growth architecture
 
 Discovery spans SEO, AEO, GEO, AI Search, Google, Bing/IndexNow, and explicitly governed AI crawlers. Distribution uses contextual internal linking, FIX SHARE™ links, referral parameters, earned backlinks, localized OG share cards, QR, community participation, and technician sharing. Measure organic, direct, referral, and social traffic by safe-resolution quality—not raw visits. Retention centers on useful updates and the UNSOLVED LOOP™ return flow, with consent and easy opt-out.
+
+## Official favicon
+
+The approved 721×721 PNG `fix-world-favicon.png` remains unchanged; an identical source copy is preserved at `public/brand/fix-world-favicon-original.png`. Proportional Lanczos downscaling produces 16, 32, 48, 180, 192, and 512px PNGs in a source-fingerprinted directory under `public/brand/`. No symbol, color, text, or background changes are applied. `app/favicon.ico` contains 16/32/48px frames and uses Next.js file-based favicon metadata. Shared typed metadata connects sized PNG icons, the 180px Apple Touch Icon, and a minimal icon-only Web Manifest. Fingerprinted static paths provide normal asset versioning; no service worker, installation flow, or other PWA behavior is added. Existing logo, layout, translations, canonical/OG/title/description, and preview indexing policy are unchanged.

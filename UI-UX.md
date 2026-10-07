@@ -13,3 +13,7 @@ The homepage follows Header → Hero → What's wrong? → Main Search → Quick
 ## Official logo placement
 
 Header top-left and footer left use the same approved complete horizontal logo, linking to `/`. The 3:1 aspect ratio and tagline are preserved; mobile header actions wrap below the full logo. Desktop navigation appears from 1100px to avoid crowding the brand. The footer logo sits on a white panel without modifying the image. All other homepage sections and behavior are retained.
+
+## Official favicon
+
+The approved 721×721 PNG `fix-world-favicon.png` remains unchanged; an identical source copy is preserved at `public/brand/fix-world-favicon-original.png`. Proportional Lanczos downscaling produces 16, 32, 48, 180, 192, and 512px PNGs in a source-fingerprinted directory under `public/brand/`. No symbol, color, text, or background changes are applied. `app/favicon.ico` contains 16/32/48px frames and uses Next.js file-based favicon metadata. Shared typed metadata connects sized PNG icons, the 180px Apple Touch Icon, and a minimal icon-only Web Manifest. Fingerprinted static paths provide normal asset versioning; no service worker, installation flow, or other PWA behavior is added. Existing logo, layout, translations, canonical/OG/title/description, and preview indexing policy are unchanged.
