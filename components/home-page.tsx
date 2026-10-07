@@ -71,7 +71,7 @@ export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; m
             {t.nav.map((item, index) => <a href={index === 0 ? "#top" : `#${["", "diagnose", "solutions", "categories", "safety", "community"][index]}`} key={item}>{item}</a>)}
           </nav>
           <div className="header__actions">
-            <LanguageSelector locale={locale} label={t.language} />
+            <LanguageSelector locale={locale} label={t.language} universal={t.universal} sourceTitle={t.title} />
             <button ref={menuRef} className="menu-button" type="button" aria-expanded={menuOpen} aria-controls="mobile-navigation" aria-label={menuOpen ? t.closeMenu : t.openMenu} onClick={() => setMenuOpen((open) => !open)}>
               {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
             </button>
@@ -171,7 +171,7 @@ export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; m
         <div className="container footer__top">
           <div><Brand compact /><p className="footer__intro">{t.footerIntro}</p><p className="footer__contact">{t.contactLabel}: <a className="footer__contact-link" href={`mailto:${brandConfig.contactEmail}`} aria-label={`${t.contactLabel}: ${brandConfig.contactEmail}`}><bdi dir="ltr">{brandConfig.contactEmail}</bdi></a></p></div>
           <nav className="footer-navigation" aria-label={t.footerNavigation}>
-            <a href="#diagnose">{t.footer[0]}</a><a href="#safety">{t.footer[1]}</a><a href="#method">{t.footer[2]}</a><details id="community-info"><summary>{t.footer[3]}</summary><p>{t.community}</p></details><details id="privacy"><summary>{t.footer[4]}</summary><p>{t.privacy}</p></details><details id="terms"><summary>{t.footer[5]}</summary><p>{t.terms}</p></details><LanguageSelector locale={locale} label={t.language} />
+            <a href="#diagnose">{t.footer[0]}</a><a href="#safety">{t.footer[1]}</a><a href="#method">{t.footer[2]}</a><details id="community-info"><summary>{t.footer[3]}</summary><p>{t.community}</p></details><details id="privacy"><summary>{t.footer[4]}</summary><p>{t.privacy}</p></details><details id="terms"><summary>{t.footer[5]}</summary><p>{t.terms}</p></details><LanguageSelector locale={locale} label={t.language} universal={t.universal} sourceTitle={t.title} />
           </nav>
         </div>
         <div className="container footer__bottom"><p className="footer__legal">© {new Date().getFullYear()} <BrandText text={t.copyright} /></p><p className="footer__runtime"><Cpu aria-hidden="true" size={15} /> {t.runtime}</p></div>

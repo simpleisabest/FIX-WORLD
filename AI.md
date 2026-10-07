@@ -13,3 +13,9 @@ AI is a last-resort assistant for extraction, clustering, translation drafts, qu
 - Redact secrets and PII before inference; apply retention and provider-review requirements before selecting a model.
 
 Cache verified results by normalized task, source versions, locale, and model/prompt version. Deduplicate research. Monitor invocation rate, unsupported claims, citation validity, safety failures, drift, latency, and cost. A kill switch disables AI while approved knowledge remains available.
+
+## Universal Language Layer™ — 2026-10-08
+
+TranslationAdapter is provider independent: official repository → verified cache → ordered open-source/AI/human adapters. AI_TRANSLATED/UNVERIFIED are retained draft statuses and are not served by the verified-cache gate. The default service has no provider or transport. Provider linking requires independent security/cost/source/semantic QA review; this phase performs zero external translation calls.
+
+Current quality checks enforce integrity/identifiers/status and fail closed; they do not certify semantic translation accuracy. Provider-reported verification flags must not replace authoritative provenance and reviewer/quality approval when integration is enabled. High-risk guidance requires trusted official source and safety approval; no draft repair content is rendered by this foundation.

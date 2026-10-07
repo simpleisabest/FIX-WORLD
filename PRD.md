@@ -28,7 +28,7 @@ People cannot reliably map an observed fault to the correct product context, ver
 
 - Safe, accessible, responsive, and understandable under stress.
 - Static/SSR and edge-cache first; graceful degradation without AI.
-- Fifteen synchronized default languages with localized sources where available.
+- Fifteen synchronized Core languages plus Universal Language Layer™ request architecture, with localized sources where available.
 - Privacy minimization, zero-trust input, abuse controls, and measurable provenance.
 - Cost targets and empty-page prohibition from [MASTER.md](MASTER.md).
 
@@ -43,3 +43,7 @@ Measure safe resolution rate, path completion, evidence coverage, citation valid
 ## Authorized frontend language scope
 
 The owner authorized the 15-language global architecture: activate all 15 locale homepages with complete UI dictionaries, current-language selector, Arabic RTL, Russian, reciprocal SEO metadata, and Sitemap. English/Korean design, official assets, white footer/contact, anonymous local search behavior, and frontend-only boundaries remain. No backend, authentication, database, AI, production-domain connection, or fabricated data is introduced.
+
+## Universal Language Layer™ — 2026-10-08
+
+Current owner-authorized scope adds the Universal selector/picker, browser/manual preference signals, detection interfaces, a disconnected translation adapter, versioned cache and invalidation reference, safety/cost gates, and 24/7 RADAR extension ports. Non-Core selection presents a truthful unavailable state while the current Core page remains unchanged. Full language activation, repair-content generation, telemetry collection and provider integration are outside this release.

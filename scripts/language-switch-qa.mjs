@@ -17,7 +17,7 @@ try {
       if (!(await selector.evaluate((element) => element.open))) await selector.locator('summary').click();
       assert.equal(await selector.locator('.language-option').count(),15);
       assert.equal(await selector.locator('[aria-current="page"]').getAttribute('href'), `/${source}`);
-      await selector.locator(`a[href="/${target}"]`).click();
+      await selector.locator(`.language-option[href="/${target}"]`).click();
       await page.waitForURL(`**/${target}`);
       assert.equal(await page.locator('html').getAttribute('lang'), target);
       await page.reload({ waitUntil: 'networkidle' });

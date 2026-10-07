@@ -201,7 +201,7 @@ try {
   // Traverse the complete selector, rather than only inspecting href attributes.
   for (const locale of locales) {
     const selector = page.locator('.header .language-selector'); await selector.locator('summary').click();
-    await selector.locator(`a[href="/${locale}"]`).click(); await page.waitForURL(`**/${locale}`);
+    await selector.locator(`.language-option[href="/${locale}"]`).click(); await page.waitForURL(`**/${locale}`);
     assert.equal(await page.locator('html').getAttribute('lang'), locale);
   }
   const sitemapResponse = await page.request.get(`${baseUrl}/sitemap.xml`); assert.equal(sitemapResponse.status(),200);

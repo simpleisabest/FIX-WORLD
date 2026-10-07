@@ -27,3 +27,7 @@ Start as a modular monolith with explicit module boundaries. Extract services on
 ## Frontend MVP implementation
 
 The frontend uses Next.js 16.4.0 App Router, React 19.3.0, TypeScript 5.9.3, and plain CSS. All 15 language homepages are pre-rendered from one shared component and complete dictionary set; Arabic is RTL. One registry drives routes, selectors, metadata, and Sitemap. The search, upload, category, and diagnosis controls are honest interface previews and collect no data until reviewed backend boundaries exist.
+
+## Universal Language Layer™ — 2026-10-08
+
+`lib/universal/` extends the existing shared language architecture: languages/detection/preference, TranslationService/Adapter/Cache and existing-RADAR extension ports. Requests use canonical content ID + source version/hash + target tag + translation version. The current cache is bounded in-memory with TTL and stale-source invalidation; a future shared cache must implement the same port. No persistent store, service or engine is duplicated. Frontend selected-locale-only payload delivery remains.

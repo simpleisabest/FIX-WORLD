@@ -1,5 +1,6 @@
 """System-font coverage check; run with fontTools and fontconfig installed."""
 import json
+import os
 import subprocess
 from pathlib import Path
 from fontTools.ttLib import TTFont, TTCollection
@@ -34,7 +35,10 @@ def strings(value):
         for child in value.values():
             yield from strings(child)
 
-for locale, dictionary in json.loads(Path('lib/translations.json').read_text()).items():
+data = json.loads(Path('lib/translations.json').read_text())
+if os.environ.get('QA_FONT_CATALOGUE'):
+    data.update({f'catalogue:{key}': value for key, value in json.loads(Path(os.environ['QA_FONT_CATALOGUE']).read_text()).items()})
+for locale, dictionary in data.items():
     missing = {ord(char) for text in strings(dictionary) for char in text if not char.isspace() and ord(char) not in supported}
     assert not missing, f'{locale}: missing glyph codepoints {sorted(missing)}'
 print('Typography coverage PASS: every translated codepoint exists in installed system font cmaps; joining/line-breaking still require rendered visual review.')

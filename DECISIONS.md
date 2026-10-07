@@ -19,3 +19,7 @@ Persistence/search, production hosting/edge, authentication provider, job execut
 ## Accepted global language expansion
 
 - **D-010 (2026-10-08, owner authorized):** Official language architecture expands from 13 to 15 with Arabic (`ar`, RTL) and Russian (`ru`). All 15 locale routes are active. Chinese route identifiers are `zh-CN`/`zh-TW`, with legacy script aliases redirecting to them. One homepage, complete locale dictionaries, and one locale metadata registry are retained. Native-name selectors show current locale and all 15 choices. The global default remains English (`/` → `/en`, x-default `/en`); noindex remains unchanged. RTL uses logical layout and bidi isolation rather than mirrored brand artwork. Rollback restores the prior registry/routes/metadata from Git; no data migration or new service is needed.
+
+## Universal Language Layer™ — 2026-10-08
+
+**D-011 (2026-10-08, owner authorized):** Preserve Core 15 and extend through Universal Language Layer™. Selector-only frontend expansion uses a native dialog and existing React/Next/CSS stack. Local preference does not cause redirects. Default adapters/telemetry are disconnected; memory cache/guards are reference implementations behind replaceable ports. No extra indexed pages, shared DB, paid provider, automatic promotion or production configuration change. Human-reviewed full-locale activation is separate.

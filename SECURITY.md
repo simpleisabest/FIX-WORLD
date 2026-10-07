@@ -18,3 +18,7 @@
 - **Backup/disaster recovery:** encrypted, access-tested backups with defined RPO/RTO and regular restore drills.
 
 Threat modeling covers account takeover, malicious uploads, injection, poisoned sources, unsafe fixes, impersonation, scraping/abuse, privacy leakage, cache poisoning, and compromised maintainers. Production requires independent authorization, secure defaults, incident ownership, and completed security gates.
+
+## Universal Language Layer™ — 2026-10-08
+
+Language tags are length-limited and canonicalized; UI is React text, never raw HTML. Curated canonical source copy alone reaches the capability checker, never troubleshooting text/logs/secrets. Source hashes, target/version, identifiers and evidence/safety status are validated before serving/caching. GREEN UI requires quality verification; YELLOW retains source/evidence; ORANGE/RED additionally require approved safety review and OFFICIAL/VERIFIED status. Authoritative risk and reviewer metadata must come from a trusted source boundary, not browser flags. Current in-memory rate/budget/dedup/pending bounds, automation-check port and disabled-by-default kill switch are reference controls, not distributed bot defenses. Server authorization, durable atomic budget/rate reservations and bot/abuse controls are mandatory before paid integration. No credential or external provider is connected.

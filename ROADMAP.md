@@ -19,3 +19,7 @@ Broader categories/locales, FIX SHARE™, then moderated FIX COMMUNITY™. Add l
 ## Later
 
 Advanced telemetry, graph diagnosis, wider RADAR, and narrowly gated AI fallback. Each capability requires evidence, cost, privacy, safety, and operational readiness reviews.
+
+## Universal Language Layer™ — 2026-10-08
+
+Next Universal milestones: trusted official translations and source/safety provenance; shared durable cache with atomic invalidation; server cost/rate/abuse/bot enforcement; provider/license/privacy review; semantic translation and script/font QA; then opt-in translation activation with Preview/Live acceptance. A language can become Core only after a reviewed demand proposal, human approval, full localization, metadata/hreflang/Sitemap and complete AUTO QA.

@@ -46,7 +46,7 @@ Long-term domains: Home Appliances; Computer & IT; Mobile; Software; Programming
 
 ## Global and economic targets
 
-Default locales: English, Korean, Japanese, Spanish, Portuguese, German, French, Simplified Chinese, Traditional Chinese, Hindi, Indonesian, Italian, Vietnamese, Arabic, and Russian.
+Core locales (15): English, Korean, Japanese, Spanish, Portuguese, German, French, Simplified Chinese, Traditional Chinese, Hindi, Indonesian, Italian, Vietnamese, Arabic, and Russian.
 
 Cost loop: `CREATE ONCE -> VERIFY ONCE -> CACHE -> SERVE MILLIONS -> LEARN -> UPDATE ONLY WHEN NEEDED`.
 
@@ -55,3 +55,7 @@ Maturity targets: static delivery above 90%, cache hit above 95%, known-error DB
 ## Governance
 
 This document is the product-level source of truth. PRD scopes releases; architecture documents implementation constraints; ADRs record irreversible choices. Conflicts require explicit human resolution and documentation updates.
+
+## Universal Language Layer™ — 2026-10-08
+
+Official global architecture is **15 CORE LANGUAGES + UNIVERSAL LANGUAGE LAYER™**. Core dictionaries/routes/QA remain full localization. Additional language requests are accepted through a searchable picker and canonical BCP 47 tags; no extra locale is activated in this phase. Manual choice wins; no automatic redirect, paid provider, backend, DB or AI service is introduced.

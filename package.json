@@ -17,7 +17,9 @@
     "qa:motion": "node scripts/motion-qa.mjs",
     "qa:language-switch": "node scripts/language-switch-qa.mjs",
     "qa:report": "node scripts/qa-report.mjs",
-    "qa:logo": "node scripts/logo-qa.mjs"
+    "qa:logo": "node scripts/logo-qa.mjs",
+    "qa:universal-domain": "node scripts/universal-domain-qa.mjs",
+    "qa:universal": "node scripts/universal-browser-qa.mjs"
   },
   "dependencies": {
     "lucide-react": "1.52.0",

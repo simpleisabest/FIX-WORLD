@@ -17,3 +17,7 @@ The approved 721×721 PNG `fix-world-favicon.png` remains unchanged; an identica
 ## Active global language architecture
 
 All 15 locale pages have localized title/description/Open Graph metadata, exact `lang`, canonical URLs, and reciprocal links to all 15 locales plus `/en` as `x-default`. `/sitemap.xml` uses the same locale registry and absolute alternate URLs. Locale routes remain `noindex, nofollow` under the existing preview policy; Sitemap availability does not grant indexing or connect the production domain. Open Graph regional tags are presentation metadata and do not change the approved route identifiers.
+
+## Universal Language Layer™ — 2026-10-08
+
+Universal requests create no language routes or bulk pages. On-demand content defaults to noindex and is excluded from hreflang/Sitemap until full-locale promotion, human approval, full localization and local/live QA. Core 15 retains existing metadata/alternates/Sitemap and preview noindex policy; eligibility for future Core indexing is not permission to enable indexing now.

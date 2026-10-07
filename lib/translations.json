@@ -115,7 +115,19 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "language": "Language",
-    "seoDescription": "Identify device, software, and system problems with safer, evidence-based troubleshooting paths."
+    "seoDescription": "Identify device, software, and system problems with safer, evidence-based troubleshooting paths.",
+    "universal": {
+      "more": "More languages",
+      "title": "View in another language",
+      "search": "Search by language name or code",
+      "close": "Close",
+      "unavailable": "Translation is not available for this language yet. This page stays in its current language.",
+      "preference": "Saved language preference",
+      "suggestion": "Suggested browser language",
+      "helper": "Choose a language; nothing is sent to a translation provider.",
+      "useCode": "Use language code",
+      "invalidCode": "Enter a valid language code, such as th or he."
+    }
   },
   "ko": {
     "nav": [
@@ -233,7 +245,19 @@
     "openMenu": "메뉴 열기",
     "closeMenu": "메뉴 닫기",
     "language": "언어",
-    "seoDescription": "기기, 소프트웨어, 시스템 문제를 식별하고 근거 기반의 안전한 해결 경로를 확인하세요."
+    "seoDescription": "기기, 소프트웨어, 시스템 문제를 식별하고 근거 기반의 안전한 해결 경로를 확인하세요.",
+    "universal": {
+      "more": "더 많은 언어",
+      "title": "다른 언어로 보기",
+      "search": "언어명 또는 코드로 검색",
+      "close": "닫기",
+      "unavailable": "이 언어의 번역은 아직 제공되지 않습니다. 페이지는 현재 언어로 유지됩니다.",
+      "preference": "저장된 언어 설정",
+      "suggestion": "브라우저 언어 제안",
+      "helper": "언어를 선택하세요. 번역 서비스로 전송되는 정보는 없습니다.",
+      "useCode": "언어 코드 사용",
+      "invalidCode": "th 또는 he와 같은 유효한 언어 코드를 입력하세요."
+    }
   },
   "ja": {
     "eyebrow": "根拠に基づく問題解決",
@@ -351,7 +375,19 @@
       "プライバシー",
       "利用規約",
       "言語"
-    ]
+    ],
+    "universal": {
+      "more": "その他の言語",
+      "title": "別の言語で表示",
+      "search": "言語名またはコードで検索",
+      "close": "閉じる",
+      "unavailable": "この言語の翻訳はまだ利用できません。ページは現在の言語のままです。",
+      "preference": "保存された言語設定",
+      "suggestion": "ブラウザーの言語候補",
+      "helper": "言語を選択してください。翻訳サービスには何も送信されません。",
+      "useCode": "言語コードを使用",
+      "invalidCode": "thやheなどの有効な言語コードを入力してください。"
+    }
   },
   "es": {
     "eyebrow": "Resolución de problemas basada en evidencias",
@@ -469,7 +505,19 @@
       "Privacidad",
       "Condiciones",
       "Idioma"
-    ]
+    ],
+    "universal": {
+      "more": "Más idiomas",
+      "title": "Ver en otro idioma",
+      "search": "Buscar por nombre o código de idioma",
+      "close": "Cerrar",
+      "unavailable": "La traducción a este idioma aún no está disponible. La página mantiene su idioma actual.",
+      "preference": "Preferencia de idioma guardada",
+      "suggestion": "Idioma sugerido por el navegador",
+      "helper": "Elige un idioma; no se envía nada a un proveedor de traducción.",
+      "useCode": "Usar código de idioma",
+      "invalidCode": "Introduce un código de idioma válido, como th o he."
+    }
   },
   "pt": {
     "eyebrow": "Resolução de problemas baseada em evidências",
@@ -587,7 +635,19 @@
       "Privacidade",
       "Termos",
       "Idioma"
-    ]
+    ],
+    "universal": {
+      "more": "Mais idiomas",
+      "title": "Ver em outro idioma",
+      "search": "Pesquisar por nome ou código do idioma",
+      "close": "Fechar",
+      "unavailable": "A tradução para este idioma ainda não está disponível. A página mantém o idioma atual.",
+      "preference": "Preferência de idioma salva",
+      "suggestion": "Idioma sugerido pelo navegador",
+      "helper": "Escolha um idioma; nada é enviado a um serviço de tradução.",
+      "useCode": "Usar código do idioma",
+      "invalidCode": "Insira um código de idioma válido, como th ou he."
+    }
   },
   "de": {
     "eyebrow": "Evidenzbasierte Fehlerbehebung",
@@ -705,7 +765,19 @@
       "Datenschutz",
       "Nutzungsbedingungen",
       "Sprache"
-    ]
+    ],
+    "universal": {
+      "more": "Weitere Sprachen",
+      "title": "In einer anderen Sprache anzeigen",
+      "search": "Nach Sprachname oder Sprachcode suchen",
+      "close": "Schließen",
+      "unavailable": "Eine Übersetzung in diese Sprache ist noch nicht verfügbar. Die Seite bleibt in der aktuellen Sprache.",
+      "preference": "Gespeicherte Spracheinstellung",
+      "suggestion": "Vom Browser vorgeschlagene Sprache",
+      "helper": "Wähle eine Sprache; es werden keine Daten an einen Übersetzungsdienst gesendet.",
+      "useCode": "Sprachcode verwenden",
+      "invalidCode": "Gib einen gültigen Sprachcode wie th oder he ein."
+    }
   },
   "fr": {
     "eyebrow": "Dépannage fondé sur des preuves",
@@ -823,7 +895,19 @@
       "Confidentialité",
       "Conditions",
       "Langue"
-    ]
+    ],
+    "universal": {
+      "more": "Autres langues",
+      "title": "Voir dans une autre langue",
+      "search": "Rechercher par nom ou code de langue",
+      "close": "Fermer",
+      "unavailable": "La traduction dans cette langue n’est pas encore disponible. La page conserve sa langue actuelle.",
+      "preference": "Préférence de langue enregistrée",
+      "suggestion": "Langue suggérée par le navigateur",
+      "helper": "Choisissez une langue ; rien n’est envoyé à un service de traduction.",
+      "useCode": "Utiliser le code de langue",
+      "invalidCode": "Saisissez un code de langue valide, comme th ou he."
+    }
   },
   "zh-CN": {
     "eyebrow": "基于证据的故障排查",
@@ -941,7 +1025,19 @@
       "隐私",
       "条款",
       "语言"
-    ]
+    ],
+    "universal": {
+      "more": "更多语言",
+      "title": "以其他语言查看",
+      "search": "按语言名称或代码搜索",
+      "close": "关闭",
+      "unavailable": "暂不提供此语言的翻译。页面保持当前语言。",
+      "preference": "已保存的语言偏好",
+      "suggestion": "浏览器建议语言",
+      "helper": "请选择语言；不会向翻译服务发送任何信息。",
+      "useCode": "使用语言代码",
+      "invalidCode": "请输入有效的语言代码，如 th 或 he。"
+    }
   },
   "zh-TW": {
     "eyebrow": "以證據為本的故障排查",
@@ -1059,7 +1155,19 @@
       "隱私",
       "條款",
       "語言"
-    ]
+    ],
+    "universal": {
+      "more": "更多語言",
+      "title": "以其他語言檢視",
+      "search": "依語言名稱或代碼搜尋",
+      "close": "關閉",
+      "unavailable": "暫不提供此語言的翻譯。頁面維持目前語言。",
+      "preference": "已儲存的語言偏好",
+      "suggestion": "瀏覽器建議語言",
+      "helper": "請選擇語言；不會向翻譯服務傳送任何資訊。",
+      "useCode": "使用語言代碼",
+      "invalidCode": "請輸入有效的語言代碼，例如 th 或 he。"
+    }
   },
   "hi": {
     "eyebrow": "साक्ष्य आधारित समस्या समाधान",
@@ -1177,7 +1285,19 @@
       "गोपनीयता",
       "शर्तें",
       "भाषा"
-    ]
+    ],
+    "universal": {
+      "more": "और भाषाएँ",
+      "title": "दूसरी भाषा में देखें",
+      "search": "भाषा के नाम या कोड से खोजें",
+      "close": "बंद करें",
+      "unavailable": "इस भाषा में अनुवाद अभी उपलब्ध नहीं है। पृष्ठ वर्तमान भाषा में रहेगा।",
+      "preference": "सहेजी गई भाषा की पसंद",
+      "suggestion": "ब्राउज़र द्वारा सुझाई गई भाषा",
+      "helper": "भाषा चुनें; अनुवाद सेवा को कुछ नहीं भेजा जाता है।",
+      "useCode": "भाषा कोड का उपयोग करें",
+      "invalidCode": "th या he जैसा मान्य भाषा कोड दर्ज करें।"
+    }
   },
   "id": {
     "eyebrow": "Pemecahan masalah berbasis bukti",
@@ -1295,7 +1415,19 @@
       "Privasi",
       "Ketentuan",
       "Bahasa"
-    ]
+    ],
+    "universal": {
+      "more": "Bahasa lainnya",
+      "title": "Lihat dalam bahasa lain",
+      "search": "Cari berdasarkan nama atau kode bahasa",
+      "close": "Tutup",
+      "unavailable": "Terjemahan untuk bahasa ini belum tersedia. Halaman tetap dalam bahasa saat ini.",
+      "preference": "Preferensi bahasa tersimpan",
+      "suggestion": "Bahasa yang disarankan browser",
+      "helper": "Pilih bahasa; tidak ada data yang dikirim ke layanan terjemahan.",
+      "useCode": "Gunakan kode bahasa",
+      "invalidCode": "Masukkan kode bahasa yang valid, seperti th atau he."
+    }
   },
   "it": {
     "eyebrow": "Risoluzione dei problemi basata su prove",
@@ -1413,7 +1545,19 @@
       "Privacy",
       "Condizioni",
       "Lingua"
-    ]
+    ],
+    "universal": {
+      "more": "Altre lingue",
+      "title": "Visualizza in un’altra lingua",
+      "search": "Cerca per nome o codice della lingua",
+      "close": "Chiudi",
+      "unavailable": "La traduzione in questa lingua non è ancora disponibile. La pagina mantiene la lingua attuale.",
+      "preference": "Preferenza linguistica salvata",
+      "suggestion": "Lingua suggerita dal browser",
+      "helper": "Scegli una lingua; nulla viene inviato a un servizio di traduzione.",
+      "useCode": "Usa il codice della lingua",
+      "invalidCode": "Inserisci un codice di lingua valido, come th o he."
+    }
   },
   "vi": {
     "eyebrow": "Khắc phục sự cố dựa trên bằng chứng",
@@ -1531,7 +1675,19 @@
       "Quyền riêng tư",
       "Điều khoản",
       "Ngôn ngữ"
-    ]
+    ],
+    "universal": {
+      "more": "Thêm ngôn ngữ",
+      "title": "Xem bằng ngôn ngữ khác",
+      "search": "Tìm theo tên hoặc mã ngôn ngữ",
+      "close": "Đóng",
+      "unavailable": "Bản dịch cho ngôn ngữ này chưa có. Trang vẫn giữ ngôn ngữ hiện tại.",
+      "preference": "Ngôn ngữ ưu tiên đã lưu",
+      "suggestion": "Ngôn ngữ do trình duyệt gợi ý",
+      "helper": "Chọn ngôn ngữ; không có dữ liệu nào được gửi đến dịch vụ dịch thuật.",
+      "useCode": "Dùng mã ngôn ngữ",
+      "invalidCode": "Nhập mã ngôn ngữ hợp lệ, như th hoặc he."
+    }
   },
   "ar": {
     "eyebrow": "حل المشكلات القائم على الأدلة",
@@ -1649,7 +1805,19 @@
       "الخصوصية",
       "الشروط",
       "اللغة"
-    ]
+    ],
+    "universal": {
+      "more": "المزيد من اللغات",
+      "title": "العرض بلغة أخرى",
+      "search": "البحث باسم اللغة أو رمزها",
+      "close": "إغلاق",
+      "unavailable": "الترجمة إلى هذه اللغة غير متاحة بعد. تبقى الصفحة بلغتها الحالية.",
+      "preference": "تفضيل اللغة المحفوظ",
+      "suggestion": "اللغة المقترحة من المتصفح",
+      "helper": "اختر لغة؛ لن تُرسل أي بيانات إلى خدمة ترجمة.",
+      "useCode": "استخدام رمز اللغة",
+      "invalidCode": "أدخل رمز لغة صالحًا، مثل th أو he."
+    }
   },
   "ru": {
     "eyebrow": "Устранение неполадок на основе доказательств",
@@ -1767,6 +1935,18 @@
       "Конфиденциальность",
       "Условия",
       "Язык"
-    ]
+    ],
+    "universal": {
+      "more": "Другие языки",
+      "title": "Посмотреть на другом языке",
+      "search": "Поиск по названию или коду языка",
+      "close": "Закрыть",
+      "unavailable": "Перевод на этот язык пока недоступен. Страница остаётся на текущем языке.",
+      "preference": "Сохранённый язык",
+      "suggestion": "Язык, предложенный браузером",
+      "helper": "Выберите язык; данные не отправляются сервису перевода.",
+      "useCode": "Использовать код языка",
+      "invalidCode": "Введите допустимый код языка, например th или he."
+    }
   }
 }

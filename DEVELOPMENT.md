@@ -27,3 +27,5 @@ Do not create a worktree for onboarding; use the existing checkout unless explic
 ## Global regression commands
 
 The browser suite now covers all 15 locales at 390/768/1440px, all 225 locale transition pairs, localized input and frontend states, metadata/SEO, Arabic RTL, assets and WCAG 2.2 AA. Use `npm run qa:auto` for the ordered gates, or `qa:translation`, `qa:browser`, `qa:favicon`, `qa:performance`, `qa:live` individually. Set QA_BASE_URL for an existing production server and QA_LIVE_URL for the confirmed deployed site; QA_ARTIFACT_DIR selects evidence storage. Provide browser/system fonts in CI; Playwright and axe are already pinned dependencies. The optional Python font coverage check requires fontTools/fontconfig. Live unavailable exits 2 and cannot be reported as complete QA PASS.
+
+Universal layer tests use `npm run qa:universal-domain` and `QA_BASE_URL=<local production URL> npm run qa:universal`. Provider adapters and Language RADAR sinks remain disconnected. No additional dependencies, paid credentials, backend or database are needed for this foundation.

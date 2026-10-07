@@ -1,0 +1,324 @@
+[
+  {
+    "code": "en",
+    "nativeName": "English",
+    "englishName": "English",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "ko",
+    "nativeName": "한국어",
+    "englishName": "Korean",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "ja",
+    "nativeName": "日本語",
+    "englishName": "Japanese",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "es",
+    "nativeName": "Español",
+    "englishName": "Spanish",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "pt",
+    "nativeName": "Português",
+    "englishName": "Portuguese",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "de",
+    "nativeName": "Deutsch",
+    "englishName": "German",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "fr",
+    "nativeName": "Français",
+    "englishName": "French",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "zh-CN",
+    "nativeName": "简体中文",
+    "englishName": "Chinese (China)",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "zh-TW",
+    "nativeName": "繁體中文",
+    "englishName": "Chinese (Taiwan)",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "hi",
+    "nativeName": "हिन्दी",
+    "englishName": "Hindi",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "id",
+    "nativeName": "Bahasa Indonesia",
+    "englishName": "Indonesian",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "it",
+    "nativeName": "Italiano",
+    "englishName": "Italian",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "vi",
+    "nativeName": "Tiếng Việt",
+    "englishName": "Vietnamese",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "ar",
+    "nativeName": "العربية",
+    "englishName": "Arabic",
+    "core": true,
+    "direction": "rtl"
+  },
+  {
+    "code": "ru",
+    "nativeName": "Русский",
+    "englishName": "Russian",
+    "core": true,
+    "direction": "ltr"
+  },
+  {
+    "code": "th",
+    "nativeName": "ไทย",
+    "englishName": "Thai",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "tr",
+    "nativeName": "Türkçe",
+    "englishName": "Turkish",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "bn",
+    "nativeName": "বাংলা",
+    "englishName": "Bangla",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "pl",
+    "nativeName": "polski",
+    "englishName": "Polish",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "he",
+    "nativeName": "עברית",
+    "englishName": "Hebrew",
+    "core": false,
+    "direction": "rtl"
+  },
+  {
+    "code": "fa",
+    "nativeName": "فارسی",
+    "englishName": "Persian",
+    "core": false,
+    "direction": "rtl"
+  },
+  {
+    "code": "ur",
+    "nativeName": "اردو",
+    "englishName": "Urdu",
+    "core": false,
+    "direction": "rtl"
+  },
+  {
+    "code": "nl",
+    "nativeName": "Nederlands",
+    "englishName": "Dutch",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "sv",
+    "nativeName": "svenska",
+    "englishName": "Swedish",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "da",
+    "nativeName": "dansk",
+    "englishName": "Danish",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "fi",
+    "nativeName": "suomi",
+    "englishName": "Finnish",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "no",
+    "nativeName": "norsk",
+    "englishName": "Norwegian",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "el",
+    "nativeName": "Ελληνικά",
+    "englishName": "Greek",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "uk",
+    "nativeName": "українська",
+    "englishName": "Ukrainian",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "ro",
+    "nativeName": "română",
+    "englishName": "Romanian",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "hu",
+    "nativeName": "magyar",
+    "englishName": "Hungarian",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "cs",
+    "nativeName": "čeština",
+    "englishName": "Czech",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "sk",
+    "nativeName": "slovenčina",
+    "englishName": "Slovak",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "sw",
+    "nativeName": "Kiswahili",
+    "englishName": "Swahili",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "ta",
+    "nativeName": "தமிழ்",
+    "englishName": "Tamil",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "te",
+    "nativeName": "తెలుగు",
+    "englishName": "Telugu",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "mr",
+    "nativeName": "मराठी",
+    "englishName": "Marathi",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "ms",
+    "nativeName": "Melayu",
+    "englishName": "Malay",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "fil",
+    "nativeName": "Filipino",
+    "englishName": "Filipino",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "km",
+    "nativeName": "ខ្មែរ",
+    "englishName": "Khmer",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "lo",
+    "nativeName": "ລາວ",
+    "englishName": "Lao",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "am",
+    "nativeName": "አማርኛ",
+    "englishName": "Amharic",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "ne",
+    "nativeName": "नेपाली",
+    "englishName": "Nepali",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "si",
+    "nativeName": "සිංහල",
+    "englishName": "Sinhala",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "zu",
+    "nativeName": "isiZulu",
+    "englishName": "Zulu",
+    "core": false,
+    "direction": "ltr"
+  },
+  {
+    "code": "af",
+    "nativeName": "Afrikaans",
+    "englishName": "Afrikaans",
+    "core": false,
+    "direction": "ltr"
+  }
+]
