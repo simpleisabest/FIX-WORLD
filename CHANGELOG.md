@@ -35,3 +35,9 @@ Footer validation: lint, typecheck, build, eight English/Korean responsive scena
 Official contact appears below the existing footer logo and brand description, using `Contact` in English and `상담·문의` in Korean. The email is stored once in `lib/brand-config.ts`; translations contain only the label, allowing all 13 target locales to reuse the same address. The mailto link has a localized accessible name, 44px touch target, and restrained styling on the existing white footer. Header, Hero, logos, favicon, main layout, and footer navigation remain unchanged.
 
 Contact validation: lint → typecheck → build → responsive/link QA PASS. Eight English/Korean scenarios cover 320px mobile through tablet/desktop, mailto target, localized accessible name, unique footer-only placement, keyboard focus, 44px touch target, retained navigation, contrast/accessibility, overflow, and initial CLS (0 throughout). Existing Header, Hero, main content, logo, and favicon are unchanged.
+
+## Hero trust message readability
+
+The English/Korean Hero trust message now uses 1.35rem (1.8× its former 0.75rem), weight 700, and the existing deeper Technology Blue shade used by the search hover state for stronger contrast. Its Green Status Dot and centered alignment are retained; 20–28px spacing separates it from the main headline. Text wraps naturally on narrow screens. Type hierarchy remains Main Headline > What's wrong? > Trust Message > description. Other Hero controls, logo, search, and layout are unchanged.
+
+Trust-message validation: lint, typecheck, production build, eight English/Korean responsive/accessibility scenarios PASS. Confirmed 21.6px/700 text on 320/900/1440px screens, 8px Green Dot, expected headline/question/trust/description hierarchy, mobile wrapping, and screenshots. Initial CLS is 0 throughout. The only UI change is scoped trust-message CSS.

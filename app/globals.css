@@ -47,9 +47,10 @@ button { color: inherit; }
 .hero::before { content: ""; position: absolute; width: 460px; height: 460px; border-radius: 50%; top: -320px; left: 50%; transform: translateX(-50%); border: 90px solid rgba(8,117,225,.06); }
 .hero__content { position: relative; padding-block: 76px 64px; text-align: center; }
 .eyebrow, .section-kicker { margin: 0 0 15px; color: var(--blue-700); font-size: .75rem; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; }
-.eyebrow { display: flex; justify-content: center; align-items: center; gap: 8px; letter-spacing: .04em; }
+.hero .eyebrow { display: block; text-align: center; margin-bottom: clamp(20px, 2vw, 28px); color: #064ea9; font-size: 1.35rem; font-weight: 700; line-height: 1.4; letter-spacing: .02em; }
 .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green-600); box-shadow: 0 0 0 4px var(--green-100); }
 .status-dot--muted { background: #7b8999; box-shadow: 0 0 0 4px #e7edf3; }
+.hero .eyebrow .status-dot { display: inline-block; margin-inline-end: 10px; vertical-align: middle; }
 .hero__question { margin: 0 0 12px; font-size: clamp(1.5rem, 5vw, 2rem); }
 .preview-label { color: var(--muted); font-size: .82rem; line-height: 1.6; margin-bottom: 18px; }
 .hero h1 { margin: 0; color: var(--navy-950); font-size: clamp(2.65rem, 9vw, 5.4rem); line-height: .98; letter-spacing: -.065em; }
