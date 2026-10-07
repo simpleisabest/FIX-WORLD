@@ -30,10 +30,18 @@ for (const scenario of scenarios) {
   page.on("request", (request) => {
     if (request.method() !== "GET" || request.url().includes("qa-private-input")) leakedInputRequests.push(`${request.method()} ${request.url()}`);
   });
+  await page.addInitScript(() => {
+    window.frontendCLS = 0;
+    new PerformanceObserver((list) => {
+      for (const entry of list.getEntries()) if (!entry.hadRecentInput) window.frontendCLS += entry.value;
+    }).observe({ type: "layout-shift", buffered: true });
+  });
   const response = await page.goto(`${baseUrl}/${scenario.locale}`, { waitUntil: "networkidle" });
 
   if (!response?.ok()) failures.push(`${scenario.name}: HTTP ${response?.status() ?? "no response"}`);
   const pageData = await page.evaluate(() => ({
+    cls: window.frontendCLS,
+    footerBackground: getComputedStyle(document.querySelector(".footer")).backgroundColor,
     lang: document.documentElement.lang,
     title: document.title,
     h1: document.querySelector("h1")?.textContent?.trim(),
@@ -58,6 +66,9 @@ for (const scenario of scenarios) {
       }).length,
   }));
 
+  if (pageData.cls > 0.01) failures.push(`${scenario.name}: initial CLS ${pageData.cls}`);
+  if (pageData.footerBackground !== "rgb(255, 255, 255)") failures.push(`${scenario.name}: footer must be white`);
+  console.log(`${scenario.name}: initial CLS ${pageData.cls}`);
   if (pageData.lang !== scenario.locale) failures.push(`${scenario.name}: html lang is ${pageData.lang}`);
   if (!pageData.title.includes("FIX WORLD")) failures.push(`${scenario.name}: title missing brand`);
   if (!pageData.h1) failures.push(`${scenario.name}: missing h1`);
@@ -95,6 +106,20 @@ for (const scenario of scenarios) {
   await page.locator("#problem-search").fill("");
   if (leakedInputRequests.length) failures.push(`${scenario.name}: unexpected data request ${leakedInputRequests.join(",")}`);
   if (runtimeErrors.length) failures.push(`${scenario.name}: browser errors ${runtimeErrors.join(",")}`);
+
+  for (const id of ["community-info", "privacy", "terms"]) {
+    const details = page.locator(`#${id}`);
+    const summary = details.locator("summary");
+    await summary.focus();
+    await summary.press("Enter");
+    if (!(await details.getAttribute("open")) && await details.getAttribute("open") !== "") failures.push(`${scenario.name}: ${id} failed to open by keyboard`);
+    if (!(await details.locator("p").isVisible())) failures.push(`${scenario.name}: ${id} content hidden`);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
+    if (overflow) failures.push(`${scenario.name}: expanded ${id} overflows`);
+    const height = await summary.evaluate((element) => element.getBoundingClientRect().height);
+    if (height < 44) failures.push(`${scenario.name}: ${id} touch target too small`);
+    await summary.press("Enter");
+  }
 
   await page.addScriptTag({ content: axe.source });
   const axeResults = await page.evaluate(async () => window.axe.run(document, {

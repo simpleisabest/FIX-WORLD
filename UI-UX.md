@@ -17,3 +17,7 @@ Header top-left and footer left use the same approved complete horizontal logo, 
 ## Official favicon
 
 The approved 721×721 PNG `fix-world-favicon.png` remains unchanged; an identical source copy is preserved at `public/brand/fix-world-favicon-original.png`. Proportional Lanczos downscaling produces 16, 32, 48, 180, 192, and 512px PNGs in a source-fingerprinted directory under `public/brand/`. No symbol, color, text, or background changes are applied. `app/favicon.ico` contains 16/32/48px frames and uses Next.js file-based favicon metadata. Shared typed metadata connects sized PNG icons, the 180px Apple Touch Icon, and a minimal icon-only Web Manifest. Fingerprinted static paths provide normal asset versioning; no service worker, installation flow, or other PWA behavior is added. Existing logo, layout, translations, canonical/OG/title/description, and preview indexing policy are unchanged.
+
+## White footer alignment
+
+Footer now matches the white Header: Deep Navy primary text/navigation, neutral gray secondary/copyright text, Technology Blue hover/expansion indicators, and light gray dividers. The approved logo and its aspect ratio remain unchanged. Brand copy sits directly below the left-aligned logo. Community, Privacy, and Terms disclosures appear once within footer navigation, preserving their content and anchor IDs with keyboard-accessible native details controls. Spacing is compact; links and summaries retain 44px touch targets. Header, homepage body, and all brand assets are unchanged.

@@ -169,13 +169,8 @@ export function HomePage({ locale }: { locale: ImplementedLocale }) {
         <div className="container footer__top">
           <div><Brand compact /><p className="footer__intro">{t.footerIntro}</p></div>
           <nav aria-label={t.footerNavigation}>
-            <a href="#diagnose">{t.footer[0]}</a><a href="#safety">{t.footer[1]}</a><a href="#method">{t.footer[2]}</a><a href="#community-info">{t.footer[3]}</a><a href="#privacy">{t.footer[4]}</a><a href="#terms">{t.footer[5]}</a><Link href={`/${otherLocale}`} hrefLang={otherLocale}>{t.footer[6]}</Link>
+            <a href="#diagnose">{t.footer[0]}</a><a href="#safety">{t.footer[1]}</a><a href="#method">{t.footer[2]}</a><details id="community-info"><summary>{t.footer[3]}</summary><p>{t.community}</p></details><details id="privacy"><summary>{t.footer[4]}</summary><p>{t.privacy}</p></details><details id="terms"><summary>{t.footer[5]}</summary><p>{t.terms}</p></details><Link href={`/${otherLocale}`} hrefLang={otherLocale}>{t.footer[6]}</Link>
           </nav>
-        </div>
-        <div className="container footer__policies">
-          <details id="community-info"><summary>{t.footer[3]}</summary><p>{t.community}</p></details>
-          <details id="privacy"><summary>{t.footer[4]}</summary><p>{t.privacy}</p></details>
-          <details id="terms"><summary>{t.footer[5]}</summary><p>{t.terms}</p></details>
         </div>
         <div className="container footer__bottom"><p className="footer__legal">© {new Date().getFullYear()} {t.copyright}</p><p className="footer__runtime"><Cpu aria-hidden="true" size={15} /> {t.runtime}</p></div>
       </footer>
