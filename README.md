@@ -36,4 +36,4 @@ The existing Next.js App Router, React, TypeScript, and plain CSS stack serves E
 
 Run `npm ci`, `npm run lint`, `npm run typecheck`, `npm run build`, then `npm run start` and `npm run qa:browser` in another terminal. In restricted environments use `npm ci --cache /tmp/fix-world-npm-cache`.
 
-Official logo and favicon files are absent from this checkout and attached workspace. The text brand remains until the owner supplies the original assets. Preview deployment requires Vercel access. Production deployment and connecting `fixworld.app` remain prohibited.
+The official horizontal logo is preserved at `fix-world-logo.png`; its proportionally optimized WebP derivative is served from `public/brand/fix-world-logo-web.webp` in Header and Footer. Favicon integration remains pending and was not changed by the logo task. Preview deployment requires Vercel access. Production deployment and connecting `fixworld.app` remain prohibited.

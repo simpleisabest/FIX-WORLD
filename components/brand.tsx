@@ -1,11 +1,10 @@
+import Image from "next/image";
 import Link from "next/link";
-import type { ImplementedLocale } from "@/lib/i18n";
 
-export function Brand({ locale, compact = false }: { locale: ImplementedLocale; compact?: boolean }) {
+export function Brand({ compact = false }: { compact?: boolean }) {
   return (
-    <Link className={compact ? "brand brand--compact" : "brand"} href={`/${locale}`}>
-      <span className="brand__text">FIX WORLD</span>
-      <span className="brand__mark">™</span>
+    <Link className={compact ? "brand brand--compact" : "brand"} href="/" aria-label="FIX WORLD">
+      <Image src="/brand/fix-world-logo-web.webp" alt="FIX WORLD" width={1440} height={480} unoptimized loading={compact ? "lazy" : "eager"} />
     </Link>
   );
 }

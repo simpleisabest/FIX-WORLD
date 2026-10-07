@@ -15,6 +15,6 @@ Calm, legible, trustworthy, accessible, and globally adaptable. Safety meaning i
 
 Search input, machine/error identity card, evidence citation, confidence meter, safety notice, step list, decision question, fix outcome, empty/unknown state, locale switcher, authentication prompt, moderation status, and share card. Component behavior and accessibility tests precede visual variants.
 
-Official Globe + Wrench logo and favicon files must be supplied before graphical brand assets are committed. Until then the MVP uses an accessible text brand link and does not invent a replacement symbol.
+## Official horizontal logo
 
-The frontend MVP keeps the supplied design tokens, uses 44px navigation/control targets and an explicit search focus indicator, and supports a 320px viewport. Official logo/favicon assets were not present in the 2026-10-08 workspace, so their integration remains pending; the existing text brand and empty favicon are temporary fallbacks, not official graphical assets.
+The approved original `fix-world-logo.png` is preserved unchanged (PNG, 3996×1332, 3:1). `public/brand/fix-world-logo-web.webp` is a 1440×480 WebP derivative made by proportional downscaling only. No cropping, recoloring, symbol/text/tagline editing, or regeneration is permitted. Header uses the complete image at 300px width; footer uses 280px on a white background panel. Mobile retains the complete image and gives header actions a second row. Width/height reserve image space; alt and link accessible name are `FIX WORLD`; both logo links point to `/`. Favicon remains unchanged and out of this logo-only change.

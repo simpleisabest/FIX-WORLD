@@ -12,6 +12,7 @@ const browser = await chromium.launch({
 const scenarios = [
   { name: "small-mobile-en", locale: "en", width: 320, height: 812 },
   { name: "small-mobile-ko", locale: "ko", width: 320, height: 812 },
+  { name: "tablet-en", locale: "en", width: 900, height: 1000 },
   { name: "tablet-ko", locale: "ko", width: 900, height: 1000 },
   { name: "mobile-en", locale: "en", width: 375, height: 812 },
   { name: "mobile-ko", locale: "ko", width: 390, height: 844 },
@@ -70,6 +71,15 @@ for (const scenario of scenarios) {
   if (pageData.forbiddenAuthLabels) failures.push(`${scenario.name}: forbidden auth label rendered`);
   if (pageData.clippedQuickInputs) failures.push(`${scenario.name}: ${pageData.clippedQuickInputs} clipped quick inputs`);
 
+  const logos = page.locator(".brand img");
+  if (await logos.count() !== 2) failures.push(`${scenario.name}: expected header and footer logos`);
+  for (const logo of await logos.all()) {
+    await logo.scrollIntoViewIfNeeded();
+    await logo.evaluate((img) => img.decode());
+    const data = await logo.evaluate((img) => ({ loaded: img.complete && img.naturalWidth > 0, ratio: img.getBoundingClientRect().width / img.getBoundingClientRect().height, alt: img.alt, width: img.getAttribute("width"), height: img.getAttribute("height"), href: img.closest("a").getAttribute("href") }));
+    if (!data.loaded || Math.abs(data.ratio - 3) > 0.01 || data.alt !== "FIX WORLD" || data.width !== "1440" || data.height !== "480" || data.href !== "/") failures.push(`${scenario.name}: invalid logo ${JSON.stringify(data)}`);
+  }
+
   await page.locator(".search-box button").click();
   if (await page.locator("#problem-search").getAttribute("aria-invalid") !== "true") failures.push(`${scenario.name}: blank input accepted`);
   await page.locator("#problem-search").fill("qa-private-input <script>alert(1)</script>");
@@ -106,6 +116,7 @@ for (const scenario of scenarios) {
     if (!(await menuButton.evaluate((button) => button === document.activeElement))) failures.push(`${scenario.name}: menu focus not restored`);
   }
 
+  await page.locator("#problem-search").evaluate((input) => input.blur());
   await page.screenshot({ path: `/tmp/fix-world-${scenario.name}.png`, fullPage: true });
   await page.close();
 }
@@ -113,6 +124,16 @@ for (const scenario of scenarios) {
 const routePage = await browser.newPage();
 await routePage.goto(baseUrl);
 if (!routePage.url().endsWith("/en")) failures.push("Root did not redirect to English");
+await routePage.goto(`${baseUrl}/ko`);
+await routePage.locator(".header .brand").click();
+await routePage.waitForURL("**/en");
+if (!routePage.url().endsWith("/en")) failures.push("Header logo root link failed");
+await routePage.goto(`${baseUrl}/ko`);
+await routePage.locator(".footer .brand").click();
+await routePage.waitForURL("**/en");
+if (!routePage.url().endsWith("/en")) failures.push("Footer logo root link failed");
+const asset = await routePage.request.get(`${baseUrl}/brand/fix-world-logo-web.webp`);
+if (!asset.ok() || !asset.headers()["content-type"]?.includes("image/webp")) failures.push("Logo asset unavailable or invalid content type");
 const unavailableLocale = await routePage.goto(`${baseUrl}/ja`);
 if (unavailableLocale?.status() !== 404) failures.push("Untranslated locale must return 404");
 await routePage.close();

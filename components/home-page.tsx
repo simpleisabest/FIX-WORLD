@@ -63,7 +63,7 @@ export function HomePage({ locale }: { locale: ImplementedLocale }) {
       <a className="skip-link" href="#top">{t.skip}</a>
       <header className="header">
         <div className="container header__inner">
-          <Brand locale={locale} />
+          <Brand />
           <nav className="desktop-nav" aria-label={t.navigation}>
             {t.nav.map((item, index) => <a href={index === 0 ? "#top" : `#${["", "diagnose", "solutions", "categories", "safety", "community"][index]}`} key={item}>{item}</a>)}
           </nav>
@@ -167,7 +167,7 @@ export function HomePage({ locale }: { locale: ImplementedLocale }) {
 
       <footer className="footer" id="community">
         <div className="container footer__top">
-          <div><Brand locale={locale} compact /><p className="footer__intro">{t.footerIntro}</p></div>
+          <div><Brand compact /><p className="footer__intro">{t.footerIntro}</p></div>
           <nav aria-label={t.footerNavigation}>
             <a href="#diagnose">{t.footer[0]}</a><a href="#safety">{t.footer[1]}</a><a href="#method">{t.footer[2]}</a><a href="#community-info">{t.footer[3]}</a><a href="#privacy">{t.footer[4]}</a><a href="#terms">{t.footer[5]}</a><Link href={`/${otherLocale}`} hrefLang={otherLocale}>{t.footer[6]}</Link>
           </nav>
