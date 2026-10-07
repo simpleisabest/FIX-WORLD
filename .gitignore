@@ -18,6 +18,8 @@ Thumbs.db
 coverage/
 dist/
 build/
+.next/
+*.tsbuildinfo
 tmp/
 temp/
 

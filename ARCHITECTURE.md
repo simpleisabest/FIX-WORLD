@@ -23,3 +23,7 @@ Evaluate a typed web framework with mature static/SSR support; a relational data
 ## Evolution constraints
 
 Start as a modular monolith with explicit module boundaries. Extract services only with measured scaling or security isolation needs. Cache keys include content version and locale. Every mutation is authenticated, authorized, validated, audited, idempotent where applicable, and never initiated directly by AI.
+
+## Frontend MVP implementation
+
+The frontend uses Next.js 16.4.0 App Router, React 19.3.0, TypeScript 5.9.3, and plain CSS. English and Korean are pre-rendered at `/en` and `/ko`; the locale registry contains all 13 target language identifiers. The search, upload, category, and diagnosis controls are honest interface previews and collect no data until reviewed backend boundaries exist.

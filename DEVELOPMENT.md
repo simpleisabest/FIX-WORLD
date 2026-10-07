@@ -2,7 +2,16 @@
 
 ## Current state
 
-This repository contains documentation only. No framework, package manager, runtime, build command, or production environment is selected.
+This repository contains the frontend MVP using Node.js 20.9+ compatible Next.js 16.4.0, React 19.3.0, TypeScript 5.9.3, and npm. It has no backend, database, authentication, AI engine, or production environment.
+
+## Commands
+
+- `npm ci` — install the pinned dependency graph.
+- `npm run dev` — run the local development server.
+- `npm run lint` — run Biome's maintained JavaScript/TypeScript/React rules.
+- `npm run typecheck` — regenerate Next.js route types and run strict TypeScript checks.
+- `npm run build` — produce and validate the production frontend build.
+- `npm run qa:browser` — test English/Korean mobile and desktop rendering, overflow, metadata, keyboard menu behavior, and WCAG 2.2 AA rules against a running production server.
 
 ## Workflow
 
