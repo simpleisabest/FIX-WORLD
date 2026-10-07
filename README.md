@@ -35,4 +35,3 @@ Core concepts include ERROR PASSPORT™, ERROR FINGERPRINT™, ERROR DNA™, ERR
 Phase 0 defines measurable acceptance criteria and selects a stack through an ADR. Phase 1 may then build a narrow, evidence-backed vertical slice. No framework has been selected and no feature implementation has begun.
 
 > **Status:** repository foundation only. Production deployment is prohibited.
-

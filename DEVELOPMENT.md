@@ -14,4 +14,3 @@ This repository contains documentation only. No framework, package manager, runt
 6. Report changes, executed checks, skipped checks, risks, commit state, and deployment status.
 
 Do not create a worktree for onboarding; use the existing checkout unless explicitly requested. Never commit secrets. Production is forbidden until AUTO QA passes and a human approves deployment.
-

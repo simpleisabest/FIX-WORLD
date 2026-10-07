@@ -55,4 +55,3 @@ Maturity targets: static delivery above 90%, cache hit above 95%, known-error DB
 ## Governance
 
 This document is the product-level source of truth. PRD scopes releases; architecture documents implementation constraints; ADRs record irreversible choices. Conflicts require explicit human resolution and documentation updates.
-

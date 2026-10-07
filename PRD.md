@@ -39,4 +39,3 @@ Phase 0: foundation, ADRs, taxonomy/evidence prototypes, threat model, and accep
 ## Success measures
 
 Measure safe resolution rate, path completion, evidence coverage, citation validity, calibration, unsafe-action prevention, zero-result recovery, return rate for solved UNSOLVED LOOP™ cases, performance, cache hit, known-error hit, AI invocation, and cost per successful resolution. Never optimize engagement at the expense of safety.
-

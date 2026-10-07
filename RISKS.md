@@ -16,4 +16,3 @@
 | Premature architecture | ADRs, modular monolith, measured extraction |
 
 Owners, likelihood, impact, residual risk, and review dates must be assigned during Phase 0 before implementation begins.
-

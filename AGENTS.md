@@ -17,4 +17,3 @@ These rules apply to the entire repository.
 13. At completion, report changed files, tests, unresolved risks, commit state, and push state.
 
 Repository onboarding must use the existing checkout. Do not create a Git worktree unless the user explicitly requests one.
-

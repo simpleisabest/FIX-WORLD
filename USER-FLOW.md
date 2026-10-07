@@ -16,4 +16,3 @@ Reading is anonymous. Writing or commenting requests email passwordless authenti
 ## Emergency and destructive actions
 
 High-risk electrical, mechanical, medical, vehicle, data-loss, security, or warranty-impacting steps show explicit hazards and professional escalation. Consent never overrides a prohibited action.
-

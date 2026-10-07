@@ -19,4 +19,3 @@ Broader categories/locales, FIX SHARE™, then moderated FIX COMMUNITY™. Add l
 ## Later
 
 Advanced telemetry, graph diagnosis, wider RADAR, and narrowly gated AI fallback. Each capability requires evidence, cost, privacy, safety, and operational readiness reviews.
-

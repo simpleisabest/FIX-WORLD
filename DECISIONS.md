@@ -13,4 +13,3 @@
 ## Open ADRs
 
 Web/runtime framework, persistence/search, hosting/edge, authentication provider, job execution, analytics, exact locale-region policy, content licensing, and initial category. Each ADR must state context, options, evidence, security/privacy/cost impact, decision, consequences, and rollback.
-

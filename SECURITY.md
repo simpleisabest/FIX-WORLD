@@ -18,4 +18,3 @@
 - **Backup/disaster recovery:** encrypted, access-tested backups with defined RPO/RTO and regular restore drills.
 
 Threat modeling covers account takeover, malicious uploads, injection, poisoned sources, unsafe fixes, impersonation, scraping/abuse, privacy leakage, cache poisoning, and compromised maintainers. Production requires independent authorization, secure defaults, incident ownership, and completed security gates.
-

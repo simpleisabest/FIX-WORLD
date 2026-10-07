@@ -13,4 +13,3 @@ Calm, legible, trustworthy, accessible, and globally adaptable. Safety meaning i
 ## Core components
 
 Search input, machine/error identity card, evidence citation, confidence meter, safety notice, step list, decision question, fix outcome, empty/unknown state, locale switcher, authentication prompt, moderation status, and share card. Component behavior and accessibility tests precede visual variants.
-

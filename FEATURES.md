@@ -22,4 +22,3 @@
 - AUTO QA™ and 24/7 RADAR
 
 Availability is phase- and evidence-gated. Inclusion here is not an implementation claim.
-

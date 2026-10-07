@@ -14,4 +14,3 @@
 - [ ] Choose a project license or explicitly retain proprietary status.
 
 Feature implementation, paid services, and production deployment are intentionally excluded until these gates are resolved.
-

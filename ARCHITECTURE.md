@@ -23,4 +23,3 @@ Evaluate a typed web framework with mature static/SSR support; a relational data
 ## Evolution constraints
 
 Start as a modular monolith with explicit module boundaries. Extract services only with measured scaling or security isolation needs. Cache keys include content version and locale. Every mutation is authenticated, authorized, validated, audited, idempotent where applicable, and never initiated directly by AI.
-

@@ -13,4 +13,3 @@ AI is a last-resort assistant for extraction, clustering, translation drafts, qu
 - Redact secrets and PII before inference; apply retention and provider-review requirements before selecting a model.
 
 Cache verified results by normalized task, source versions, locale, and model/prompt version. Deduplicate research. Monitor invocation rate, unsupported claims, citation validity, safety failures, drift, latency, and cost. A kill switch disables AI while approved knowledge remains available.
-

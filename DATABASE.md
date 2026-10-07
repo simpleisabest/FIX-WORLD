@@ -13,4 +13,3 @@ Only authenticated application services with least privilege may mutate data. Th
 ## Privacy and retention
 
 Separate account/contact data from troubleshooting content. Strip or tokenize identifiers, define retention per data class, support deletion obligations, and prohibit raw secrets, unnecessary telemetry, EXIF, or uploaded PII. Analytics uses minimized, aggregated identifiers.
-
