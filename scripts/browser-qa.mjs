@@ -10,6 +10,9 @@ const browser = await chromium.launch({
 });
 
 const scenarios = [
+  { name: "small-mobile-en", locale: "en", width: 320, height: 812 },
+  { name: "small-mobile-ko", locale: "ko", width: 320, height: 812 },
+  { name: "tablet-ko", locale: "ko", width: 900, height: 1000 },
   { name: "mobile-en", locale: "en", width: 375, height: 812 },
   { name: "mobile-ko", locale: "ko", width: 390, height: 844 },
   { name: "desktop-en", locale: "en", width: 1440, height: 1000 },
@@ -20,6 +23,12 @@ const failures = [];
 
 for (const scenario of scenarios) {
   const page = await browser.newPage({ viewport: { width: scenario.width, height: scenario.height } });
+  const runtimeErrors = [];
+  const leakedInputRequests = [];
+  page.on("pageerror", (error) => runtimeErrors.push(error.message));
+  page.on("request", (request) => {
+    if (request.method() !== "GET" || request.url().includes("qa-private-input")) leakedInputRequests.push(`${request.method()} ${request.url()}`);
+  });
   const response = await page.goto(`${baseUrl}/${scenario.locale}`, { waitUntil: "networkidle" });
 
   if (!response?.ok()) failures.push(`${scenario.name}: HTTP ${response?.status() ?? "no response"}`);
@@ -36,6 +45,9 @@ for (const scenario of scenarios) {
       .filter((id, index, ids) => ids.indexOf(id) !== index),
     unlabeledButtons: [...document.querySelectorAll("button")]
       .filter((button) => !(button.textContent?.trim() || button.getAttribute("aria-label"))).length,
+    brokenAnchors: [...document.querySelectorAll('a[href^="#"]')]
+      .map((anchor) => anchor.getAttribute("href").slice(1))
+      .filter((id) => !document.getElementById(id)),
     missingAlt: document.querySelectorAll("img:not([alt])").length,
     forbiddenAuthLabels: /\b(login|sign in|join)\b/i.test(document.body.innerText),
     clippedQuickInputs: [...document.querySelectorAll(".quick-inputs button")]
@@ -53,9 +65,26 @@ for (const scenario of scenarios) {
   if (!pageData.robots?.includes("noindex")) failures.push(`${scenario.name}: preview must be noindex`);
   if (pageData.duplicateIds.length) failures.push(`${scenario.name}: duplicate IDs ${pageData.duplicateIds.join(",")}`);
   if (pageData.unlabeledButtons) failures.push(`${scenario.name}: ${pageData.unlabeledButtons} unlabeled buttons`);
+  if (pageData.brokenAnchors.length) failures.push(`${scenario.name}: broken anchors ${pageData.brokenAnchors.join(",")}`);
   if (pageData.missingAlt) failures.push(`${scenario.name}: ${pageData.missingAlt} images missing alt`);
   if (pageData.forbiddenAuthLabels) failures.push(`${scenario.name}: forbidden auth label rendered`);
   if (pageData.clippedQuickInputs) failures.push(`${scenario.name}: ${pageData.clippedQuickInputs} clipped quick inputs`);
+
+  await page.locator(".search-box button").click();
+  if (await page.locator("#problem-search").getAttribute("aria-invalid") !== "true") failures.push(`${scenario.name}: blank input accepted`);
+  await page.locator("#problem-search").fill("qa-private-input <script>alert(1)</script>");
+  await page.locator(".search-box button").click();
+  if (!(await page.locator("#input-notice").innerText()).includes(scenario.locale === "ko" ? "전송되거나 저장되지" : "not sent or stored")) failures.push(`${scenario.name}: preview disclosure missing`);
+  await page.locator(".category-card").first().click();
+  if (!(await page.locator("#problem-search").inputValue()).endsWith(": ")) failures.push(`${scenario.name}: category selection failed`);
+  if (!(await page.locator("#problem-search").evaluate((input) => input === document.activeElement))) failures.push(`${scenario.name}: category did not focus input`);
+  const targetLocale = scenario.locale === "en" ? "ko" : "en";
+  if (!(await page.locator(".language-link").getAttribute("href"))?.endsWith(`/${targetLocale}`)) failures.push(`${scenario.name}: locale switch target incorrect`);
+  await page.locator(".quick-inputs button").first().click();
+  if (!(await page.locator("#input-notice").innerText()).includes(scenario.locale === "ko" ? "수집되지" : "collected")) failures.push(`${scenario.name}: quick input disclosure missing`);
+  await page.locator("#problem-search").fill("");
+  if (leakedInputRequests.length) failures.push(`${scenario.name}: unexpected data request ${leakedInputRequests.join(",")}`);
+  if (runtimeErrors.length) failures.push(`${scenario.name}: browser errors ${runtimeErrors.join(",")}`);
 
   await page.addScriptTag({ content: axe.source });
   const axeResults = await page.evaluate(async () => window.axe.run(document, {
@@ -71,12 +100,22 @@ for (const scenario of scenarios) {
     await menuButton.focus();
     await menuButton.press("Enter");
     if (!(await page.locator("#mobile-navigation").isVisible())) failures.push(`${scenario.name}: keyboard menu failed`);
+    await page.locator("#mobile-navigation a").first().focus();
+    await page.keyboard.press("Escape");
+    if (await menuButton.getAttribute("aria-expanded") !== "false") failures.push(`${scenario.name}: Escape did not close menu`);
+    if (!(await menuButton.evaluate((button) => button === document.activeElement))) failures.push(`${scenario.name}: menu focus not restored`);
   }
 
   await page.screenshot({ path: `/tmp/fix-world-${scenario.name}.png`, fullPage: true });
   await page.close();
 }
 
+const routePage = await browser.newPage();
+await routePage.goto(baseUrl);
+if (!routePage.url().endsWith("/en")) failures.push("Root did not redirect to English");
+const unavailableLocale = await routePage.goto(`${baseUrl}/ja`);
+if (unavailableLocale?.status() !== 404) failures.push("Untranslated locale must return 404");
+await routePage.close();
 await browser.close();
 
 if (failures.length) {

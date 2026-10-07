@@ -30,8 +30,10 @@ Core concepts include ERROR PASSPORT™, ERROR FINGERPRINT™, ERROR DNA™, ERR
 - Trust and operations: [SECURITY.md](SECURITY.md), [TESTING.md](TESTING.md), [QA.md](QA.md), [DEPLOYMENT.md](DEPLOYMENT.md), [MONITORING.md](MONITORING.md)
 - Planning and governance: [ROADMAP.md](ROADMAP.md), [DECISIONS.md](DECISIONS.md), [RISKS.md](RISKS.md), [TODO.md](TODO.md), [DEVELOPMENT.md](DEVELOPMENT.md)
 
-## Next step
+## Frontend MVP
 
-Phase 0 defines measurable acceptance criteria and selects a stack through an ADR. Phase 1 may then build a narrow, evidence-backed vertical slice. No framework has been selected and no feature implementation has begun.
+The existing Next.js App Router, React, TypeScript, and plain CSS stack serves English (`/en`) and Korean (`/ko`) with a 13-language expansion registry. The mobile-first homepage includes the requested search, quick inputs, trust, trend empty state, categories, safety checks, steps, outcome empty state, and footer. Search and input controls explain preview availability without sending or storing troubleshooting data. No backend, database, AI engine, authentication, or fabricated statistics are implemented.
 
-> **Status:** repository foundation only. Production deployment is prohibited.
+Run `npm ci`, `npm run lint`, `npm run typecheck`, `npm run build`, then `npm run start` and `npm run qa:browser` in another terminal. In restricted environments use `npm ci --cache /tmp/fix-world-npm-cache`.
+
+Official logo and favicon files are absent from this checkout and attached workspace. The text brand remains until the owner supplies the original assets. Preview deployment requires Vercel access. Production deployment and connecting `fixworld.app` remain prohibited.

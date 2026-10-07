@@ -15,12 +15,12 @@
   --line: #dce5ef;
   --surface: #ffffff;
   --surface-soft: #f3f8fd;
-  --focus: #00a4d6;
+  --focus: #075bc7;
   --shadow: 0 18px 50px rgba(7, 38, 76, 0.1);
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
 body { margin: 0; color: var(--ink); background: var(--surface); font-family: Arial, "Noto Sans", "Apple SD Gothic Neo", sans-serif; -webkit-font-smoothing: antialiased; }
 button, input { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
@@ -36,7 +36,7 @@ button { color: inherit; }
 .brand__text { font-weight: 900; font-size: 1.28rem; }
 .brand__mark { margin: 1px 0 0 3px; color: var(--blue-600); font-size: .58rem; font-weight: 800; }
 .brand--compact .brand__text { font-size: 1.12rem; color: white; }
-.desktop-nav { display: none; align-items: center; gap: 28px; font-size: .88rem; font-weight: 700; color: #40536c; }
+.desktop-nav { display: none; align-items: center; gap: 16px; font-size: .88rem; font-weight: 700; color: #40536c; }
 .desktop-nav a:hover { color: var(--blue-700); }
 .header__actions { display: flex; align-items: center; gap: 10px; }
 .language-link { min-height: 44px; display: inline-flex; align-items: center; gap: 7px; padding: 0 8px; color: var(--navy-800); font-size: .86rem; font-weight: 700; }
@@ -51,12 +51,15 @@ button { color: inherit; }
 .eyebrow { display: flex; justify-content: center; align-items: center; gap: 8px; letter-spacing: .04em; }
 .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green-600); box-shadow: 0 0 0 4px var(--green-100); }
 .status-dot--muted { background: #7b8999; box-shadow: 0 0 0 4px #e7edf3; }
+.hero__question { margin: 0 0 12px; font-size: clamp(1.5rem, 5vw, 2rem); }
+.preview-label { color: var(--muted); font-size: .82rem; line-height: 1.6; margin-bottom: 18px; }
 .hero h1 { margin: 0; color: var(--navy-950); font-size: clamp(2.65rem, 9vw, 5.4rem); line-height: .98; letter-spacing: -.065em; }
 .hero__subtitle { max-width: 670px; margin: 22px auto 30px; color: var(--muted); font-size: clamp(1rem, 2.3vw, 1.2rem); line-height: 1.7; }
 .search-box { max-width: 850px; margin: auto; display: grid; grid-template-columns: auto 1fr; gap: 0; align-items: center; padding: 10px; background: white; border: 2px solid var(--blue-600); border-radius: 18px; box-shadow: 0 18px 40px rgba(7,91,199,.14); text-align: left; }
 .search-box__icon { margin-left: 8px; color: var(--blue-700); }
 .search-box input { width: 100%; min-width: 0; height: 50px; padding: 0 12px; color: var(--navy-950); border: 0; background: transparent; outline: 0; }
-.search-box input::placeholder { color: #7d8b9d; }
+.search-box input::placeholder { color: #5d6d82; }
+.search-box input:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; border-radius: 6px; }
 .search-box button { grid-column: 1 / -1; min-height: 50px; display: flex; align-items: center; justify-content: center; gap: 9px; border: 0; border-radius: 11px; background: var(--blue-700); color: white; font-weight: 800; cursor: pointer; }
 .search-box button:hover { background: #064ea9; }
 .quick-inputs { max-width: 850px; margin: 27px auto 0; padding: 0; border: 0; }
@@ -162,3 +165,11 @@ button { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.skip-link { position: fixed; top: 8px; left: 12px; z-index: 100; padding: 14px; background: white; color: var(--ink); transform: translateY(-160%); border: 2px solid var(--focus); border-radius: 8px; }
+.skip-link:focus { transform: translateY(0); }
+.footer__policies { padding-bottom: 24px; display: grid; gap: 12px; }
+.footer__policies summary { min-height: 44px; padding-block: 12px; cursor: pointer; }
+.footer__policies p { max-width: 760px; line-height: 1.7; font-size: .88rem; }
+.desktop-nav a, .footer nav a { min-height: 44px; display: inline-flex; align-items: center; }
+@media (max-width: 359px) { .container { width: calc(100% - 24px); } .header__inner { gap: 8px; } .header__actions { gap: 2px; } .brand__text { font-size: 1.1rem; } }
