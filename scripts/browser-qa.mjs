@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { chromium } from "playwright";
 import axe from "axe-core";
 
@@ -30,17 +30,23 @@ for (const locale of locales) {
 console.log(`Translation QA PASS: ${locales.length} complete dictionaries, ${leafCount} localized string values; no fallback`);
 
 const baseUrl = process.env.QA_BASE_URL ?? "http://127.0.0.1:3007";
-const browser = await chromium.launch({ headless: true, ...(existsSync("/usr/bin/chromium") ? { executablePath: "/usr/bin/chromium" } : {}) });
+const browser = await chromium.launch({ headless: true, ...(process.env.QA_BROWSER_PROXY ? { proxy: { server: process.env.QA_BROWSER_PROXY } } : {}), ...(existsSync("/usr/bin/chromium") ? { executablePath: "/usr/bin/chromium" } : {}) });
 const failures = [];
+const results = [];
+const artifactDir = process.env.QA_ARTIFACT_DIR ?? '/tmp/fix-world-auto-qa';
+mkdirSync(artifactDir, { recursive: true });
+const samples = { en:'Windows update error', ko:'LG 세탁기 OE 오류', ja:'プリンター エラー', es:'error de conexión', pt:'erro de conexão', de:'Verbindungsfehler', fr:'erreur de connexion', 'zh-CN':'打印机连接错误', 'zh-TW':'印表機連線錯誤', hi:'कनेक्शन त्रुटि', id:'kesalahan koneksi', it:'errore di connessione', vi:'lỗi kết nối', ar:'خطأ في الاتصال', ru:'ошибка подключения' };
 const ogLocales = { en:"en_US", ko:"ko_KR", ja:"ja_JP", es:"es_ES", pt:"pt_BR", de:"de_DE", fr:"fr_FR", "zh-CN":"zh_CN", "zh-TW":"zh_TW", hi:"hi_IN", id:"id_ID", it:"it_IT", vi:"vi_VN", ar:"ar_AR", ru:"ru_RU" };
-const viewports = [{ name: "mobile", width: 320, height: 812 }, { name: "tablet", width: 900, height: 1000 }, { name: "desktop", width: 1440, height: 1000 }];
+const viewports = [{ name: "mobile", width: 390, height: 812 }, { name: "tablet", width: 768, height: 1000 }, { name: "desktop", width: 1440, height: 1000 }];
 try {
   for (const locale of locales) for (const viewport of viewports) {
     const name = `${viewport.name}-${locale}`;
     const t = dictionaries[locale];
-    const page = await browser.newPage({ viewport: { width: viewport.width, height: viewport.height } });
+    const page = await browser.newPage({ reducedMotion: 'reduce', viewport: { width: viewport.width, height: viewport.height } });
     const errors = [];
     const leaked = [];
+    page.on('console', (message) => { if (message.type() === 'error') errors.push(message.text()); });
+    page.on('response', (response) => { if (response.status() >= 400) errors.push(`${response.status()} ${response.url()}`); });
     page.on("pageerror", (error) => errors.push(error.message));
     page.on("request", (request) => { if (request.method() !== "GET" || request.url().includes("qa-private-input")) leaked.push(request.url()); });
     await page.addInitScript(() => {
@@ -95,10 +101,14 @@ try {
         assert.equal(await selector.evaluate((details) => details.open), false);
         assert.equal(await summary.evaluate((item) => item === document.activeElement), true);
       }
+      if (locale === 'ar') assert.equal(await page.locator('#problem-search').evaluate((input) => getComputedStyle(input).textAlign), 'right', 'Arabic empty placeholder alignment');
       await page.locator('.search-box button').click();
       assert.equal(await page.locator('#problem-search').getAttribute('aria-invalid'), 'true');
       assert.equal(await page.locator('#input-notice').innerText(), t.emptyInput);
-      const identifier = 'qa-private-input E-01 Model X100 HTTP/2 https://example.com/404';
+      await page.locator('#problem-search').fill(samples[locale]);
+      assert.equal(await page.locator('#problem-search').inputValue(), samples[locale]);
+      await page.locator('#problem-search').press('End');
+      const identifier = 'qa-private-input E-01 Model X100 HTTP 404 P0420 ERR_CONNECTION_RESET HTTP/2 https://example.com/404';
       await page.locator('#problem-search').fill(identifier);
       assert.equal(await page.locator('#problem-search').inputValue(), identifier);
       assert.equal(await page.locator('#problem-search').getAttribute('dir'), 'auto');
@@ -111,8 +121,8 @@ try {
         assert.equal(rtl.iconRight, true, 'RTL search icon position'); assert.equal(rtl.brandDir, 'ltr'); assert.equal(rtl.inputDir, 'ltr'); assert.ok(rtl.arrow.startsWith('matrix(-1'), 'RTL arrow');
       }
       await page.locator('.search-box button').click(); assert.equal(await page.locator('#input-notice').innerText(), t.searchPending);
-      await page.locator('.quick-inputs button').first().click(); assert.equal(await page.locator('#input-notice').innerText(), t.quickPending);
-      await page.locator('.category-card').first().click(); assert.equal(await page.locator('#input-notice').innerText(), t.categoryPending);
+      for (const button of await page.locator('.quick-inputs button').all()) { await button.click(); assert.equal(await page.locator('#input-notice').innerText(), t.quickPending); }
+      for (const button of await page.locator('.category-card').all()) { await button.click(); assert.equal(await page.locator('#input-notice').innerText(), t.categoryPending); }
       assert.equal(await page.locator('#problem-search').evaluate((item) => item === document.activeElement), true);
       await page.locator('#problem-search').fill('');
       const contact = page.locator('.footer__contact-link'); const email = await contact.innerText();
@@ -131,6 +141,19 @@ try {
         await page.locator('#mobile-navigation a').first().focus(); await page.keyboard.press('Escape');
         assert.equal(await page.locator('.menu-button').getAttribute('aria-expanded'), 'false');
       }
+      for (const link of await page.locator('.footer-navigation > a').all()) {
+        const href = await link.getAttribute('href'); await link.click();
+        assert.equal(await page.evaluate(() => location.hash), href);
+      }
+      const navigation = viewport.width >= 1100 ? '.desktop-nav' : '#mobile-navigation';
+      if (viewport.width < 1100) await page.locator('.menu-button').click();
+      const navCount = await page.locator(`${navigation} a`).count();
+      for (let index = 0; index < navCount; index++) {
+        if (viewport.width < 1100 && !(await page.locator('#mobile-navigation').count())) await page.locator('.menu-button').click();
+        const link = page.locator(`${navigation} a`).nth(index);
+        const href = await link.getAttribute('href'); await link.click();
+        assert.equal(await page.evaluate(() => location.hash), href);
+      }
       // Audit a stable viewport after disclosure/focus tests; sticky headers can
       // otherwise occlude an unrelated target during axe's hit-testing.
       await page.goto(`${baseUrl}/${locale}`, { waitUntil: 'networkidle' });
@@ -139,6 +162,21 @@ try {
         window.scrollTo(0, 0);
       });
       await page.waitForFunction(() => Math.abs(window.scrollY) < 1);
+      const contentIssues = await page.evaluate(() => {
+        const body = document.body.innerText;
+        const clipping = [...document.querySelectorAll('button,.desktop-nav,.category-card,.footer-navigation,.search-box,.language-link')].filter((item) => item.clientWidth > 0 && item.scrollWidth > item.clientWidth + 2).map((item) => item.className);
+        return { leakage: /undefined|null|\[object Object\]|hero\.title|search\.placeholder|footer\.contact|\uFFFD|\u25A1/.test(body), clipping, ads: document.querySelectorAll('[data-ad-slot],ins.adsbygoogle,iframe[src*="doubleclick"]').length };
+      });
+      assert.equal(contentIssues.leakage, false, 'encoding/key leakage');
+      assert.deepEqual(contentIssues.clipping, [], 'component text/button clipping');
+      assert.equal(contentIssues.ads, 0, 'disabled advertisements expose nothing');
+      const session = await page.context().newCDPSession(page);
+      await session.send('DOM.enable'); await session.send('CSS.enable');
+      const { root } = await session.send('DOM.getDocument');
+      const { nodeId } = await session.send('DOM.querySelector', { nodeId: root.nodeId, selector: 'h1' });
+      const { fonts } = await session.send('CSS.getPlatformFontsForNode', { nodeId });
+      assert.ok(fonts.some((font) => font.glyphCount > 0), 'rendered glyph fonts');
+      await session.detach();
       const undersizedButtons = await page.locator('button').evaluateAll((buttons) => buttons.filter((button) => {
         const box = button.getBoundingClientRect();
         return box.width > 0 && box.height > 0 && (box.width < 44 || box.height < 44);
@@ -149,9 +187,11 @@ try {
       assert.deepEqual(audit.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(',')}`), [], 'accessibility');
       assert.deepEqual(errors, [], 'browser errors'); assert.deepEqual(leaked, [], 'input privacy');
       await page.locator('#problem-search').evaluate((input) => input.blur());
-      if (['ar','ru','de','pt','fr','hi','vi','en','ko'].includes(locale)) await page.screenshot({ path: `/tmp/fix-world-global-${name}.png`, fullPage: true });
+      await page.screenshot({ path: `${artifactDir}/${name}.png`, fullPage: true });
+      writeFileSync(`${artifactDir}/${name}-fonts.json`, JSON.stringify(fonts, null, 2));
+      results.push({ locale, viewport: viewport.name, status: 'PASS', cls: data.cls });
       console.log(`PASS ${name}: lang/direction, translations, selector, SEO, assets, search/contact, accessibility, overflow, CLS ${data.cls}`);
-    } catch (error) { failures.push(`${name}: ${error.message}`); console.error(`FAIL ${name}: ${error.message}`); }
+    } catch (error) { results.push({ locale, viewport: viewport.name, status: 'FAIL', error: error.message }); failures.push(`${name}: ${error.message}`); console.error(`FAIL ${name}: ${error.message}`); }
     await page.close();
   }
   const page = await browser.newPage();
@@ -174,6 +214,6 @@ try {
   }
   console.log('PASS: 15 actual language-switch navigations, Sitemap reciprocal alternates, root default, unknown 404, Chinese redirects');
   await page.close();
-} finally { await browser.close(); }
+} finally { writeFileSync(`${artifactDir}/results.json`, JSON.stringify({ results, failures }, null, 2)); await browser.close(); }
 if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
 console.log('Global browser QA PASS: 45 locale/viewports, translation parity, RTL, SEO/Sitemap, accessibility and retained frontend');

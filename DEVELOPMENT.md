@@ -11,7 +11,7 @@ This repository contains the frontend MVP using Node.js 20.9+ compatible Next.js
 - `npm run lint` — run Biome's maintained JavaScript/TypeScript/React rules.
 - `npm run typecheck` — regenerate Next.js route types and run strict TypeScript checks.
 - `npm run build` — produce and validate the production frontend build.
-- `npm run qa:browser` — test English/Korean mobile and desktop rendering, overflow, metadata, keyboard menu behavior, and WCAG 2.2 AA rules against a running production server.
+- `npm run qa:browser` — test all 15 locales at mobile, tablet, and desktop widths, overflow, metadata, keyboard menu behavior, and WCAG 2.2 AA rules against a running production server.
 
 ## Workflow
 
@@ -23,3 +23,7 @@ This repository contains the frontend MVP using Node.js 20.9+ compatible Next.js
 6. Report changes, executed checks, skipped checks, risks, commit state, and deployment status.
 
 Do not create a worktree for onboarding; use the existing checkout unless explicitly requested. Never commit secrets. Production is forbidden until AUTO QA passes and a human approves deployment.
+
+## Global regression commands
+
+The browser suite now covers all 15 locales at 390/768/1440px, all 225 locale transition pairs, localized input and frontend states, metadata/SEO, Arabic RTL, assets and WCAG 2.2 AA. Use `npm run qa:auto` for the ordered gates, or `qa:translation`, `qa:browser`, `qa:favicon`, `qa:performance`, `qa:live` individually. Set QA_BASE_URL for an existing production server and QA_LIVE_URL for the confirmed deployed site; QA_ARTIFACT_DIR selects evidence storage. Provide browser/system fonts in CI; Playwright and axe are already pinned dependencies. The optional Python font coverage check requires fontTools/fontconfig. Live unavailable exits 2 and cannot be reported as complete QA PASS.

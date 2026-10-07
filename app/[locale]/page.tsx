@@ -20,5 +20,5 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function LocalePage({ params }: PageProps) {
   const { locale } = await params;
   if (!isImplementedLocale(locale)) notFound();
-  return <HomePage locale={locale} />;
+  return <HomePage locale={locale} messages={getMessages(locale)} />;
 }

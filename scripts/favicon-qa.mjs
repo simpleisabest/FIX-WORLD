@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { chromium } from "playwright";
 
@@ -32,7 +32,7 @@ for (const [index, size] of [16, 32, 48].entries()) {
 console.log("Asset QA PASS: preserved source, six PNG dimensions, three ICO frames");
 
 const url = process.env.QA_BASE_URL ?? "http://127.0.0.1:3002";
-const browser = await chromium.launch({ executablePath: "/usr/bin/chromium", headless: true });
+const browser = await chromium.launch({ ...(existsSync("/usr/bin/chromium") ? { executablePath: "/usr/bin/chromium" } : {}), headless: true });
 try {
   const locales = Object.keys(JSON.parse(readFileSync("lib/translations.json", "utf8")));
   for (const locale of locales) {

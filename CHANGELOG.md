@@ -49,3 +49,9 @@ Trust-message validation: lint, typecheck, production build, eight English/Korea
 - Added direction-aware layout/icons and bidi isolation without mirroring logos or changing identifiers. Updated current policy documents; earlier 13-language history is preserved.
 
 Validation: lint, typecheck, production build, 1,380 translated string values, 45 responsive/accessibility scenarios, Arabic RTL regression, actual language navigation, reciprocal SEO/Sitemap, and all-locale light/dark favicon checks PASS. Initial CLS is 0; official brand assets remain unchanged. Hosted deployment status cannot be verified through the environment's blocked GitHub status API.
+
+## 15-language AUTO QA and live test
+
+Expanded reusable regression to 390/768/1440px rendering, all 225 language transition pairs, actual navigation/quick-input/category actions, localized input, font/encoding/clipping evidence, translation sanity, disabled-ad checks, and client dictionary payload checks. Added a live runner and ordered CI-compatible QA command with separate FAIL/BLOCKED exit codes. Fixed all-locale translation data in the client bundle by passing only the current dictionary; added the previously absent disabled AdSlot/configuration foundation outside the Search region, without requests or visible placeholders. Live target is owner-confirmed fixworld.app; current managed proxy returns 403, so live acceptance remains BLOCKED.
+
+Visual QA additionally corrected Arabic-only empty search placeholder alignment; entered Latin identifiers retain automatic LTR direction. Official logos, favicon assets, and English/Korean layouts remain unchanged.

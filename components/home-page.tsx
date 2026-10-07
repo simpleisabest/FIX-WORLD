@@ -32,7 +32,8 @@ import { type FormEvent, useRef, useState } from "react";
 import { Brand } from "./brand";
 import { LanguageSelector } from "./language-selector";
 import type { ImplementedLocale } from "@/lib/i18n";
-import { getMessages } from "@/lib/messages";
+import type { Messages } from "@/lib/messages";
+import { AdSlot } from "./ad-slot";
 import { brandConfig } from "@/lib/brand-config";
 
 
@@ -44,8 +45,7 @@ function BrandText({ text }: { text: string }) {
   return text.split(/(FIX WORLD™?)/u).map((part) => part.startsWith("FIX WORLD") ? <bdi dir="ltr" key={part}>{part}</bdi> : part);
 }
 
-export function HomePage({ locale }: { locale: ImplementedLocale }) {
-  const t = getMessages(locale);
+export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; messages: Messages }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [notice, setNotice] = useState("");
   const [problem, setProblem] = useState("");
@@ -71,7 +71,7 @@ export function HomePage({ locale }: { locale: ImplementedLocale }) {
             {t.nav.map((item, index) => <a href={index === 0 ? "#top" : `#${["", "diagnose", "solutions", "categories", "safety", "community"][index]}`} key={item}>{item}</a>)}
           </nav>
           <div className="header__actions">
-            <LanguageSelector locale={locale} />
+            <LanguageSelector locale={locale} label={t.language} />
             <button ref={menuRef} className="menu-button" type="button" aria-expanded={menuOpen} aria-controls="mobile-navigation" aria-label={menuOpen ? t.closeMenu : t.openMenu} onClick={() => setMenuOpen((open) => !open)}>
               {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
             </button>
@@ -166,11 +166,12 @@ export function HomePage({ locale }: { locale: ImplementedLocale }) {
         </section>
       </main>
 
+      <AdSlot placement="after-content" />
       <footer className="footer" id="community">
         <div className="container footer__top">
           <div><Brand compact /><p className="footer__intro">{t.footerIntro}</p><p className="footer__contact">{t.contactLabel}: <a className="footer__contact-link" href={`mailto:${brandConfig.contactEmail}`} aria-label={`${t.contactLabel}: ${brandConfig.contactEmail}`}><bdi dir="ltr">{brandConfig.contactEmail}</bdi></a></p></div>
           <nav className="footer-navigation" aria-label={t.footerNavigation}>
-            <a href="#diagnose">{t.footer[0]}</a><a href="#safety">{t.footer[1]}</a><a href="#method">{t.footer[2]}</a><details id="community-info"><summary>{t.footer[3]}</summary><p>{t.community}</p></details><details id="privacy"><summary>{t.footer[4]}</summary><p>{t.privacy}</p></details><details id="terms"><summary>{t.footer[5]}</summary><p>{t.terms}</p></details><LanguageSelector locale={locale} />
+            <a href="#diagnose">{t.footer[0]}</a><a href="#safety">{t.footer[1]}</a><a href="#method">{t.footer[2]}</a><details id="community-info"><summary>{t.footer[3]}</summary><p>{t.community}</p></details><details id="privacy"><summary>{t.footer[4]}</summary><p>{t.privacy}</p></details><details id="terms"><summary>{t.footer[5]}</summary><p>{t.terms}</p></details><LanguageSelector locale={locale} label={t.language} />
           </nav>
         </div>
         <div className="container footer__bottom"><p className="footer__legal">© {new Date().getFullYear()} <BrandText text={t.copyright} /></p><p className="footer__runtime"><Cpu aria-hidden="true" size={15} /> {t.runtime}</p></div>

@@ -8,7 +8,16 @@
     "start": "next start",
     "lint": "biome lint .",
     "typecheck": "next typegen && tsc --noEmit",
-    "qa:browser": "node scripts/browser-qa.mjs"
+    "qa:browser": "node scripts/browser-qa.mjs",
+    "qa:favicon": "node scripts/favicon-qa.mjs",
+    "qa:live": "node scripts/live-qa.mjs",
+    "qa:performance": "node scripts/performance-qa.mjs",
+    "qa:translation": "node scripts/translation-qa.mjs",
+    "qa:auto": "node scripts/auto-qa.mjs",
+    "qa:motion": "node scripts/motion-qa.mjs",
+    "qa:language-switch": "node scripts/language-switch-qa.mjs",
+    "qa:report": "node scripts/qa-report.mjs",
+    "qa:logo": "node scripts/logo-qa.mjs"
   },
   "dependencies": {
     "lucide-react": "1.52.0",

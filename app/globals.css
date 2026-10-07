@@ -233,3 +233,5 @@ button { color: inherit; }
   .footer-navigation > details[open] { flex-basis: 100%; }
   .footer-navigation > .language-selector[open] { flex-basis: auto; }
 }
+
+[dir="rtl"] .search-box input:placeholder-shown { text-align: right; }
