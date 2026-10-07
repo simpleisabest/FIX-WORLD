@@ -1,0 +1,28 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs, caches, coverage, and build output
+*.log
+.cache/
+coverage/
+dist/
+build/
+tmp/
+temp/
+
+# Generic dependency directories
+node_modules/
+.venv/
+venv/
+
