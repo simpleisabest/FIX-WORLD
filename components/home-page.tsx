@@ -10,7 +10,6 @@ import {
   CircleCheck,
   ClipboardPaste,
   Code2,
-  Cpu,
   Factory,
   FileSearch,
   Headphones,
@@ -91,7 +90,7 @@ export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; m
             <h1><BrandText text={t.title} /></h1>
             <p className="hero__subtitle">{t.subtitle}</p>
             <h2 className="hero__question">{t.question}</h2>
-            <p className="preview-label">{t.preview}</p>
+            <p className="search-helper">{t.searchHelper}</p>
             <search>
               <form className="search-box" onSubmit={onSearch}>
                 <Search className="search-box__icon" aria-hidden="true" />
@@ -174,7 +173,7 @@ export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; m
             <a href="#diagnose">{t.footer[0]}</a><a href="#safety">{t.footer[1]}</a><a href="#method">{t.footer[2]}</a><details id="community-info"><summary>{t.footer[3]}</summary><p>{t.community}</p></details><details id="privacy"><summary>{t.footer[4]}</summary><p>{t.privacy}</p></details><details id="terms"><summary>{t.footer[5]}</summary><p>{t.terms}</p></details><LanguageSelector locale={locale} label={t.language} universal={t.universal} sourceTitle={t.title} />
           </nav>
         </div>
-        <div className="container footer__bottom"><p className="footer__legal">© {new Date().getFullYear()} <BrandText text={t.copyright} /></p><p className="footer__runtime"><Cpu aria-hidden="true" size={15} /> {t.runtime}</p></div>
+        <div className="container footer__bottom"><p className="footer__legal">© {new Date().getFullYear()} <BrandText text={t.copyright} /></p></div>
       </footer>
     </div>
   );

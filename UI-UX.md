@@ -8,7 +8,7 @@ Monetization must not obscure safety, reorder fixes without evidence, imitate sy
 
 ## Frontend MVP behavior
 
-The homepage follows Header → Hero → What's wrong? → Main Search → Quick Inputs → Trust → Trending → Categories → BEFORE YOU FIX → Step-by-Step → Success Data Empty State → Footer. Empty search input receives localized feedback and input focus. Category selection seeds the local search field and focuses it without sending data or creating category pages. Quick input controls disclose unavailability without collecting files. Footer navigation reaches relevant sections and expandable community, privacy, and terms preview notices. The mobile menu supports Escape and restores focus; a skip link reaches the main landmark. Search and diagnosis have no login, sign-in, or join controls.
+The homepage follows Header → Hero → What's wrong? → Main Search → Quick Inputs → Trust → Trending → Categories → BEFORE YOU FIX → Step-by-Step → Success Data Empty State → Footer. Empty search input receives localized feedback and input focus. Category selection seeds the local search field and focuses it without sending data or creating category pages. Quick input controls disclose unavailability without collecting files. Footer navigation reaches relevant sections and expandable community, privacy, and terms notices. The mobile menu supports Escape and restores focus; a skip link reaches the main landmark. Search and diagnosis have no login, sign-in, or join controls.
 
 ## Official logo placement
 
@@ -33,3 +33,9 @@ The English/Korean Hero trust message now uses 1.35rem (1.8× its former 0.75rem
 ## Global locale controls and RTL
 
 All 15 language choices are available from a shared native disclosure in Header and Footer, showing the current native language and an active check. Escape closes it and restores focus. Arabic reverses meaningful layout/icons using logical properties, while official brand art stays intact and model/code/URL input remains verbatim. Full UI dictionaries share one homepage layout. Unknown routes do not silently show English. No breadcrumb exists in this homepage; no artificial breadcrumb or ad UI was added.
+
+## Customer-facing copy — 2026-10-08
+
+Hero search guidance says “Enter a symptom or error code to find the right solution.” in English and “증상이나 오류 코드를 입력하면 해결 방법을 찾을 수 있습니다.” in Korean, with equivalent guidance in every Core locale. Development-stage status copy and the footer technical-runtime line are removed. Copyright contains the brand and localized rights notice only; the existing white footer, contact and navigation remain intact.
+
+Submitting input explicitly states that diagnosis cannot yet be provided here and that input was not sent or saved. Quick inputs state unavailability without collecting files. Community, Privacy and Terms explain actual availability and safe use without development labels. Privacy distinguishes unsent troubleshooting input/files from the language preference saved on the current device. More Languages invites a preferred language selection; unavailable translations retain the current language with a clear localized notice. These copy changes do not activate diagnosis, uploads, community contributions or translation transport.

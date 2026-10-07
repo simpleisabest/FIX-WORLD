@@ -19,7 +19,8 @@
     "qa:report": "node scripts/qa-report.mjs",
     "qa:logo": "node scripts/logo-qa.mjs",
     "qa:universal-domain": "node scripts/universal-domain-qa.mjs",
-    "qa:universal": "node scripts/universal-browser-qa.mjs"
+    "qa:universal": "node scripts/universal-browser-qa.mjs",
+    "qa:customer-copy": "node scripts/customer-copy-qa.mjs"
   },
   "dependencies": {
     "lucide-react": "1.52.0",

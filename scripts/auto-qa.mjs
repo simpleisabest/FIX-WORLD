@@ -18,7 +18,7 @@ try {
     }
     if (!ready) throw new Error('Local server readiness failed');
   }
-  for (const task of ['qa:browser','qa:universal','qa:language-switch','qa:logo','qa:favicon','qa:performance','qa:motion']) {
+  for (const task of ['qa:browser','qa:customer-copy','qa:universal','qa:language-switch','qa:logo','qa:favicon','qa:performance','qa:motion']) {
     const code = await run('npm',['run',task],env); if (code) process.exitCode=1;
     if (code) break;
   }
