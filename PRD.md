@@ -28,7 +28,7 @@ People cannot reliably map an observed fault to the correct product context, ver
 
 - Safe, accessible, responsive, and understandable under stress.
 - Static/SSR and edge-cache first; graceful degradation without AI.
-- Thirteen synchronized default languages with localized sources where available.
+- Fifteen synchronized default languages with localized sources where available.
 - Privacy minimization, zero-trust input, abuse controls, and measurable provenance.
 - Cost targets and empty-page prohibition from [MASTER.md](MASTER.md).
 
@@ -39,3 +39,7 @@ Phase 0: foundation, ADRs, taxonomy/evidence prototypes, threat model, and accep
 ## Success measures
 
 Measure safe resolution rate, path completion, evidence coverage, citation validity, calibration, unsafe-action prevention, zero-result recovery, return rate for solved UNSOLVED LOOP™ cases, performance, cache hit, known-error hit, AI invocation, and cost per successful resolution. Never optimize engagement at the expense of safety.
+
+## Authorized frontend language scope
+
+The owner authorized the 15-language global architecture: activate all 15 locale homepages with complete UI dictionaries, current-language selector, Arabic RTL, Russian, reciprocal SEO metadata, and Sitemap. English/Korean design, official assets, white footer/contact, anonymous local search behavior, and frontend-only boundaries remain. No backend, authentication, database, AI, production-domain connection, or fabricated data is introduced.

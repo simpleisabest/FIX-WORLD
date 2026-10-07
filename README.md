@@ -19,7 +19,7 @@ Core concepts include ERROR PASSPORT™, ERROR FINGERPRINT™, ERROR DNA™, ERR
 - Simple in front, powerful behind; minimum change and no duplicate systems.
 - Client-side, static/SSR, and edge-cache first; AI last.
 - Official sources, evidence, safety, privacy, and human approval first.
-- Thirteen default languages; SEO, AEO, and GEO considered together.
+- Fifteen default languages; SEO, AEO, and GEO considered together.
 - Production is blocked until AUTO QA passes and a human approves it.
 
 ## Documentation
@@ -32,7 +32,7 @@ Core concepts include ERROR PASSPORT™, ERROR FINGERPRINT™, ERROR DNA™, ERR
 
 ## Frontend MVP
 
-The existing Next.js App Router, React, TypeScript, and plain CSS stack serves English (`/en`) and Korean (`/ko`) with a 13-language expansion registry. The mobile-first homepage includes the requested search, quick inputs, trust, trend empty state, categories, safety checks, steps, outcome empty state, and footer. Search and input controls explain preview availability without sending or storing troubleshooting data. No backend, database, AI engine, authentication, or fabricated statistics are implemented.
+The existing Next.js App Router, React, TypeScript, and plain CSS stack serves all 15 active locale routes from shared components, dictionaries, and metadata, including Arabic RTL and Russian. The mobile-first homepage includes the requested search, quick inputs, trust, trend empty state, categories, safety checks, steps, outcome empty state, and footer. Search and input controls explain preview availability without sending or storing troubleshooting data. No backend, database, AI engine, authentication, or fabricated statistics are implemented.
 
 Run `npm ci`, `npm run lint`, `npm run typecheck`, `npm run build`, then `npm run start` and `npm run qa:browser` in another terminal. In restricted environments use `npm ci --cache /tmp/fix-world-npm-cache`.
 

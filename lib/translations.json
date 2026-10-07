@@ -1,0 +1,1772 @@
+{
+  "en": {
+    "nav": [
+      "Home",
+      "Diagnose",
+      "Solutions",
+      "Product Guide",
+      "Safety",
+      "Community"
+    ],
+    "eyebrow": "Evidence-based troubleshooting",
+    "title": "If it breaks, FIX WORLD.",
+    "question": "What’s wrong?",
+    "skip": "Skip to content",
+    "navigation": "Primary navigation",
+    "mobileNavigation": "Mobile navigation",
+    "footerNavigation": "Footer navigation",
+    "trustLabel": "Trust principles",
+    "emptyInput": "Enter a problem, error code, or symptom first.",
+    "preview": "Frontend preview · Diagnosis is not available yet",
+    "runtime": "Static-first frontend",
+    "categoryPending": "Category selected. Add your model and symptom above; verified results are not available yet.",
+    "privacy": "This preview sends no troubleshooting input, files, or analytics. Keep passwords, personal information, and secrets out of your input.",
+    "terms": "This preview does not provide repair instructions or verified diagnosis. Follow official manufacturer guidance and use qualified professionals for hazardous work.",
+    "community": "Community contributions are not available in this preview. Search and diagnosis will remain available without an account.",
+    "subtitle": "Tell us what happened. We’ll help identify the problem and guide you through safer next steps.",
+    "placeholder": "Describe a problem, error code, or symptom…",
+    "search": "Find a fix",
+    "quickLabel": "Or start with",
+    "quick": [
+      "Photo",
+      "Screenshot",
+      "Error Code",
+      "Paste Log",
+      "Audio",
+      "Select Device"
+    ],
+    "searchPending": "This frontend preview does not run diagnosis yet. Your input was not sent or stored.",
+    "quickPending": "This input method is prepared for a later, security-reviewed phase. No file or data was collected.",
+    "trust": [
+      [
+        "Verified sources",
+        "Every published fix links back to reviewed evidence."
+      ],
+      [
+        "Official manuals",
+        "Manufacturer and standards documentation comes first."
+      ],
+      [
+        "Evidence-based",
+        "Confidence is shown honestly—never implied as certainty."
+      ],
+      [
+        "Safety first",
+        "Risk checks come before repair steps."
+      ]
+    ],
+    "trending": "Trending problems",
+    "trendingBody": "Verified trend data will appear here once the evidence pipeline is live.",
+    "trendingTag": "No verified trend data yet",
+    "categories": "Explore categories",
+    "categoriesBody": "Start with the type of product or system you need help with.",
+    "categoryNames": [
+      "Home Appliances",
+      "Computers & IT",
+      "Phones & Tablets",
+      "Automotive",
+      "Industrial Equipment",
+      "Agricultural Machinery",
+      "Printers & Office",
+      "Smart Home & IoT",
+      "Programming & Development",
+      "More"
+    ],
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "Safety checks come first.",
+    "safetyBody": "Published fix paths will include electrical, mechanical, data-loss, warranty, and professional-service checks before any step.",
+    "safetyPoints": [
+      "Clear risk level",
+      "Backup and rollback guidance",
+      "Stop and escalate when needed"
+    ],
+    "methodEyebrow": "How it works",
+    "methodTitle": "From problem to verified outcome",
+    "steps": [
+      "Identify",
+      "Diagnose",
+      "Check Safety",
+      "Fix",
+      "Verify"
+    ],
+    "stepDescriptions": [
+      "Match the exact device and signal.",
+      "Ask only useful questions.",
+      "Review risks before action.",
+      "Follow the safest evidence-backed path.",
+      "Confirm the result or keep investigating."
+    ],
+    "successEyebrow": "Real success data",
+    "successTitle": "No invented numbers. Ever.",
+    "successBody": "Resolution outcomes will be shown after verified fixes are live and enough privacy-safe data exists.",
+    "successBadge": "Awaiting verified outcome data",
+    "footerIntro": "Safer answers for the things that break.",
+    "contactLabel": "Contact",
+    "footer": [
+      "Service",
+      "Safety",
+      "Methodology",
+      "Community",
+      "Privacy",
+      "Terms",
+      "Language"
+    ],
+    "copyright": "FIX WORLD™. Foundation preview—no production diagnosis is active.",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "seoDescription": "Identify device, software, and system problems with safer, evidence-based troubleshooting paths."
+  },
+  "ko": {
+    "nav": [
+      "홈",
+      "진단",
+      "해결 방법",
+      "제품 가이드",
+      "안전",
+      "커뮤니티"
+    ],
+    "eyebrow": "근거 기반 문제 해결",
+    "title": "고장나면 FIX WORLD.",
+    "question": "무엇이 고장났나요?",
+    "skip": "본문으로 바로가기",
+    "navigation": "주요 메뉴",
+    "mobileNavigation": "모바일 메뉴",
+    "footerNavigation": "하단 메뉴",
+    "trustLabel": "신뢰 원칙",
+    "emptyInput": "문제, 오류 코드 또는 증상을 먼저 입력하세요.",
+    "preview": "프런트엔드 미리보기 · 진단 기능은 아직 제공되지 않습니다",
+    "runtime": "정적 우선 프런트엔드",
+    "categoryPending": "카테고리를 선택했습니다. 위 입력란에 모델과 증상을 추가하세요. 검증된 결과는 아직 제공되지 않습니다.",
+    "privacy": "이 미리보기는 문제 입력, 파일 또는 분석 데이터를 전송하지 않습니다. 비밀번호, 개인정보 및 비밀 정보를 입력하지 마세요.",
+    "terms": "이 미리보기는 수리 지침이나 검증된 진단을 제공하지 않습니다. 공식 제조사 지침을 따르고 위험한 작업은 전문가에게 맡기세요.",
+    "community": "이 미리보기에서는 커뮤니티 글쓰기를 제공하지 않습니다. 검색과 진단은 계정 없이 이용할 수 있도록 제공할 예정입니다.",
+    "subtitle": "어떤 일이 있었는지 알려주세요. 문제를 식별하고 더 안전한 다음 단계를 찾도록 도와드립니다.",
+    "placeholder": "문제, 오류 코드 또는 증상을 입력하세요…",
+    "search": "해결 방법 찾기",
+    "quickLabel": "다른 방법으로 시작하기",
+    "quick": [
+      "사진",
+      "스크린샷",
+      "오류 코드",
+      "로그 붙여넣기",
+      "오디오",
+      "기기 선택"
+    ],
+    "searchPending": "이 프론트엔드 미리보기에서는 아직 진단을 실행하지 않습니다. 입력 내용은 전송되거나 저장되지 않았습니다.",
+    "quickPending": "이 입력 방식은 보안 검토를 거친 이후 단계에서 제공됩니다. 파일이나 데이터는 수집되지 않았습니다.",
+    "trust": [
+      [
+        "검증된 출처",
+        "게시되는 모든 해결책은 검토된 근거로 연결됩니다."
+      ],
+      [
+        "공식 매뉴얼",
+        "제조사와 표준 문서를 가장 먼저 확인합니다."
+      ],
+      [
+        "근거 중심",
+        "신뢰 수준을 과장하거나 확실한 사실처럼 표현하지 않습니다."
+      ],
+      [
+        "안전 우선",
+        "수리 단계보다 위험 확인을 먼저 진행합니다."
+      ]
+    ],
+    "trending": "주요 문제",
+    "trendingBody": "근거 파이프라인이 가동되면 검증된 트렌드 데이터가 여기에 표시됩니다.",
+    "trendingTag": "검증된 트렌드 데이터 없음",
+    "categories": "카테고리 살펴보기",
+    "categoriesBody": "도움이 필요한 제품 또는 시스템 유형을 선택하세요.",
+    "categoryNames": [
+      "생활 가전",
+      "컴퓨터 & IT",
+      "휴대폰 & 태블릿",
+      "자동차",
+      "산업 장비",
+      "농업 기계",
+      "프린터 & 사무기기",
+      "스마트 홈 & IoT",
+      "프로그래밍 & 개발",
+      "더 보기"
+    ],
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "항상 안전을 먼저 확인합니다.",
+    "safetyBody": "공개될 해결 경로에는 조치 전 전기, 기계, 데이터 손실, 보증 및 전문가 작업 필요 여부 확인이 포함됩니다.",
+    "safetyPoints": [
+      "명확한 위험 수준",
+      "백업 및 되돌리기 안내",
+      "필요할 때 중단하고 전문가에게 연결"
+    ],
+    "methodEyebrow": "이용 방법",
+    "methodTitle": "문제에서 검증된 결과까지",
+    "steps": [
+      "식별",
+      "진단",
+      "안전 확인",
+      "해결",
+      "검증"
+    ],
+    "stepDescriptions": [
+      "정확한 기기와 신호를 찾습니다.",
+      "꼭 필요한 질문만 합니다.",
+      "조치 전에 위험을 확인합니다.",
+      "근거가 있는 가장 안전한 경로를 따릅니다.",
+      "결과를 확인하거나 조사를 계속합니다."
+    ],
+    "successEyebrow": "실제 성공 데이터",
+    "successTitle": "검증되지 않은 숫자는 표시하지 않습니다.",
+    "successBody": "검증된 해결 방법이 공개되고 개인정보를 보호하는 충분한 데이터가 확보된 뒤 결과를 표시합니다.",
+    "successBadge": "검증된 결과 데이터 대기 중",
+    "footerIntro": "고장 난 모든 것을 위한 더 안전한 답.",
+    "contactLabel": "상담·문의",
+    "footer": [
+      "서비스",
+      "안전",
+      "방법론",
+      "커뮤니티",
+      "개인정보",
+      "이용약관",
+      "언어"
+    ],
+    "copyright": "FIX WORLD™. Foundation 미리보기—실제 진단 기능은 아직 활성화되지 않았습니다.",
+    "openMenu": "메뉴 열기",
+    "closeMenu": "메뉴 닫기",
+    "language": "언어",
+    "seoDescription": "기기, 소프트웨어, 시스템 문제를 식별하고 근거 기반의 안전한 해결 경로를 확인하세요."
+  },
+  "ja": {
+    "eyebrow": "根拠に基づく問題解決",
+    "title": "故障したら、FIX WORLD。",
+    "question": "何が故障しましたか？",
+    "skip": "本文へ移動",
+    "navigation": "メインナビゲーション",
+    "mobileNavigation": "モバイルナビゲーション",
+    "footerNavigation": "フッターナビゲーション",
+    "trustLabel": "信頼の原則",
+    "emptyInput": "問題、エラーコード、症状を入力してください。",
+    "preview": "フロントエンドのプレビュー · 診断機能はまだ利用できません",
+    "runtime": "静的配信を優先するフロントエンド",
+    "categoryPending": "カテゴリを選択しました。上の欄にモデルと症状を追加してください。検証済みの結果はまだありません。",
+    "privacy": "このプレビューでは、入力、ファイル、分析データを送信しません。パスワード、個人情報、秘密情報を入力しないでください。",
+    "terms": "このプレビューは修理手順や検証済みの診断を提供しません。メーカーの公式指針に従い、危険な作業は専門家に依頼してください。",
+    "community": "このプレビューではコミュニティへの投稿は利用できません。検索と診断はアカウントなしで利用できるようになります。",
+    "subtitle": "何が起きたか教えてください。問題を特定し、より安全な次の手順を見つけるお手伝いをします。",
+    "placeholder": "問題、エラーコード、症状を入力…",
+    "search": "解決方法を探す",
+    "quickLabel": "別の方法で始める",
+    "searchPending": "このプレビューでは診断を実行しません。入力は送信も保存もされていません。",
+    "quickPending": "この入力方法はセキュリティ審査後に提供されます。ファイルやデータは収集されていません。",
+    "trending": "注目の問題",
+    "trendingBody": "根拠の収集・審査が始まると、検証済みの傾向がここに表示されます。",
+    "trendingTag": "検証済みの傾向データはまだありません",
+    "categories": "カテゴリを探す",
+    "categoriesBody": "支援が必要な製品やシステムの種類を選んでください。",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "安全確認が最優先です。",
+    "safetyBody": "公開する解決手順には、電気、機械、データ損失、保証、専門家への依頼が必要かどうかの確認を含めます。",
+    "methodEyebrow": "使い方",
+    "methodTitle": "問題から検証済みの結果へ",
+    "successEyebrow": "実際の解決データ",
+    "successTitle": "架空の数値は表示しません。",
+    "successBody": "検証済みの解決方法を公開し、プライバシーを保護した十分なデータが集まってから結果を表示します。",
+    "successBadge": "検証済みの結果データを待っています",
+    "footerIntro": "故障したものに、より安全な答えを。",
+    "contactLabel": "お問い合わせ",
+    "copyright": "FIX WORLD™。基盤プレビュー — 実際の診断はまだ稼働していません。",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "language": "言語",
+    "seoDescription": "機器、ソフトウェア、システムの問題を、根拠に基づく安全な手順で特定します。",
+    "nav": [
+      "ホーム",
+      "診断",
+      "解決方法",
+      "製品ガイド",
+      "安全",
+      "コミュニティ"
+    ],
+    "quick": [
+      "写真",
+      "スクリーンショット",
+      "エラーコード",
+      "ログを貼り付け",
+      "音声",
+      "機器を選択"
+    ],
+    "trust": [
+      [
+        "検証済みの出典",
+        "公開する解決方法は、審査済みの根拠にリンクします。"
+      ],
+      [
+        "公式マニュアル",
+        "メーカーや標準規格の文書を優先します。"
+      ],
+      [
+        "根拠を重視",
+        "信頼度を正直に示し、確実性を装いません。"
+      ],
+      [
+        "安全第一",
+        "修理手順の前にリスクを確認します。"
+      ]
+    ],
+    "categoryNames": [
+      "家電",
+      "コンピューター・IT",
+      "スマートフォン・タブレット",
+      "自動車",
+      "産業機器",
+      "農業機械",
+      "プリンター・事務機器",
+      "スマートホーム・IoT",
+      "プログラミング・開発",
+      "その他"
+    ],
+    "safetyPoints": [
+      "明確なリスクレベル",
+      "バックアップと復元の案内",
+      "必要なら中止し専門家へ"
+    ],
+    "steps": [
+      "特定",
+      "診断",
+      "安全確認",
+      "解決",
+      "検証"
+    ],
+    "stepDescriptions": [
+      "正確な機器と信号を照合します。",
+      "役立つ質問だけをします。",
+      "実行前にリスクを確認します。",
+      "根拠のある最も安全な手順に従います。",
+      "結果を確認し、必要なら調査を続けます。"
+    ],
+    "footer": [
+      "サービス",
+      "安全",
+      "方法論",
+      "コミュニティ",
+      "プライバシー",
+      "利用規約",
+      "言語"
+    ]
+  },
+  "es": {
+    "eyebrow": "Resolución de problemas basada en evidencias",
+    "title": "Si se avería, FIX WORLD.",
+    "question": "¿Qué falla?",
+    "skip": "Saltar al contenido",
+    "navigation": "Navegación principal",
+    "mobileNavigation": "Navegación móvil",
+    "footerNavigation": "Navegación del pie de página",
+    "trustLabel": "Principios de confianza",
+    "emptyInput": "Introduce primero un problema, código de error o síntoma.",
+    "preview": "Vista previa del frontend · El diagnóstico aún no está disponible",
+    "runtime": "Frontend con prioridad estática",
+    "categoryPending": "Categoría seleccionada. Añade el modelo y el síntoma arriba; aún no hay resultados verificados.",
+    "privacy": "Esta vista previa no envía datos introducidos, archivos ni analíticas. No introduzcas contraseñas, datos personales ni secretos.",
+    "terms": "Esta vista previa no ofrece instrucciones de reparación ni diagnósticos verificados. Sigue las indicaciones oficiales del fabricante y recurre a profesionales para trabajos peligrosos.",
+    "community": "Las aportaciones a la comunidad aún no están disponibles. La búsqueda y el diagnóstico seguirán disponibles sin cuenta.",
+    "subtitle": "Cuéntanos qué ocurrió. Te ayudaremos a identificar el problema y a encontrar pasos más seguros.",
+    "placeholder": "Describe un problema, código de error o síntoma…",
+    "search": "Buscar una solución",
+    "quickLabel": "O empieza con",
+    "searchPending": "Esta vista previa no ejecuta diagnósticos. Tu entrada no se ha enviado ni guardado.",
+    "quickPending": "Este método se ofrecerá tras una revisión de seguridad. No se ha recopilado ningún archivo ni dato.",
+    "trending": "Problemas destacados",
+    "trendingBody": "Las tendencias verificadas aparecerán aquí cuando comience la revisión de evidencias.",
+    "trendingTag": "Aún no hay datos de tendencias verificados",
+    "categories": "Explorar categorías",
+    "categoriesBody": "Elige el tipo de producto o sistema con el que necesitas ayuda.",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "La seguridad es lo primero.",
+    "safetyBody": "Las soluciones publicadas incluirán comprobaciones eléctricas, mecánicas, de pérdida de datos, garantía y necesidad de asistencia profesional antes de cualquier paso.",
+    "methodEyebrow": "Cómo funciona",
+    "methodTitle": "Del problema al resultado verificado",
+    "successEyebrow": "Datos reales de resolución",
+    "successTitle": "Nunca inventamos cifras.",
+    "successBody": "Los resultados se mostrarán cuando existan soluciones verificadas y suficientes datos que protejan la privacidad.",
+    "successBadge": "Esperando datos de resultados verificados",
+    "footerIntro": "Respuestas más seguras para lo que se avería.",
+    "contactLabel": "Contacto",
+    "copyright": "FIX WORLD™. Vista previa de la base — el diagnóstico real aún no está activo.",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "seoDescription": "Identifica problemas de dispositivos, software y sistemas con soluciones más seguras basadas en evidencias.",
+    "nav": [
+      "Inicio",
+      "Diagnóstico",
+      "Soluciones",
+      "Guía de productos",
+      "Seguridad",
+      "Comunidad"
+    ],
+    "quick": [
+      "Foto",
+      "Captura de pantalla",
+      "Código de error",
+      "Pegar registro",
+      "Audio",
+      "Elegir dispositivo"
+    ],
+    "trust": [
+      [
+        "Fuentes verificadas",
+        "Cada solución publicada enlaza con evidencias revisadas."
+      ],
+      [
+        "Manuales oficiales",
+        "Priorizamos la documentación de fabricantes y normas."
+      ],
+      [
+        "Basado en evidencias",
+        "Mostramos la confianza con honestidad, sin fingir certeza."
+      ],
+      [
+        "Seguridad primero",
+        "Comprobamos los riesgos antes de reparar."
+      ]
+    ],
+    "categoryNames": [
+      "Electrodomésticos",
+      "Informática y TI",
+      "Móviles y tabletas",
+      "Automoción",
+      "Equipos industriales",
+      "Maquinaria agrícola",
+      "Impresoras y oficina",
+      "Hogar inteligente e IoT",
+      "Programación y desarrollo",
+      "Más"
+    ],
+    "safetyPoints": [
+      "Nivel de riesgo claro",
+      "Guía de copia de seguridad y reversión",
+      "Detenerse y pedir ayuda si es necesario"
+    ],
+    "steps": [
+      "Identificar",
+      "Diagnosticar",
+      "Comprobar seguridad",
+      "Resolver",
+      "Verificar"
+    ],
+    "stepDescriptions": [
+      "Identifica el dispositivo y la señal exactos.",
+      "Responde solo a preguntas útiles.",
+      "Revisa los riesgos antes de actuar.",
+      "Sigue el camino más seguro respaldado por evidencias.",
+      "Confirma el resultado o sigue investigando."
+    ],
+    "footer": [
+      "Servicio",
+      "Seguridad",
+      "Metodología",
+      "Comunidad",
+      "Privacidad",
+      "Condiciones",
+      "Idioma"
+    ]
+  },
+  "pt": {
+    "eyebrow": "Resolução de problemas baseada em evidências",
+    "title": "Se quebrar, FIX WORLD.",
+    "question": "O que não funciona?",
+    "skip": "Ir para o conteúdo",
+    "navigation": "Navegação principal",
+    "mobileNavigation": "Navegação móvel",
+    "footerNavigation": "Navegação do rodapé",
+    "trustLabel": "Princípios de confiança",
+    "emptyInput": "Digite primeiro um problema, código de erro ou sintoma.",
+    "preview": "Prévia do frontend · O diagnóstico ainda não está disponível",
+    "runtime": "Frontend com prioridade estática",
+    "categoryPending": "Categoria selecionada. Adicione o modelo e o sintoma acima; ainda não há resultados verificados.",
+    "privacy": "Esta prévia não envia entradas, arquivos ou dados de análise. Não digite senhas, informações pessoais ou segredos.",
+    "terms": "Esta prévia não fornece instruções de reparo nem diagnósticos verificados. Siga as orientações oficiais do fabricante e procure profissionais para trabalhos perigosos.",
+    "community": "As contribuições à comunidade ainda não estão disponíveis. A busca e o diagnóstico continuarão disponíveis sem conta.",
+    "subtitle": "Conte o que aconteceu. Ajudaremos a identificar o problema e a encontrar os próximos passos mais seguros.",
+    "placeholder": "Descreva um problema, código de erro ou sintoma…",
+    "search": "Encontrar solução",
+    "quickLabel": "Ou comece com",
+    "searchPending": "Esta prévia não executa diagnósticos. Sua entrada não foi enviada nem armazenada.",
+    "quickPending": "Este método será disponibilizado após uma revisão de segurança. Nenhum arquivo ou dado foi coletado.",
+    "trending": "Problemas em destaque",
+    "trendingBody": "Tendências verificadas aparecerão aqui quando a revisão de evidências estiver ativa.",
+    "trendingTag": "Ainda não há dados de tendências verificados",
+    "categories": "Explorar categorias",
+    "categoriesBody": "Escolha o tipo de produto ou sistema para o qual precisa de ajuda.",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "A segurança vem primeiro.",
+    "safetyBody": "As soluções publicadas incluirão verificações elétricas, mecânicas, de perda de dados, garantia e necessidade de assistência profissional antes de qualquer etapa.",
+    "methodEyebrow": "Como funciona",
+    "methodTitle": "Do problema ao resultado verificado",
+    "successEyebrow": "Dados reais de resolução",
+    "successTitle": "Nunca inventamos números.",
+    "successBody": "Os resultados serão exibidos quando houver soluções verificadas e dados suficientes que protejam a privacidade.",
+    "successBadge": "Aguardando dados de resultados verificados",
+    "footerIntro": "Respostas mais seguras para o que quebra.",
+    "contactLabel": "Contato",
+    "copyright": "FIX WORLD™. Prévia da base — o diagnóstico real ainda não está ativo.",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "language": "Idioma",
+    "seoDescription": "Identifique problemas de dispositivos, software e sistemas com caminhos mais seguros baseados em evidências.",
+    "nav": [
+      "Início",
+      "Diagnóstico",
+      "Soluções",
+      "Guia de produtos",
+      "Segurança",
+      "Comunidade"
+    ],
+    "quick": [
+      "Foto",
+      "Captura de tela",
+      "Código de erro",
+      "Colar registro",
+      "Áudio",
+      "Selecionar dispositivo"
+    ],
+    "trust": [
+      [
+        "Fontes verificadas",
+        "Cada solução publicada aponta para evidências revisadas."
+      ],
+      [
+        "Manuais oficiais",
+        "A documentação de fabricantes e normas vem primeiro."
+      ],
+      [
+        "Baseado em evidências",
+        "A confiança é apresentada com honestidade, sem fingir certeza."
+      ],
+      [
+        "Segurança primeiro",
+        "Os riscos são verificados antes do reparo."
+      ]
+    ],
+    "categoryNames": [
+      "Eletrodomésticos",
+      "Computadores e TI",
+      "Celulares e tablets",
+      "Automóveis",
+      "Equipamentos industriais",
+      "Máquinas agrícolas",
+      "Impressoras e escritório",
+      "Casa inteligente e IoT",
+      "Programação e desenvolvimento",
+      "Mais"
+    ],
+    "safetyPoints": [
+      "Nível de risco claro",
+      "Orientações de backup e reversão",
+      "Parar e buscar ajuda quando necessário"
+    ],
+    "steps": [
+      "Identificar",
+      "Diagnosticar",
+      "Verificar segurança",
+      "Resolver",
+      "Verificar"
+    ],
+    "stepDescriptions": [
+      "Identifique o dispositivo e o sinal exatos.",
+      "Responda apenas a perguntas úteis.",
+      "Revise os riscos antes de agir.",
+      "Siga o caminho mais seguro baseado em evidências.",
+      "Confirme o resultado ou continue investigando."
+    ],
+    "footer": [
+      "Serviço",
+      "Segurança",
+      "Metodologia",
+      "Comunidade",
+      "Privacidade",
+      "Termos",
+      "Idioma"
+    ]
+  },
+  "de": {
+    "eyebrow": "Evidenzbasierte Fehlerbehebung",
+    "title": "Wenn etwas kaputtgeht: FIX WORLD.",
+    "question": "Was funktioniert nicht?",
+    "skip": "Zum Inhalt springen",
+    "navigation": "Hauptnavigation",
+    "mobileNavigation": "Mobile Navigation",
+    "footerNavigation": "Fußzeilennavigation",
+    "trustLabel": "Vertrauensgrundsätze",
+    "emptyInput": "Gib zuerst ein Problem, einen Fehlercode oder ein Symptom ein.",
+    "preview": "Frontend-Vorschau · Diagnose noch nicht verfügbar",
+    "runtime": "Frontend mit statischer Bereitstellung",
+    "categoryPending": "Kategorie ausgewählt. Ergänze oben Modell und Symptom; geprüfte Ergebnisse sind noch nicht verfügbar.",
+    "privacy": "Diese Vorschau sendet keine Eingaben, Dateien oder Analysedaten. Gib keine Passwörter, persönlichen Daten oder Geheimnisse ein.",
+    "terms": "Diese Vorschau bietet keine Reparaturanweisungen oder geprüften Diagnosen. Befolge offizielle Herstellerhinweise und beauftrage Fachleute mit gefährlichen Arbeiten.",
+    "community": "Community-Beiträge sind noch nicht verfügbar. Suche und Diagnose bleiben ohne Konto zugänglich.",
+    "subtitle": "Beschreibe, was passiert ist. Wir helfen dir, das Problem zu erkennen und sicherere nächste Schritte zu finden.",
+    "placeholder": "Problem, Fehlercode oder Symptom beschreiben…",
+    "search": "Lösung finden",
+    "quickLabel": "Oder beginne mit",
+    "searchPending": "Diese Vorschau führt keine Diagnose aus. Deine Eingabe wurde weder gesendet noch gespeichert.",
+    "quickPending": "Diese Eingabeart wird nach einer Sicherheitsprüfung angeboten. Es wurden keine Dateien oder Daten erfasst.",
+    "trending": "Aktuelle Probleme",
+    "trendingBody": "Geprüfte Trends erscheinen hier, sobald die Evidenzprüfung aktiv ist.",
+    "trendingTag": "Noch keine geprüften Trenddaten",
+    "categories": "Kategorien erkunden",
+    "categoriesBody": "Wähle die Art des Produkts oder Systems, bei dem du Hilfe brauchst.",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "Sicherheit kommt zuerst.",
+    "safetyBody": "Veröffentlichte Lösungswege prüfen vor jedem Schritt elektrische und mechanische Gefahren, Datenverlust, Garantie und nötigen Fachservice.",
+    "methodEyebrow": "So funktioniert es",
+    "methodTitle": "Vom Problem zum geprüften Ergebnis",
+    "successEyebrow": "Echte Lösungsdaten",
+    "successTitle": "Keine erfundenen Zahlen. Niemals.",
+    "successBody": "Ergebnisse erscheinen erst, wenn geprüfte Lösungen und genügend datenschutzkonforme Daten vorliegen.",
+    "successBadge": "Warten auf geprüfte Ergebnisdaten",
+    "footerIntro": "Sicherere Antworten für Dinge, die kaputtgehen.",
+    "contactLabel": "Kontakt",
+    "copyright": "FIX WORLD™. Grundlagenvorschau — die echte Diagnose ist noch nicht aktiv.",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "language": "Sprache",
+    "seoDescription": "Erkenne Geräte-, Software- und Systemprobleme mit sichereren, evidenzbasierten Lösungswegen.",
+    "nav": [
+      "Start",
+      "Diagnose",
+      "Lösungen",
+      "Produktleitfaden",
+      "Sicherheit",
+      "Community"
+    ],
+    "quick": [
+      "Foto",
+      "Bildschirmfoto",
+      "Fehlercode",
+      "Protokoll einfügen",
+      "Audio",
+      "Gerät auswählen"
+    ],
+    "trust": [
+      [
+        "Geprüfte Quellen",
+        "Jede veröffentlichte Lösung verweist auf geprüfte Belege."
+      ],
+      [
+        "Offizielle Handbücher",
+        "Hersteller- und Normendokumentation hat Vorrang."
+      ],
+      [
+        "Evidenzbasiert",
+        "Vertrauen wird ehrlich gezeigt, ohne Gewissheit vorzutäuschen."
+      ],
+      [
+        "Sicherheit zuerst",
+        "Risiken werden vor Reparaturschritten geprüft."
+      ]
+    ],
+    "categoryNames": [
+      "Haushaltsgeräte",
+      "Computer und IT",
+      "Handys und Tablets",
+      "Fahrzeuge",
+      "Industrieanlagen",
+      "Landmaschinen",
+      "Drucker und Büro",
+      "Smart Home und IoT",
+      "Programmierung und Entwicklung",
+      "Mehr"
+    ],
+    "safetyPoints": [
+      "Klare Risikostufe",
+      "Hinweise zu Sicherung und Rücknahme",
+      "Bei Bedarf stoppen und Fachhilfe holen"
+    ],
+    "steps": [
+      "Identifizieren",
+      "Diagnostizieren",
+      "Sicherheit prüfen",
+      "Beheben",
+      "Überprüfen"
+    ],
+    "stepDescriptions": [
+      "Gerät und Signal genau zuordnen.",
+      "Nur hilfreiche Fragen stellen.",
+      "Risiken vor dem Handeln prüfen.",
+      "Dem sichersten belegten Lösungsweg folgen.",
+      "Ergebnis bestätigen oder weiter untersuchen."
+    ],
+    "footer": [
+      "Service",
+      "Sicherheit",
+      "Methodik",
+      "Community",
+      "Datenschutz",
+      "Nutzungsbedingungen",
+      "Sprache"
+    ]
+  },
+  "fr": {
+    "eyebrow": "Dépannage fondé sur des preuves",
+    "title": "En cas de panne, FIX WORLD.",
+    "question": "Qu’est-ce qui ne va pas ?",
+    "skip": "Aller au contenu",
+    "navigation": "Navigation principale",
+    "mobileNavigation": "Navigation mobile",
+    "footerNavigation": "Navigation du pied de page",
+    "trustLabel": "Principes de confiance",
+    "emptyInput": "Saisissez d’abord un problème, un code d’erreur ou un symptôme.",
+    "preview": "Aperçu du frontend · Le diagnostic n’est pas encore disponible",
+    "runtime": "Frontend privilégiant le statique",
+    "categoryPending": "Catégorie sélectionnée. Ajoutez le modèle et le symptôme ci-dessus ; aucun résultat vérifié n’est encore disponible.",
+    "privacy": "Cet aperçu n’envoie aucune saisie, aucun fichier ni donnée d’analyse. Ne saisissez pas de mots de passe, données personnelles ou secrets.",
+    "terms": "Cet aperçu ne fournit ni instructions de réparation ni diagnostic vérifié. Suivez les consignes officielles du fabricant et faites appel à des professionnels pour les travaux dangereux.",
+    "community": "Les contributions à la communauté ne sont pas encore disponibles. La recherche et le diagnostic resteront accessibles sans compte.",
+    "subtitle": "Racontez ce qui s’est passé. Nous vous aiderons à identifier le problème et à trouver des étapes plus sûres.",
+    "placeholder": "Décrivez un problème, un code d’erreur ou un symptôme…",
+    "search": "Trouver une solution",
+    "quickLabel": "Ou commencez par",
+    "searchPending": "Cet aperçu n’effectue pas de diagnostic. Votre saisie n’a été ni envoyée ni enregistrée.",
+    "quickPending": "Cette méthode sera proposée après une vérification de sécurité. Aucun fichier ni aucune donnée n’a été collecté.",
+    "trending": "Problèmes du moment",
+    "trendingBody": "Les tendances vérifiées apparaîtront ici lorsque l’examen des preuves sera actif.",
+    "trendingTag": "Aucune tendance vérifiée pour le moment",
+    "categories": "Explorer les catégories",
+    "categoriesBody": "Choisissez le type de produit ou de système pour lequel vous avez besoin d’aide.",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "La sécurité avant tout.",
+    "safetyBody": "Les solutions publiées incluront des vérifications des risques électriques, mécaniques, de perte de données, de garantie et du besoin d’assistance professionnelle avant toute étape.",
+    "methodEyebrow": "Comment ça marche",
+    "methodTitle": "Du problème au résultat vérifié",
+    "successEyebrow": "Données réelles de résolution",
+    "successTitle": "Jamais de chiffres inventés.",
+    "successBody": "Les résultats seront affichés après la publication de solutions vérifiées et la collecte de données suffisantes respectant la vie privée.",
+    "successBadge": "En attente de résultats vérifiés",
+    "footerIntro": "Des réponses plus sûres pour ce qui tombe en panne.",
+    "contactLabel": "Contact",
+    "copyright": "FIX WORLD™. Aperçu initial — le diagnostic réel n’est pas encore actif.",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "language": "Langue",
+    "seoDescription": "Identifiez les problèmes d’appareils, de logiciels et de systèmes grâce à des solutions plus sûres fondées sur des preuves.",
+    "nav": [
+      "Accueil",
+      "Diagnostic",
+      "Solutions",
+      "Guide des produits",
+      "Sécurité",
+      "Communauté"
+    ],
+    "quick": [
+      "Photo",
+      "Capture d’écran",
+      "Code d’erreur",
+      "Coller un journal",
+      "Audio",
+      "Choisir un appareil"
+    ],
+    "trust": [
+      [
+        "Sources vérifiées",
+        "Chaque solution publiée renvoie à des preuves examinées."
+      ],
+      [
+        "Manuels officiels",
+        "Les documents des fabricants et des normes sont prioritaires."
+      ],
+      [
+        "Fondé sur des preuves",
+        "La confiance est présentée honnêtement, sans prétendre à la certitude."
+      ],
+      [
+        "Sécurité d’abord",
+        "Les risques sont vérifiés avant toute réparation."
+      ]
+    ],
+    "categoryNames": [
+      "Électroménager",
+      "Informatique et TI",
+      "Téléphones et tablettes",
+      "Automobile",
+      "Équipements industriels",
+      "Machines agricoles",
+      "Imprimantes et bureau",
+      "Maison connectée et IoT",
+      "Programmation et développement",
+      "Plus"
+    ],
+    "safetyPoints": [
+      "Niveau de risque clair",
+      "Conseils de sauvegarde et de retour arrière",
+      "Arrêter et demander de l’aide si nécessaire"
+    ],
+    "steps": [
+      "Identifier",
+      "Diagnostiquer",
+      "Vérifier la sécurité",
+      "Résoudre",
+      "Vérifier"
+    ],
+    "stepDescriptions": [
+      "Identifier précisément l’appareil et le signal.",
+      "Poser uniquement des questions utiles.",
+      "Examiner les risques avant d’agir.",
+      "Suivre la voie la plus sûre étayée par des preuves.",
+      "Confirmer le résultat ou poursuivre l’enquête."
+    ],
+    "footer": [
+      "Service",
+      "Sécurité",
+      "Méthodologie",
+      "Communauté",
+      "Confidentialité",
+      "Conditions",
+      "Langue"
+    ]
+  },
+  "zh-CN": {
+    "eyebrow": "基于证据的故障排查",
+    "title": "出故障，就找 FIX WORLD。",
+    "question": "哪里出了问题？",
+    "skip": "跳转到正文",
+    "navigation": "主导航",
+    "mobileNavigation": "移动导航",
+    "footerNavigation": "页脚导航",
+    "trustLabel": "信任原则",
+    "emptyInput": "请先输入问题、错误代码或症状。",
+    "preview": "前端预览 · 暂不提供诊断功能",
+    "runtime": "静态优先的前端",
+    "categoryPending": "已选择类别。请在上方添加型号和症状；暂时没有经过验证的结果。",
+    "privacy": "此预览不会发送输入内容、文件或分析数据。请勿输入密码、个人信息或秘密信息。",
+    "terms": "此预览不提供维修步骤或经过验证的诊断。请遵循制造商的官方指导，危险作业应交由专业人员处理。",
+    "community": "此预览暂不支持社区投稿。搜索和诊断将继续无需账户即可使用。",
+    "subtitle": "告诉我们发生了什么。我们会帮助识别问题，并寻找更安全的下一步。",
+    "placeholder": "描述问题、错误代码或症状…",
+    "search": "查找解决方法",
+    "quickLabel": "或通过以下方式开始",
+    "searchPending": "此预览不会执行诊断。您的输入未被发送或保存。",
+    "quickPending": "此输入方式将在安全审查后提供。未收集任何文件或数据。",
+    "trending": "热门问题",
+    "trendingBody": "证据审查流程启用后，这里将展示经过验证的趋势数据。",
+    "trendingTag": "暂无经过验证的趋势数据",
+    "categories": "浏览类别",
+    "categoriesBody": "选择需要帮助的产品或系统类型。",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "安全检查优先。",
+    "safetyBody": "公开的解决步骤将在操作前检查电气、机械、数据丢失、保修及是否需要专业服务等风险。",
+    "methodEyebrow": "使用方式",
+    "methodTitle": "从问题到经过验证的结果",
+    "successEyebrow": "真实解决数据",
+    "successTitle": "绝不编造数字。",
+    "successBody": "经过验证的解决方法发布且获得足够的隐私安全数据后，才会展示结果。",
+    "successBadge": "等待经过验证的结果数据",
+    "footerIntro": "为发生故障的事物提供更安全的答案。",
+    "contactLabel": "咨询联系",
+    "copyright": "FIX WORLD™。基础预览 — 实际诊断尚未启用。",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "language": "语言",
+    "seoDescription": "通过基于证据的安全解决路径，识别设备、软件和系统问题。",
+    "nav": [
+      "首页",
+      "诊断",
+      "解决方法",
+      "产品指南",
+      "安全",
+      "社区"
+    ],
+    "quick": [
+      "照片",
+      "屏幕截图",
+      "错误代码",
+      "粘贴日志",
+      "音频",
+      "选择设备"
+    ],
+    "trust": [
+      [
+        "已验证来源",
+        "每个公开的解决方法都链接到经过审查的证据。"
+      ],
+      [
+        "官方手册",
+        "优先采用制造商和标准文档。"
+      ],
+      [
+        "基于证据",
+        "诚实展示可信程度，不将其误称为确定性。"
+      ],
+      [
+        "安全第一",
+        "维修步骤之前先检查风险。"
+      ]
+    ],
+    "categoryNames": [
+      "家用电器",
+      "计算机与 IT",
+      "手机和平板",
+      "汽车",
+      "工业设备",
+      "农业机械",
+      "打印机与办公",
+      "智能家居与 IoT",
+      "编程与开发",
+      "更多"
+    ],
+    "safetyPoints": [
+      "明确的风险等级",
+      "备份与回退指导",
+      "必要时停止并寻求专业帮助"
+    ],
+    "steps": [
+      "识别",
+      "诊断",
+      "安全检查",
+      "解决",
+      "验证"
+    ],
+    "stepDescriptions": [
+      "匹配准确的设备和信号。",
+      "只提出有用的问题。",
+      "操作前审查风险。",
+      "遵循有证据支持的最安全路径。",
+      "确认结果或继续调查。"
+    ],
+    "footer": [
+      "服务",
+      "安全",
+      "方法论",
+      "社区",
+      "隐私",
+      "条款",
+      "语言"
+    ]
+  },
+  "zh-TW": {
+    "eyebrow": "以證據為本的故障排查",
+    "title": "出故障，就找 FIX WORLD。",
+    "question": "哪裡出了問題？",
+    "skip": "跳至正文",
+    "navigation": "主要導覽",
+    "mobileNavigation": "行動版導覽",
+    "footerNavigation": "頁尾導覽",
+    "trustLabel": "信任原則",
+    "emptyInput": "請先輸入問題、錯誤代碼或症狀。",
+    "preview": "前端預覽 · 暫不提供診斷功能",
+    "runtime": "靜態優先的前端",
+    "categoryPending": "已選擇類別。請在上方新增型號和症狀；暫無經過驗證的結果。",
+    "privacy": "此預覽不會傳送輸入內容、檔案或分析資料。請勿輸入密碼、個人資訊或機密資訊。",
+    "terms": "此預覽不提供維修步驟或經過驗證的診斷。請遵循製造商的官方指引，危險作業應交由專業人員處理。",
+    "community": "此預覽暫不支援社群投稿。搜尋和診斷將繼續無需帳戶即可使用。",
+    "subtitle": "告訴我們發生了什麼。我們會協助辨識問題，並尋找更安全的下一步。",
+    "placeholder": "描述問題、錯誤代碼或症狀…",
+    "search": "尋找解決方法",
+    "quickLabel": "或透過以下方式開始",
+    "searchPending": "此預覽不會執行診斷。您的輸入未被傳送或儲存。",
+    "quickPending": "此輸入方式將在安全審查後提供。未收集任何檔案或資料。",
+    "trending": "熱門問題",
+    "trendingBody": "證據審查流程啟用後，這裡將顯示經過驗證的趨勢資料。",
+    "trendingTag": "暫無經過驗證的趨勢資料",
+    "categories": "瀏覽類別",
+    "categoriesBody": "選擇需要協助的產品或系統類型。",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "安全檢查優先。",
+    "safetyBody": "公開的解決步驟將在操作前檢查電氣、機械、資料遺失、保固及是否需要專業服務等風險。",
+    "methodEyebrow": "使用方式",
+    "methodTitle": "從問題到經過驗證的結果",
+    "successEyebrow": "真實解決資料",
+    "successTitle": "絕不編造數字。",
+    "successBody": "經過驗證的解決方法發布且取得足夠的隱私安全資料後，才會顯示結果。",
+    "successBadge": "等待經過驗證的結果資料",
+    "footerIntro": "為發生故障的事物提供更安全的答案。",
+    "contactLabel": "諮詢聯絡",
+    "copyright": "FIX WORLD™。基礎預覽 — 實際診斷尚未啟用。",
+    "openMenu": "開啟選單",
+    "closeMenu": "關閉選單",
+    "language": "語言",
+    "seoDescription": "透過以證據為本的安全解決路徑，辨識裝置、軟體和系統問題。",
+    "nav": [
+      "首頁",
+      "診斷",
+      "解決方法",
+      "產品指南",
+      "安全",
+      "社群"
+    ],
+    "quick": [
+      "照片",
+      "螢幕擷取",
+      "錯誤代碼",
+      "貼上日誌",
+      "音訊",
+      "選擇裝置"
+    ],
+    "trust": [
+      [
+        "已驗證來源",
+        "每個公開的解決方法都連結至經過審查的證據。"
+      ],
+      [
+        "官方手冊",
+        "優先採用製造商和標準文件。"
+      ],
+      [
+        "以證據為本",
+        "誠實呈現可信程度，不將其誤稱為確定性。"
+      ],
+      [
+        "安全第一",
+        "維修步驟之前先檢查風險。"
+      ]
+    ],
+    "categoryNames": [
+      "家用電器",
+      "電腦與 IT",
+      "手機和平板",
+      "汽車",
+      "工業設備",
+      "農業機械",
+      "印表機與辦公",
+      "智慧家庭與 IoT",
+      "程式設計與開發",
+      "更多"
+    ],
+    "safetyPoints": [
+      "明確的風險等級",
+      "備份與回復指引",
+      "必要時停止並尋求專業協助"
+    ],
+    "steps": [
+      "辨識",
+      "診斷",
+      "安全檢查",
+      "解決",
+      "驗證"
+    ],
+    "stepDescriptions": [
+      "比對準確的裝置和訊號。",
+      "只提出有用的問題。",
+      "操作前審查風險。",
+      "遵循有證據支持的最安全路徑。",
+      "確認結果或繼續調查。"
+    ],
+    "footer": [
+      "服務",
+      "安全",
+      "方法論",
+      "社群",
+      "隱私",
+      "條款",
+      "語言"
+    ]
+  },
+  "hi": {
+    "eyebrow": "साक्ष्य आधारित समस्या समाधान",
+    "title": "खराब हो तो FIX WORLD।",
+    "question": "क्या खराब हुआ है?",
+    "skip": "मुख्य सामग्री पर जाएँ",
+    "navigation": "मुख्य नेविगेशन",
+    "mobileNavigation": "मोबाइल नेविगेशन",
+    "footerNavigation": "फ़ुटर नेविगेशन",
+    "trustLabel": "भरोसे के सिद्धांत",
+    "emptyInput": "पहले समस्या, त्रुटि कोड या लक्षण दर्ज करें।",
+    "preview": "फ्रंटएंड पूर्वावलोकन · निदान अभी उपलब्ध नहीं है",
+    "runtime": "स्थिर सामग्री को प्राथमिकता देने वाला फ्रंटएंड",
+    "categoryPending": "श्रेणी चुनी गई। ऊपर मॉडल और लक्षण जोड़ें; सत्यापित परिणाम अभी उपलब्ध नहीं हैं।",
+    "privacy": "यह पूर्वावलोकन आपकी प्रविष्टि, फ़ाइलें या विश्लेषण डेटा नहीं भेजता। पासवर्ड, निजी जानकारी या गोपनीय डेटा दर्ज न करें।",
+    "terms": "यह पूर्वावलोकन मरम्मत के निर्देश या सत्यापित निदान नहीं देता। निर्माता के आधिकारिक निर्देश मानें और जोखिम वाले काम पेशेवरों से करवाएँ।",
+    "community": "इस पूर्वावलोकन में समुदाय में योगदान उपलब्ध नहीं है। खोज और निदान बिना खाते के उपलब्ध रहेंगे।",
+    "subtitle": "बताएँ क्या हुआ। हम समस्या पहचानने और आगे के सुरक्षित कदम खोजने में मदद करेंगे।",
+    "placeholder": "समस्या, त्रुटि कोड या लक्षण बताएँ…",
+    "search": "समाधान खोजें",
+    "quickLabel": "या इससे शुरू करें",
+    "searchPending": "यह पूर्वावलोकन निदान नहीं करता। आपकी प्रविष्टि भेजी या सहेजी नहीं गई है।",
+    "quickPending": "यह तरीका सुरक्षा समीक्षा के बाद उपलब्ध होगा। कोई फ़ाइल या डेटा एकत्र नहीं किया गया।",
+    "trending": "प्रमुख समस्याएँ",
+    "trendingBody": "साक्ष्य समीक्षा शुरू होने पर सत्यापित रुझान यहाँ दिखाई देंगे।",
+    "trendingTag": "अभी सत्यापित रुझान डेटा नहीं है",
+    "categories": "श्रेणियाँ देखें",
+    "categoriesBody": "जिस उत्पाद या प्रणाली के लिए मदद चाहिए, उसका प्रकार चुनें।",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "सुरक्षा जाँच सबसे पहले।",
+    "safetyBody": "प्रकाशित समाधान में हर कदम से पहले बिजली, मशीन, डेटा हानि, वारंटी और पेशेवर सेवा की जरूरत की जाँच शामिल होगी।",
+    "methodEyebrow": "यह कैसे काम करता है",
+    "methodTitle": "समस्या से सत्यापित परिणाम तक",
+    "successEyebrow": "वास्तविक समाधान डेटा",
+    "successTitle": "हम कभी आँकड़े नहीं गढ़ते।",
+    "successBody": "सत्यापित समाधान उपलब्ध होने और गोपनीयता सुरक्षित रखने वाला पर्याप्त डेटा मिलने के बाद परिणाम दिखाए जाएँगे।",
+    "successBadge": "सत्यापित परिणाम डेटा की प्रतीक्षा",
+    "footerIntro": "खराब होने वाली चीज़ों के लिए सुरक्षित उत्तर।",
+    "contactLabel": "संपर्क",
+    "copyright": "FIX WORLD™। आधार पूर्वावलोकन — वास्तविक निदान अभी सक्रिय नहीं है।",
+    "openMenu": "मेनू खोलें",
+    "closeMenu": "मेनू बंद करें",
+    "language": "भाषा",
+    "seoDescription": "उपकरण, सॉफ़्टवेयर और प्रणालियों की समस्याएँ सुरक्षित, साक्ष्य आधारित तरीकों से पहचानें।",
+    "nav": [
+      "होम",
+      "निदान",
+      "समाधान",
+      "उत्पाद मार्गदर्शिका",
+      "सुरक्षा",
+      "समुदाय"
+    ],
+    "quick": [
+      "फ़ोटो",
+      "स्क्रीनशॉट",
+      "त्रुटि कोड",
+      "लॉग पेस्ट करें",
+      "ऑडियो",
+      "उपकरण चुनें"
+    ],
+    "trust": [
+      [
+        "सत्यापित स्रोत",
+        "हर प्रकाशित समाधान समीक्षा किए गए साक्ष्य से जुड़ा है।"
+      ],
+      [
+        "आधिकारिक मैनुअल",
+        "निर्माता और मानक दस्तावेज़ों को प्राथमिकता मिलती है।"
+      ],
+      [
+        "साक्ष्य आधारित",
+        "भरोसे का स्तर ईमानदारी से दिखाते हैं, निश्चितता का दावा नहीं करते।"
+      ],
+      [
+        "सुरक्षा पहले",
+        "मरम्मत के कदमों से पहले जोखिम जाँचते हैं।"
+      ]
+    ],
+    "categoryNames": [
+      "घरेलू उपकरण",
+      "कंप्यूटर और IT",
+      "फ़ोन और टैबलेट",
+      "वाहन",
+      "औद्योगिक उपकरण",
+      "कृषि मशीनें",
+      "प्रिंटर और कार्यालय",
+      "स्मार्ट होम और IoT",
+      "प्रोग्रामिंग और विकास",
+      "और देखें"
+    ],
+    "safetyPoints": [
+      "स्पष्ट जोखिम स्तर",
+      "बैकअप और बदलाव वापस लेने की जानकारी",
+      "ज़रूरत पर रुकें और विशेषज्ञ की मदद लें"
+    ],
+    "steps": [
+      "पहचानें",
+      "निदान करें",
+      "सुरक्षा जाँचें",
+      "समाधान करें",
+      "सत्यापित करें"
+    ],
+    "stepDescriptions": [
+      "सही उपकरण और संकेत पहचानें।",
+      "केवल उपयोगी सवाल पूछें।",
+      "कदम उठाने से पहले जोखिम देखें।",
+      "साक्ष्य आधारित सबसे सुरक्षित रास्ता अपनाएँ।",
+      "परिणाम की पुष्टि करें या जाँच जारी रखें।"
+    ],
+    "footer": [
+      "सेवा",
+      "सुरक्षा",
+      "कार्यपद्धति",
+      "समुदाय",
+      "गोपनीयता",
+      "शर्तें",
+      "भाषा"
+    ]
+  },
+  "id": {
+    "eyebrow": "Pemecahan masalah berbasis bukti",
+    "title": "Jika rusak, FIX WORLD.",
+    "question": "Apa yang bermasalah?",
+    "skip": "Lewati ke konten",
+    "navigation": "Navigasi utama",
+    "mobileNavigation": "Navigasi seluler",
+    "footerNavigation": "Navigasi footer",
+    "trustLabel": "Prinsip kepercayaan",
+    "emptyInput": "Masukkan masalah, kode kesalahan, atau gejala terlebih dahulu.",
+    "preview": "Pratinjau frontend · Diagnosis belum tersedia",
+    "runtime": "Frontend yang mengutamakan konten statis",
+    "categoryPending": "Kategori dipilih. Tambahkan model dan gejala di atas; hasil terverifikasi belum tersedia.",
+    "privacy": "Pratinjau ini tidak mengirim masukan, berkas, atau data analitik. Jangan masukkan kata sandi, informasi pribadi, atau rahasia.",
+    "terms": "Pratinjau ini tidak memberikan petunjuk perbaikan atau diagnosis terverifikasi. Ikuti panduan resmi produsen dan gunakan tenaga profesional untuk pekerjaan berbahaya.",
+    "community": "Kontribusi komunitas belum tersedia. Pencarian dan diagnosis akan tetap dapat digunakan tanpa akun.",
+    "subtitle": "Ceritakan apa yang terjadi. Kami membantu mengenali masalah dan menemukan langkah berikutnya yang lebih aman.",
+    "placeholder": "Jelaskan masalah, kode kesalahan, atau gejala…",
+    "search": "Cari solusi",
+    "quickLabel": "Atau mulai dengan",
+    "searchPending": "Pratinjau ini tidak menjalankan diagnosis. Masukan Anda tidak dikirim atau disimpan.",
+    "quickPending": "Metode ini tersedia setelah tinjauan keamanan. Tidak ada berkas atau data yang dikumpulkan.",
+    "trending": "Masalah terkini",
+    "trendingBody": "Tren terverifikasi akan muncul saat peninjauan bukti mulai berjalan.",
+    "trendingTag": "Belum ada data tren terverifikasi",
+    "categories": "Jelajahi kategori",
+    "categoriesBody": "Pilih jenis produk atau sistem yang membutuhkan bantuan.",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "Pemeriksaan keamanan didahulukan.",
+    "safetyBody": "Solusi yang dipublikasikan mencakup pemeriksaan risiko listrik, mekanis, kehilangan data, garansi, dan kebutuhan layanan profesional sebelum setiap langkah.",
+    "methodEyebrow": "Cara kerja",
+    "methodTitle": "Dari masalah ke hasil terverifikasi",
+    "successEyebrow": "Data keberhasilan nyata",
+    "successTitle": "Tidak pernah mengarang angka.",
+    "successBody": "Hasil ditampilkan setelah solusi terverifikasi tersedia dan data yang melindungi privasi mencukupi.",
+    "successBadge": "Menunggu data hasil terverifikasi",
+    "footerIntro": "Jawaban lebih aman untuk hal yang rusak.",
+    "contactLabel": "Kontak",
+    "copyright": "FIX WORLD™. Pratinjau dasar — diagnosis nyata belum aktif.",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "language": "Bahasa",
+    "seoDescription": "Kenali masalah perangkat, perangkat lunak, dan sistem melalui solusi yang lebih aman dan berbasis bukti.",
+    "nav": [
+      "Beranda",
+      "Diagnosis",
+      "Solusi",
+      "Panduan produk",
+      "Keamanan",
+      "Komunitas"
+    ],
+    "quick": [
+      "Foto",
+      "Tangkapan layar",
+      "Kode kesalahan",
+      "Tempel log",
+      "Audio",
+      "Pilih perangkat"
+    ],
+    "trust": [
+      [
+        "Sumber terverifikasi",
+        "Setiap solusi yang dipublikasikan mengacu pada bukti yang ditinjau."
+      ],
+      [
+        "Panduan resmi",
+        "Dokumentasi produsen dan standar menjadi prioritas."
+      ],
+      [
+        "Berbasis bukti",
+        "Tingkat kepercayaan ditampilkan dengan jujur, tanpa mengklaim kepastian."
+      ],
+      [
+        "Keamanan utama",
+        "Risiko diperiksa sebelum langkah perbaikan."
+      ]
+    ],
+    "categoryNames": [
+      "Peralatan rumah",
+      "Komputer dan IT",
+      "Ponsel dan tablet",
+      "Otomotif",
+      "Peralatan industri",
+      "Mesin pertanian",
+      "Printer dan kantor",
+      "Rumah pintar dan IoT",
+      "Pemrograman dan pengembangan",
+      "Lainnya"
+    ],
+    "safetyPoints": [
+      "Tingkat risiko jelas",
+      "Panduan pencadangan dan pemulihan",
+      "Berhenti dan cari bantuan bila perlu"
+    ],
+    "steps": [
+      "Identifikasi",
+      "Diagnosis",
+      "Periksa keamanan",
+      "Perbaiki",
+      "Verifikasi"
+    ],
+    "stepDescriptions": [
+      "Cocokkan perangkat dan sinyal secara tepat.",
+      "Ajukan hanya pertanyaan yang berguna.",
+      "Tinjau risiko sebelum bertindak.",
+      "Ikuti jalur teraman yang didukung bukti.",
+      "Pastikan hasil atau lanjutkan pemeriksaan."
+    ],
+    "footer": [
+      "Layanan",
+      "Keamanan",
+      "Metodologi",
+      "Komunitas",
+      "Privasi",
+      "Ketentuan",
+      "Bahasa"
+    ]
+  },
+  "it": {
+    "eyebrow": "Risoluzione dei problemi basata su prove",
+    "title": "Se si rompe, FIX WORLD.",
+    "question": "Cosa non funziona?",
+    "skip": "Vai al contenuto",
+    "navigation": "Navigazione principale",
+    "mobileNavigation": "Navigazione mobile",
+    "footerNavigation": "Navigazione del piè di pagina",
+    "trustLabel": "Principi di fiducia",
+    "emptyInput": "Inserisci prima un problema, un codice di errore o un sintomo.",
+    "preview": "Anteprima frontend · Diagnosi non ancora disponibile",
+    "runtime": "Frontend con priorità statica",
+    "categoryPending": "Categoria selezionata. Aggiungi modello e sintomo sopra; i risultati verificati non sono ancora disponibili.",
+    "privacy": "Questa anteprima non invia dati inseriti, file o analisi. Non inserire password, informazioni personali o segreti.",
+    "terms": "Questa anteprima non offre istruzioni di riparazione o diagnosi verificate. Segui le indicazioni ufficiali del produttore e rivolgiti a professionisti per lavori pericolosi.",
+    "community": "I contributi alla comunità non sono ancora disponibili. Ricerca e diagnosi resteranno accessibili senza account.",
+    "subtitle": "Raccontaci cosa è successo. Ti aiuteremo a identificare il problema e a trovare passi più sicuri.",
+    "placeholder": "Descrivi un problema, un codice di errore o un sintomo…",
+    "search": "Trova una soluzione",
+    "quickLabel": "Oppure inizia con",
+    "searchPending": "Questa anteprima non esegue diagnosi. I dati inseriti non sono stati inviati né salvati.",
+    "quickPending": "Questo metodo sarà disponibile dopo una verifica di sicurezza. Nessun file o dato è stato raccolto.",
+    "trending": "Problemi del momento",
+    "trendingBody": "Le tendenze verificate appariranno quando sarà attiva la revisione delle prove.",
+    "trendingTag": "Nessun dato di tendenza verificato",
+    "categories": "Esplora le categorie",
+    "categoriesBody": "Scegli il tipo di prodotto o sistema per cui hai bisogno di aiuto.",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "La sicurezza viene prima.",
+    "safetyBody": "Le soluzioni pubblicate includeranno controlli su rischi elettrici, meccanici, perdita di dati, garanzia e necessità di assistenza professionale prima di ogni passo.",
+    "methodEyebrow": "Come funziona",
+    "methodTitle": "Dal problema al risultato verificato",
+    "successEyebrow": "Dati reali di risoluzione",
+    "successTitle": "Mai numeri inventati.",
+    "successBody": "I risultati saranno mostrati quando saranno disponibili soluzioni verificate e dati sufficienti che tutelino la privacy.",
+    "successBadge": "In attesa di risultati verificati",
+    "footerIntro": "Risposte più sicure per ciò che si rompe.",
+    "contactLabel": "Contatti",
+    "copyright": "FIX WORLD™. Anteprima iniziale — la diagnosi reale non è ancora attiva.",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "language": "Lingua",
+    "seoDescription": "Identifica problemi di dispositivi, software e sistemi con percorsi più sicuri basati su prove.",
+    "nav": [
+      "Home",
+      "Diagnosi",
+      "Soluzioni",
+      "Guida ai prodotti",
+      "Sicurezza",
+      "Comunità"
+    ],
+    "quick": [
+      "Foto",
+      "Schermata",
+      "Codice di errore",
+      "Incolla registro",
+      "Audio",
+      "Scegli dispositivo"
+    ],
+    "trust": [
+      [
+        "Fonti verificate",
+        "Ogni soluzione pubblicata rimanda a prove esaminate."
+      ],
+      [
+        "Manuali ufficiali",
+        "La documentazione dei produttori e degli standard viene prima."
+      ],
+      [
+        "Basato su prove",
+        "La fiducia è mostrata con onestà, senza fingere certezza."
+      ],
+      [
+        "Sicurezza prima",
+        "I rischi vengono controllati prima della riparazione."
+      ]
+    ],
+    "categoryNames": [
+      "Elettrodomestici",
+      "Computer e IT",
+      "Telefoni e tablet",
+      "Automobili",
+      "Attrezzature industriali",
+      "Macchine agricole",
+      "Stampanti e ufficio",
+      "Casa intelligente e IoT",
+      "Programmazione e sviluppo",
+      "Altro"
+    ],
+    "safetyPoints": [
+      "Livello di rischio chiaro",
+      "Guida al backup e al ripristino",
+      "Fermati e chiedi aiuto se necessario"
+    ],
+    "steps": [
+      "Identifica",
+      "Diagnostica",
+      "Controlla sicurezza",
+      "Risolvi",
+      "Verifica"
+    ],
+    "stepDescriptions": [
+      "Identifica dispositivo e segnale esatti.",
+      "Poni solo domande utili.",
+      "Esamina i rischi prima di agire.",
+      "Segui il percorso più sicuro supportato da prove.",
+      "Conferma il risultato o continua a indagare."
+    ],
+    "footer": [
+      "Servizio",
+      "Sicurezza",
+      "Metodologia",
+      "Comunità",
+      "Privacy",
+      "Condizioni",
+      "Lingua"
+    ]
+  },
+  "vi": {
+    "eyebrow": "Khắc phục sự cố dựa trên bằng chứng",
+    "title": "Có sự cố, có FIX WORLD.",
+    "question": "Có vấn đề gì?",
+    "skip": "Chuyển đến nội dung",
+    "navigation": "Điều hướng chính",
+    "mobileNavigation": "Điều hướng di động",
+    "footerNavigation": "Điều hướng chân trang",
+    "trustLabel": "Nguyên tắc tin cậy",
+    "emptyInput": "Trước tiên, hãy nhập vấn đề, mã lỗi hoặc triệu chứng.",
+    "preview": "Bản xem trước giao diện · Chưa có chức năng chẩn đoán",
+    "runtime": "Giao diện ưu tiên nội dung tĩnh",
+    "categoryPending": "Đã chọn danh mục. Thêm mẫu thiết bị và triệu chứng ở trên; chưa có kết quả được xác minh.",
+    "privacy": "Bản xem trước này không gửi nội dung nhập, tệp hoặc dữ liệu phân tích. Không nhập mật khẩu, thông tin cá nhân hay bí mật.",
+    "terms": "Bản xem trước này không cung cấp hướng dẫn sửa chữa hoặc chẩn đoán đã xác minh. Hãy làm theo hướng dẫn chính thức của nhà sản xuất và nhờ chuyên gia thực hiện công việc nguy hiểm.",
+    "community": "Chưa có chức năng đóng góp cộng đồng. Tìm kiếm và chẩn đoán sẽ tiếp tục sử dụng được mà không cần tài khoản.",
+    "subtitle": "Hãy cho biết điều gì đã xảy ra. Chúng tôi giúp xác định vấn đề và tìm các bước tiếp theo an toàn hơn.",
+    "placeholder": "Mô tả vấn đề, mã lỗi hoặc triệu chứng…",
+    "search": "Tìm giải pháp",
+    "quickLabel": "Hoặc bắt đầu bằng",
+    "searchPending": "Bản xem trước này không thực hiện chẩn đoán. Nội dung nhập chưa được gửi hoặc lưu.",
+    "quickPending": "Phương thức này sẽ có sau khi được đánh giá bảo mật. Không có tệp hay dữ liệu nào được thu thập.",
+    "trending": "Vấn đề nổi bật",
+    "trendingBody": "Xu hướng đã xác minh sẽ xuất hiện khi quy trình đánh giá bằng chứng hoạt động.",
+    "trendingTag": "Chưa có dữ liệu xu hướng đã xác minh",
+    "categories": "Khám phá danh mục",
+    "categoriesBody": "Chọn loại sản phẩm hoặc hệ thống bạn cần trợ giúp.",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "Kiểm tra an toàn trước tiên.",
+    "safetyBody": "Các giải pháp được công bố sẽ kiểm tra nguy cơ điện, cơ khí, mất dữ liệu, bảo hành và nhu cầu hỗ trợ chuyên nghiệp trước mỗi bước.",
+    "methodEyebrow": "Cách hoạt động",
+    "methodTitle": "Từ vấn đề đến kết quả đã xác minh",
+    "successEyebrow": "Dữ liệu thành công thực tế",
+    "successTitle": "Không bao giờ bịa số liệu.",
+    "successBody": "Kết quả sẽ được hiển thị khi có giải pháp đã xác minh và đủ dữ liệu bảo vệ quyền riêng tư.",
+    "successBadge": "Đang chờ dữ liệu kết quả đã xác minh",
+    "footerIntro": "Câu trả lời an toàn hơn cho những thứ gặp sự cố.",
+    "contactLabel": "Liên hệ",
+    "copyright": "FIX WORLD™. Bản xem trước nền tảng — chẩn đoán thực tế chưa hoạt động.",
+    "openMenu": "Mở menu",
+    "closeMenu": "Đóng menu",
+    "language": "Ngôn ngữ",
+    "seoDescription": "Xác định vấn đề của thiết bị, phần mềm và hệ thống bằng giải pháp an toàn hơn dựa trên bằng chứng.",
+    "nav": [
+      "Trang chủ",
+      "Chẩn đoán",
+      "Giải pháp",
+      "Hướng dẫn sản phẩm",
+      "An toàn",
+      "Cộng đồng"
+    ],
+    "quick": [
+      "Ảnh",
+      "Ảnh chụp màn hình",
+      "Mã lỗi",
+      "Dán nhật ký",
+      "Âm thanh",
+      "Chọn thiết bị"
+    ],
+    "trust": [
+      [
+        "Nguồn đã xác minh",
+        "Mỗi giải pháp công bố đều liên kết đến bằng chứng đã đánh giá."
+      ],
+      [
+        "Tài liệu chính thức",
+        "Ưu tiên tài liệu của nhà sản xuất và tiêu chuẩn."
+      ],
+      [
+        "Dựa trên bằng chứng",
+        "Thể hiện độ tin cậy trung thực, không giả định sự chắc chắn."
+      ],
+      [
+        "An toàn trước",
+        "Kiểm tra rủi ro trước các bước sửa chữa."
+      ]
+    ],
+    "categoryNames": [
+      "Đồ gia dụng",
+      "Máy tính và IT",
+      "Điện thoại và máy tính bảng",
+      "Ô tô",
+      "Thiết bị công nghiệp",
+      "Máy nông nghiệp",
+      "Máy in và văn phòng",
+      "Nhà thông minh và IoT",
+      "Lập trình và phát triển",
+      "Thêm"
+    ],
+    "safetyPoints": [
+      "Mức rủi ro rõ ràng",
+      "Hướng dẫn sao lưu và khôi phục",
+      "Dừng lại và nhờ chuyên gia khi cần"
+    ],
+    "steps": [
+      "Xác định",
+      "Chẩn đoán",
+      "Kiểm tra an toàn",
+      "Khắc phục",
+      "Xác minh"
+    ],
+    "stepDescriptions": [
+      "Xác định đúng thiết bị và tín hiệu.",
+      "Chỉ hỏi câu hỏi hữu ích.",
+      "Đánh giá rủi ro trước khi hành động.",
+      "Làm theo cách an toàn nhất có bằng chứng.",
+      "Xác nhận kết quả hoặc tiếp tục tìm hiểu."
+    ],
+    "footer": [
+      "Dịch vụ",
+      "An toàn",
+      "Phương pháp",
+      "Cộng đồng",
+      "Quyền riêng tư",
+      "Điều khoản",
+      "Ngôn ngữ"
+    ]
+  },
+  "ar": {
+    "eyebrow": "حل المشكلات القائم على الأدلة",
+    "title": "عند العطل، FIX WORLD.",
+    "question": "ما المشكلة؟",
+    "skip": "الانتقال إلى المحتوى",
+    "navigation": "التنقل الرئيسي",
+    "mobileNavigation": "التنقل على الجوال",
+    "footerNavigation": "التنقل في التذييل",
+    "trustLabel": "مبادئ الثقة",
+    "emptyInput": "أدخل أولاً المشكلة أو رمز الخطأ أو الأعراض.",
+    "preview": "معاينة الواجهة الأمامية · التشخيص غير متاح بعد",
+    "runtime": "واجهة تعطي الأولوية للمحتوى الثابت",
+    "categoryPending": "تم اختيار الفئة. أضف الطراز والأعراض أعلاه؛ النتائج الموثقة غير متاحة بعد.",
+    "privacy": "لا ترسل هذه المعاينة المدخلات أو الملفات أو بيانات التحليل. لا تدخل كلمات المرور أو المعلومات الشخصية أو الأسرار.",
+    "terms": "لا توفر هذه المعاينة تعليمات إصلاح أو تشخيصاً موثقاً. اتبع إرشادات الشركة المصنعة الرسمية واستعن بالمتخصصين للأعمال الخطرة.",
+    "community": "المساهمات المجتمعية غير متاحة في هذه المعاينة. سيظل البحث والتشخيص متاحين دون حساب.",
+    "subtitle": "أخبرنا بما حدث. سنساعدك على تحديد المشكلة والعثور على خطوات تالية أكثر أماناً.",
+    "placeholder": "صف المشكلة أو رمز الخطأ أو الأعراض…",
+    "search": "ابحث عن حل",
+    "quickLabel": "أو ابدأ باستخدام",
+    "searchPending": "لا تنفذ هذه المعاينة تشخيصاً. لم تُرسل مدخلاتك ولم تُحفظ.",
+    "quickPending": "ستتوفر طريقة الإدخال هذه بعد مراجعة أمنية. لم تُجمع أي ملفات أو بيانات.",
+    "trending": "المشكلات الرائجة",
+    "trendingBody": "ستظهر الاتجاهات الموثقة هنا عندما تبدأ مراجعة الأدلة.",
+    "trendingTag": "لا توجد بيانات اتجاهات موثقة بعد",
+    "categories": "استكشف الفئات",
+    "categoriesBody": "اختر نوع المنتج أو النظام الذي تحتاج إلى مساعدة بشأنه.",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "فحوص السلامة أولاً.",
+    "safetyBody": "ستتضمن الحلول المنشورة فحوص المخاطر الكهربائية والميكانيكية وفقدان البيانات والضمان والحاجة إلى متخصص قبل كل خطوة.",
+    "methodEyebrow": "كيف يعمل",
+    "methodTitle": "من المشكلة إلى نتيجة موثقة",
+    "successEyebrow": "بيانات نجاح حقيقية",
+    "successTitle": "لا نختلق الأرقام أبداً.",
+    "successBody": "ستُعرض النتائج بعد توفر حلول موثقة وبيانات كافية تحمي الخصوصية.",
+    "successBadge": "في انتظار بيانات نتائج موثقة",
+    "footerIntro": "إجابات أكثر أماناً للأشياء التي تتعطل.",
+    "contactLabel": "للتواصل والاستفسار",
+    "copyright": "FIX WORLD™. معاينة أساسية — التشخيص الفعلي غير نشط بعد.",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "language": "اللغة",
+    "seoDescription": "حدد مشكلات الأجهزة والبرامج والأنظمة بمسارات أكثر أماناً قائمة على الأدلة.",
+    "nav": [
+      "الرئيسية",
+      "التشخيص",
+      "الحلول",
+      "دليل المنتجات",
+      "السلامة",
+      "المجتمع"
+    ],
+    "quick": [
+      "صورة",
+      "لقطة شاشة",
+      "رمز الخطأ",
+      "لصق السجل",
+      "صوت",
+      "اختيار الجهاز"
+    ],
+    "trust": [
+      [
+        "مصادر موثقة",
+        "يرتبط كل حل منشور بأدلة تمت مراجعتها."
+      ],
+      [
+        "أدلة رسمية",
+        "نمنح الأولوية لوثائق الشركات المصنعة والمعايير."
+      ],
+      [
+        "قائم على الأدلة",
+        "نعرض مستوى الثقة بصدق دون ادعاء اليقين."
+      ],
+      [
+        "السلامة أولاً",
+        "نفحص المخاطر قبل خطوات الإصلاح."
+      ]
+    ],
+    "categoryNames": [
+      "الأجهزة المنزلية",
+      "الحواسيب وتقنية المعلومات",
+      "الهواتف والأجهزة اللوحية",
+      "السيارات",
+      "المعدات الصناعية",
+      "الآلات الزراعية",
+      "الطابعات والمكاتب",
+      "المنزل الذكي وIoT",
+      "البرمجة والتطوير",
+      "المزيد"
+    ],
+    "safetyPoints": [
+      "مستوى مخاطر واضح",
+      "إرشادات النسخ الاحتياطي والتراجع",
+      "توقف واستعن بمتخصص عند الحاجة"
+    ],
+    "steps": [
+      "تحديد",
+      "تشخيص",
+      "فحص السلامة",
+      "إصلاح",
+      "تحقق"
+    ],
+    "stepDescriptions": [
+      "طابق الجهاز والإشارة بدقة.",
+      "اطرح الأسئلة المفيدة فقط.",
+      "راجع المخاطر قبل التصرف.",
+      "اتبع المسار الأكثر أماناً والمدعوم بالأدلة.",
+      "أكد النتيجة أو واصل التحقيق."
+    ],
+    "footer": [
+      "الخدمة",
+      "السلامة",
+      "المنهجية",
+      "المجتمع",
+      "الخصوصية",
+      "الشروط",
+      "اللغة"
+    ]
+  },
+  "ru": {
+    "eyebrow": "Устранение неполадок на основе доказательств",
+    "title": "Если что-то сломалось — FIX WORLD.",
+    "question": "Что не работает?",
+    "skip": "Перейти к содержимому",
+    "navigation": "Основная навигация",
+    "mobileNavigation": "Мобильная навигация",
+    "footerNavigation": "Навигация в подвале",
+    "trustLabel": "Принципы доверия",
+    "emptyInput": "Сначала введите проблему, код ошибки или симптом.",
+    "preview": "Предпросмотр интерфейса · Диагностика пока недоступна",
+    "runtime": "Интерфейс с приоритетом статического контента",
+    "categoryPending": "Категория выбрана. Добавьте модель и симптом выше; проверенные результаты пока недоступны.",
+    "privacy": "Этот предпросмотр не отправляет введённые данные, файлы или аналитику. Не вводите пароли, личные данные или секреты.",
+    "terms": "Этот предпросмотр не предоставляет инструкции по ремонту или проверенную диагностику. Следуйте официальным указаниям производителя и поручайте опасные работы специалистам.",
+    "community": "Публикации сообщества пока недоступны. Поиск и диагностика останутся доступными без учётной записи.",
+    "subtitle": "Расскажите, что произошло. Мы поможем определить проблему и найти более безопасные дальнейшие действия.",
+    "placeholder": "Опишите проблему, код ошибки или симптом…",
+    "search": "Найти решение",
+    "quickLabel": "Или начните с",
+    "searchPending": "Этот предпросмотр не выполняет диагностику. Введённые данные не отправлены и не сохранены.",
+    "quickPending": "Этот способ ввода станет доступен после проверки безопасности. Файлы и данные не собирались.",
+    "trending": "Актуальные проблемы",
+    "trendingBody": "Проверенные тенденции появятся здесь после запуска проверки доказательств.",
+    "trendingTag": "Проверенных данных о тенденциях пока нет",
+    "categories": "Посмотреть категории",
+    "categoriesBody": "Выберите тип устройства или системы, с которыми нужна помощь.",
+    "safetyEyebrow": "BEFORE YOU FIX™",
+    "safetyTitle": "Безопасность прежде всего.",
+    "safetyBody": "Опубликованные решения будут включать проверки электрических и механических рисков, потери данных, гарантии и необходимости помощи специалиста перед каждым шагом.",
+    "methodEyebrow": "Как это работает",
+    "methodTitle": "От проблемы к проверенному результату",
+    "successEyebrow": "Реальные данные об успехе",
+    "successTitle": "Никаких выдуманных цифр.",
+    "successBody": "Результаты появятся после публикации проверенных решений и получения достаточного объёма данных с защитой конфиденциальности.",
+    "successBadge": "Ожидание проверенных данных о результатах",
+    "footerIntro": "Более безопасные ответы для того, что ломается.",
+    "contactLabel": "Связаться с нами",
+    "copyright": "FIX WORLD™. Начальный предпросмотр — реальная диагностика пока не активна.",
+    "openMenu": "Открыть меню",
+    "closeMenu": "Закрыть меню",
+    "language": "Язык",
+    "seoDescription": "Определяйте проблемы устройств, программ и систем с помощью безопасных решений на основе доказательств.",
+    "nav": [
+      "Главная",
+      "Диагностика",
+      "Решения",
+      "Руководство по продуктам",
+      "Безопасность",
+      "Сообщество"
+    ],
+    "quick": [
+      "Фото",
+      "Снимок экрана",
+      "Код ошибки",
+      "Вставить журнал",
+      "Аудио",
+      "Выбрать устройство"
+    ],
+    "trust": [
+      [
+        "Проверенные источники",
+        "Каждое опубликованное решение ссылается на проверенные доказательства."
+      ],
+      [
+        "Официальные руководства",
+        "Документация производителей и стандартов имеет приоритет."
+      ],
+      [
+        "На основе доказательств",
+        "Уровень доверия показан честно, без обещаний полной уверенности."
+      ],
+      [
+        "Безопасность прежде всего",
+        "Риски проверяются до ремонта."
+      ]
+    ],
+    "categoryNames": [
+      "Бытовая техника",
+      "Компьютеры и IT",
+      "Телефоны и планшеты",
+      "Автомобили",
+      "Промышленное оборудование",
+      "Сельскохозяйственная техника",
+      "Принтеры и офис",
+      "Умный дом и IoT",
+      "Программирование и разработка",
+      "Ещё"
+    ],
+    "safetyPoints": [
+      "Ясный уровень риска",
+      "Резервное копирование и откат",
+      "Остановиться и обратиться к специалисту при необходимости"
+    ],
+    "steps": [
+      "Определить",
+      "Диагностировать",
+      "Проверить безопасность",
+      "Исправить",
+      "Проверить"
+    ],
+    "stepDescriptions": [
+      "Точно определите устройство и сигнал.",
+      "Задавайте только полезные вопросы.",
+      "Оцените риски до начала действий.",
+      "Следуйте самому безопасному пути с доказательной базой.",
+      "Подтвердите результат или продолжите исследование."
+    ],
+    "footer": [
+      "Сервис",
+      "Безопасность",
+      "Методология",
+      "Сообщество",
+      "Конфиденциальность",
+      "Условия",
+      "Язык"
+    ]
+  }
+}

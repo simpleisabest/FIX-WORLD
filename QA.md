@@ -16,3 +16,18 @@ Software gates: build/type checks, unit/integration/E2E, schema compatibility, s
 - BLOCKED: Vercel Preview deployment and remote Live Test; no project link/authentication is available and the Vercel API destination is proxy-denied (403). No production deployment or domain attachment was attempted.
 
 Software checks pass; branding and remote Preview acceptance remain incomplete.
+
+## Active 15-language frontend gate
+
+The prior dated English/Korean QA above is historical. The current gate validates all 15 full locale dictionaries (recursive keys, types, nonempty values, array lengths, protected identifiers, no fallback), all 15 routes and selectors, localized lang/title/description/Open Graph, 15 reciprocal hreflang links plus x-default, and Sitemap parity. Browser checks run every locale at mobile/tablet/desktop, including long German/Portuguese/French/Hindi/Vietnamese/Russian strings, axe WCAG 2.2 AA, menu keyboard behavior, contact/asset/search regressions, overflow, and CLS. Arabic has explicit RTL direction, logical positions, mirrored arrows, unmirrored brand image, isolated contact, and LTR model/error/URL input checks. Unknown locale remains 404; legacy Chinese aliases redirect. Deployment results are reported separately from local QA.
+
+## 15-language validation result — 2026-10-08 (Asia/Seoul)
+
+- PASS: lint, typecheck, production build, asset/metadata/favicon checks, and global browser QA. All 15 locale pages are statically generated.
+- PASS: 92 string values per dictionary, 1,380 total; exact recursive key/type/array parity, nonempty translations, protected brand identifiers, and no fallback.
+- PASS: 45 locale/viewport scenarios at 320px mobile, 900px tablet, and 1440px desktop; WCAG 2.2 AA axe audit, 44px action targets, keyboard menus/disclosures/selectors, long-string overflow, search privacy, contact links, retained white footer, and official logo proportions. Initial CLS is 0 throughout.
+- PASS: Arabic RTL search/icon/arrow positioning, unmirrored logo, isolated brand/contact, and intact LTR error/model/protocol/URL input; Russian full translations and responsive layout. Long-language screenshots were reviewed.
+- PASS: 15 actual selector navigations, reciprocal 15-language plus x-default metadata/Sitemap, root English redirect, unknown-locale 404, and legacy Chinese redirects.
+- PASS: unchanged official brand sources/derivatives; favicon, Apple Touch Icon, and Manifest assets return HTTP 200 across all 15 locales in light/dark themes.
+- Test stabilization: accessibility audits reload the page after interaction tests to avoid pending scroll/focus movement affecting sticky-header hit-testing. No accessibility rule was disabled.
+- Hosted deployment status remains separate: GitHub status API is Forbidden in this environment; local checks do not establish Vercel deployment success. Preview noindex and production-domain policy remain unchanged.

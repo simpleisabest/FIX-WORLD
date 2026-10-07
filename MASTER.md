@@ -46,7 +46,7 @@ Long-term domains: Home Appliances; Computer & IT; Mobile; Software; Programming
 
 ## Global and economic targets
 
-Default locales: English, Korean, Japanese, Spanish, Portuguese, German, French, Simplified Chinese, Traditional Chinese, Hindi, Indonesian, Italian, and Vietnamese.
+Default locales: English, Korean, Japanese, Spanish, Portuguese, German, French, Simplified Chinese, Traditional Chinese, Hindi, Indonesian, Italian, Vietnamese, Arabic, and Russian.
 
 Cost loop: `CREATE ONCE -> VERIFY ONCE -> CACHE -> SERVE MILLIONS -> LEARN -> UPDATE ONLY WHEN NEEDED`.
 

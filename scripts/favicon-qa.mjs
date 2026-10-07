@@ -34,7 +34,8 @@ console.log("Asset QA PASS: preserved source, six PNG dimensions, three ICO fram
 const url = process.env.QA_BASE_URL ?? "http://127.0.0.1:3002";
 const browser = await chromium.launch({ executablePath: "/usr/bin/chromium", headless: true });
 try {
-  for (const locale of ["en", "ko"]) {
+  const locales = Object.keys(JSON.parse(readFileSync("lib/translations.json", "utf8")));
+  for (const locale of locales) {
     for (const colorScheme of ["light", "dark"]) {
       const page = await browser.newPage({ colorScheme, viewport: { width: 390, height: 844 } });
       await page.goto(`${url}/${locale}`, { waitUntil: "networkidle" });
@@ -81,4 +82,4 @@ try {
 } finally {
   await browser.close();
 }
-console.log("Metadata/Favicon QA PASS: English/Korean, light/dark themes, browser icons, Apple icon, manifest, HTTP assets, retained logos");
+console.log("Metadata/Favicon QA PASS: all 15 locales, light/dark themes, browser icons, Apple icon, manifest, HTTP assets, retained logos");

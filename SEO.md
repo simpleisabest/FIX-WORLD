@@ -13,3 +13,7 @@ Discovery spans SEO, AEO, GEO, AI Search, Google, Bing/IndexNow, and explicitly 
 ## Official favicon
 
 The approved 721×721 PNG `fix-world-favicon.png` remains unchanged; an identical source copy is preserved at `public/brand/fix-world-favicon-original.png`. Proportional Lanczos downscaling produces 16, 32, 48, 180, 192, and 512px PNGs in a source-fingerprinted directory under `public/brand/`. No symbol, color, text, or background changes are applied. `app/favicon.ico` contains 16/32/48px frames and uses Next.js file-based favicon metadata. Shared typed metadata connects sized PNG icons, the 180px Apple Touch Icon, and a minimal icon-only Web Manifest. Fingerprinted static paths provide normal asset versioning; no service worker, installation flow, or other PWA behavior is added. Existing logo, layout, translations, canonical/OG/title/description, and preview indexing policy are unchanged.
+
+## Active global language architecture
+
+All 15 locale pages have localized title/description/Open Graph metadata, exact `lang`, canonical URLs, and reciprocal links to all 15 locales plus `/en` as `x-default`. `/sitemap.xml` uses the same locale registry and absolute alternate URLs. Locale routes remain `noindex, nofollow` under the existing preview policy; Sitemap availability does not grant indexing or connect the production domain. Open Graph regional tags are presentation metadata and do not change the approved route identifiers.

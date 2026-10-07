@@ -6,7 +6,7 @@ Documentation, governance, ADR process, taxonomy/evidence prototypes, source pol
 
 ## Phase 1 — Narrow vertical slice
 
-Select one evidence-rich, lower-risk category. Build anonymous search, identity confirmation, approved evidence, BEFORE YOU FIX™, a read-only FIX PATH™, feedback, one or more locales as a quality pilot, and AUTO QA. Architect for all 13 locales; expand only after quality gates.
+Select one evidence-rich, lower-risk category. Build anonymous search, identity confirmation, approved evidence, BEFORE YOU FIX™, a read-only FIX PATH™, feedback, one or more locales as a quality pilot, and AUTO QA. Architect for all 15 locales; expand only after quality gates.
 
 ## Phase 2 — Knowledge operations
 

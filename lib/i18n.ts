@@ -1,24 +1,31 @@
-export const locales = [
-  "en",
-  "ko",
-  "ja",
-  "es",
-  "pt",
-  "de",
-  "fr",
-  "zh-Hans",
-  "zh-Hant",
-  "hi",
-  "id",
-  "it",
-  "vi",
-] as const;
+export const localeInfo = {
+  en: { name: "English", direction: "ltr", og: "en_US" },
+  ko: { name: "한국어", direction: "ltr", og: "ko_KR" },
+  ja: { name: "日本語", direction: "ltr", og: "ja_JP" },
+  es: { name: "Español", direction: "ltr", og: "es_ES" },
+  pt: { name: "Português", direction: "ltr", og: "pt_BR" },
+  de: { name: "Deutsch", direction: "ltr", og: "de_DE" },
+  fr: { name: "Français", direction: "ltr", og: "fr_FR" },
+  "zh-CN": { name: "简体中文", direction: "ltr", og: "zh_CN" },
+  "zh-TW": { name: "繁體中文", direction: "ltr", og: "zh_TW" },
+  hi: { name: "हिन्दी", direction: "ltr", og: "hi_IN" },
+  id: { name: "Bahasa Indonesia", direction: "ltr", og: "id_ID" },
+  it: { name: "Italiano", direction: "ltr", og: "it_IT" },
+  vi: { name: "Tiếng Việt", direction: "ltr", og: "vi_VN" },
+  ar: { name: "العربية", direction: "rtl", og: "ar_AR" },
+  ru: { name: "Русский", direction: "ltr", og: "ru_RU" },
+} as const;
 
-export type Locale = (typeof locales)[number];
-export type ImplementedLocale = Extract<Locale, "en" | "ko">;
-
-export const implementedLocales = ["en", "ko"] as const;
-
-export function isImplementedLocale(value: string): value is ImplementedLocale {
-  return implementedLocales.includes(value as ImplementedLocale);
+export type Locale = keyof typeof localeInfo;
+export type ImplementedLocale = Locale;
+export const locales = Object.keys(localeInfo) as Locale[];
+export const implementedLocales = locales;
+export const defaultLocale: Locale = "en";
+export const siteUrl = "https://fixworld.app";
+export const languageAlternates = Object.fromEntries([
+  ...locales.map((locale) => [locale, `/${locale}`]),
+  ["x-default", `/${defaultLocale}`],
+]);
+export function isImplementedLocale(value: string): value is Locale {
+  return Object.hasOwn(localeInfo, value);
 }

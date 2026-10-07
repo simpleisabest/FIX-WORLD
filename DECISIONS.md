@@ -5,7 +5,7 @@
 - **D-001:** Static/SSR and edge-cache first; AI last.
 - **D-002:** `Source -> Evidence -> Verify -> Approve -> DB`; AI has no direct write path.
 - **D-003:** Anonymous search/diagnosis/resolution; passwordless email only for community writing/comments.
-- **D-004:** Thirteen default languages share canonical facts and synchronized quality gates.
+- **D-004:** Originally 13 default languages sharing canonical facts and synchronized quality gates; expanded to the active 15-language policy by D-010.
 - **D-005:** Data-driven extensible taxonomy; no empty indexable category pages.
 - **D-006:** Start with a modular monolith unless evidence justifies distribution.
 - **D-007:** AUTO QA and explicit human approval gate production.
@@ -15,3 +15,7 @@
 ## Open ADRs
 
 Persistence/search, production hosting/edge, authentication provider, job execution, analytics, exact locale-region policy beyond the implemented `/en` and `/ko` routes, content licensing, and initial category. Each ADR must state context, options, evidence, security/privacy/cost impact, decision, consequences, and rollback.
+
+## Accepted global language expansion
+
+- **D-010 (2026-10-08, owner authorized):** Official language architecture expands from 13 to 15 with Arabic (`ar`, RTL) and Russian (`ru`). All 15 locale routes are active. Chinese route identifiers are `zh-CN`/`zh-TW`, with legacy script aliases redirecting to them. One homepage, complete locale dictionaries, and one locale metadata registry are retained. Native-name selectors show current locale and all 15 choices. The global default remains English (`/` → `/en`, x-default `/en`); noindex remains unchanged. RTL uses logical layout and bidi isolation rather than mirrored brand artwork. Rollback restores the prior registry/routes/metadata from Git; no data migration or new service is needed.

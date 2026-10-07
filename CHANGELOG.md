@@ -41,3 +41,11 @@ Contact validation: lint → typecheck → build → responsive/link QA PASS. Ei
 The English/Korean Hero trust message now uses 1.35rem (1.8× its former 0.75rem), weight 700, and the existing deeper Technology Blue shade used by the search hover state for stronger contrast. Its Green Status Dot and centered alignment are retained; 20–28px spacing separates it from the main headline. Text wraps naturally on narrow screens. Type hierarchy remains Main Headline > What's wrong? > Trust Message > description. Other Hero controls, logo, search, and layout are unchanged.
 
 Trust-message validation: lint, typecheck, production build, eight English/Korean responsive/accessibility scenarios PASS. Confirmed 21.6px/700 text on 320/900/1440px screens, 8px Green Dot, expected headline/question/trust/description hierarchy, mobile wrapping, and screenshots. Initial CLS is 0 throughout. The only UI change is scoped trust-message CSS.
+
+## 15-language global architecture — 2026-10-08
+
+- Expanded the former 13-language policy to 15, adding Arabic RTL and Russian while activating all target locales. Chinese routes use `zh-CN`/`zh-TW` with permanent script-alias redirects.
+- Added complete dictionaries for every locale, shared current-language selectors with active checks, localized SEO metadata, reciprocal hreflang and a 15-locale Sitemap. Existing English/Korean UI, official brand assets, white footer/contact, and frontend-only behavior remain.
+- Added direction-aware layout/icons and bidi isolation without mirroring logos or changing identifiers. Updated current policy documents; earlier 13-language history is preserved.
+
+Validation: lint, typecheck, production build, 1,380 translated string values, 45 responsive/accessibility scenarios, Arabic RTL regression, actual language navigation, reciprocal SEO/Sitemap, and all-locale light/dark favicon checks PASS. Initial CLS is 0; official brand assets remain unchanged. Hosted deployment status cannot be verified through the environment's blocked GitHub status API.

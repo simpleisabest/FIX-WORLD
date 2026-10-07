@@ -24,8 +24,12 @@ Footer now matches the white Header: Deep Navy primary text/navigation, neutral 
 
 ## Footer contact
 
-Official contact appears below the existing footer logo and brand description, using `Contact` in English and `상담·문의` in Korean. The email is stored once in `lib/brand-config.ts`; translations contain only the label, allowing all 13 target locales to reuse the same address. The mailto link has a localized accessible name, 44px touch target, and restrained styling on the existing white footer. Header, Hero, logos, favicon, main layout, and footer navigation remain unchanged.
+Official contact appears below the existing footer logo and brand description, using `Contact` in English and `상담·문의` in Korean. The email is stored once in `lib/brand-config.ts`; translations contain only the label, allowing all 15 target locales to reuse the same address. The mailto link has a localized accessible name, 44px touch target, and restrained styling on the existing white footer. Header, Hero, logos, favicon, main layout, and footer navigation remain unchanged.
 
 ## Hero trust message readability
 
 The English/Korean Hero trust message now uses 1.35rem (1.8× its former 0.75rem), weight 700, and the existing deeper Technology Blue shade used by the search hover state for stronger contrast. Its Green Status Dot and centered alignment are retained; 20–28px spacing separates it from the main headline. Text wraps naturally on narrow screens. Type hierarchy remains Main Headline > What's wrong? > Trust Message > description. Other Hero controls, logo, search, and layout are unchanged.
+
+## Global locale controls and RTL
+
+All 15 language choices are available from a shared native disclosure in Header and Footer, showing the current native language and an active check. Escape closes it and restores focus. Arabic reverses meaningful layout/icons using logical properties, while official brand art stays intact and model/code/URL input remains verbatim. Full UI dictionaries share one homepage layout. Unknown routes do not silently show English. No breadcrumb exists in this homepage; no artificial breadcrumb or ad UI was added.
