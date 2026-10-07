@@ -121,6 +121,17 @@ for (const scenario of scenarios) {
     await summary.press("Enter");
   }
 
+  const contact = page.locator(".footer__contact a");
+  const email = await contact.innerText();
+  const contactLabel = scenario.locale === "ko" ? "상담·문의" : "Contact";
+  if (await contact.getAttribute("href") !== `mailto:${email}`) failures.push(`${scenario.name}: contact mailto mismatch`);
+  if (await contact.getAttribute("aria-label") !== `${contactLabel}: ${email}`) failures.push(`${scenario.name}: contact accessible name mismatch`);
+  if (await page.locator('a[href^="mailto:"]').count() !== 1) failures.push(`${scenario.name}: contact must appear once in footer`);
+  if (!(await page.locator(".footer__intro + .footer__contact").isVisible())) failures.push(`${scenario.name}: contact placement incorrect`);
+  if (await contact.evaluate((link) => link.getBoundingClientRect().height) < 44) failures.push(`${scenario.name}: contact touch target too small`);
+  await contact.focus();
+  if (!(await contact.evaluate((link) => document.activeElement === link))) failures.push(`${scenario.name}: contact keyboard focus failed`);
+
   await page.addScriptTag({ content: axe.source });
   const axeResults = await page.evaluate(async () => window.axe.run(document, {
     runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"] },

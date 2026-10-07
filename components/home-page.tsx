@@ -34,6 +34,7 @@ import { type FormEvent, useRef, useState } from "react";
 import { Brand } from "./brand";
 import type { ImplementedLocale } from "@/lib/i18n";
 import { getMessages } from "@/lib/messages";
+import { brandConfig } from "@/lib/brand-config";
 
 
 const quickIcons = [Camera, Monitor, FileSearch, ClipboardPaste, Headphones, PackageSearch];
@@ -167,7 +168,7 @@ export function HomePage({ locale }: { locale: ImplementedLocale }) {
 
       <footer className="footer" id="community">
         <div className="container footer__top">
-          <div><Brand compact /><p className="footer__intro">{t.footerIntro}</p></div>
+          <div><Brand compact /><p className="footer__intro">{t.footerIntro}</p><p className="footer__contact">{t.contactLabel}: <a className="footer__contact-link" href={`mailto:${brandConfig.contactEmail}`} aria-label={`${t.contactLabel}: ${brandConfig.contactEmail}`}>{brandConfig.contactEmail}</a></p></div>
           <nav aria-label={t.footerNavigation}>
             <a href="#diagnose">{t.footer[0]}</a><a href="#safety">{t.footer[1]}</a><a href="#method">{t.footer[2]}</a><details id="community-info"><summary>{t.footer[3]}</summary><p>{t.community}</p></details><details id="privacy"><summary>{t.footer[4]}</summary><p>{t.privacy}</p></details><details id="terms"><summary>{t.footer[5]}</summary><p>{t.terms}</p></details><Link href={`/${otherLocale}`} hrefLang={otherLocale}>{t.footer[6]}</Link>
           </nav>

@@ -21,3 +21,7 @@ The approved 721×721 PNG `fix-world-favicon.png` remains unchanged; an identica
 ## White footer alignment
 
 Footer now matches the white Header: Deep Navy primary text/navigation, neutral gray secondary/copyright text, Technology Blue hover/expansion indicators, and light gray dividers. The approved logo and its aspect ratio remain unchanged. Brand copy sits directly below the left-aligned logo. Community, Privacy, and Terms disclosures appear once within footer navigation, preserving their content and anchor IDs with keyboard-accessible native details controls. Spacing is compact; links and summaries retain 44px touch targets. Header, homepage body, and all brand assets are unchanged.
+
+## Footer contact
+
+Official contact appears below the existing footer logo and brand description, using `Contact` in English and `상담·문의` in Korean. The email is stored once in `lib/brand-config.ts`; translations contain only the label, allowing all 13 target locales to reuse the same address. The mailto link has a localized accessible name, 44px touch target, and restrained styling on the existing white footer. Header, Hero, logos, favicon, main layout, and footer navigation remain unchanged.
