@@ -51,7 +51,16 @@ try {
     try {
       assert.equal((await page.goto(`${base}/${locale}`,{waitUntil:'networkidle'})).status(),200);
       await check('Direct URL');
+      const screenshotPath = `${directory}/${locale}-${width}.png`;
+      await page.screenshot({path:screenshotPath,fullPage:true});
+      row.screenshot=screenshotPath;
       if (locale === 'en' && width === 390) {
+        await page.locator('html').evaluate(element=>{element.translate=true;});
+        assert.ok(renderedFindings(locale,await collectPage(page,rules)).some(item=>item.cause==='BROWSER_TRANSLATION_GUARD'));negativeControls++;
+        await page.locator('html').evaluate(element=>{element.translate=false;});
+        await page.locator('meta[name=google]').evaluate(element=>element.remove());
+        assert.ok(renderedFindings(locale,await collectPage(page,rules)).some(item=>item.cause==='BROWSER_TRANSLATION_GUARD'));negativeControls++;
+        await page.evaluate(()=>{const meta=document.createElement('meta');meta.name='google';meta.content='notranslate';document.head.append(meta);});
         const helper = page.locator('.search-helper');
         await helper.evaluate((element,text)=>{element.textContent=text;},dictionaries.ko.searchHelper);
         assert.ok(renderedFindings(locale,await collectPage(page,rules)).some(item=>item.cause==='KOREAN_LEAKAGE'));negativeControls++;

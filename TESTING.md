@@ -31,3 +31,5 @@ Live URL access failure is BLOCKED, never PASS. No production-readiness statemen
 ## Full DOM language-leakage gate
 
 `qa:language-leakage` covers 45 viewports and 990 snapshots, including prior-source notices before switching and reload. `qa:customer-copy` shares its collector/rules while retaining the source-value comparison gate. Static dictionary/source checks run as prebuild; the 225-pair suite checks full rendered UI after transition/reload. A bounded readiness check waits for actual App Router metadata rather than omitting it. New unregistered pages fail the source coverage gate. main/PR GitHub CI runs these checks; local success does not establish hosted deployment or Live acceptance.
+
+The same gate requires the document browser-translation guard and writes one full-page PNG for each Core locale at 390, 768 and 1440px beside its exact DOM/Golden Copy evidence. Mutation controls prove that removing either `translate=no` or Google `notranslate` fails the gate.

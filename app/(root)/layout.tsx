@@ -9,9 +9,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://fixworld.app"),
   title: "FIX WORLD™",
   description: getMessages(defaultLocale).seoDescription,
+  other: { google: "notranslate" },
   robots: { index: false, follow: false },
 };
 
 export default function RedirectLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
+  return <html lang="en" translate="no"><body>{children}</body></html>;
 }

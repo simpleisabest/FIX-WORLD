@@ -59,11 +59,12 @@ export async function collectPage(page, rules = []) {
       for (const attribute of ['aria-label','placeholder','alt','title']) if (element.hasAttribute(attribute)) text.push({ text: element.getAttribute(attribute), attribute, ...context(element) });
     }
     return {
-      url: location.pathname, lang: document.documentElement.lang, dir: document.documentElement.dir,
+      url: location.pathname, lang: document.documentElement.lang, dir: document.documentElement.dir, translate: document.documentElement.translate,
       title: document.title,
       description: document.querySelector('meta[name=description]')?.content,
       ogTitle: document.querySelector('meta[property="og:title"]')?.content,
       ogDescription: document.querySelector('meta[property="og:description"]')?.content,
+      googleTranslate: document.querySelector('meta[name=google]')?.content,
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
       selectors: [...document.querySelectorAll('.language-selector')].map(element => ({options:[...element.querySelectorAll('.language-option')].map(option => ({lang:option.lang,dir:option.dir,href:option.getAttribute('href'),text:option.textContent,current:option.getAttribute('aria-current')}))})),
       text,
@@ -80,6 +81,7 @@ export function renderedFindings(locale, snapshot) {
   const values = [...dictionaryMaps[locale].values()].map(normalize);
   function record(cause, text, detail, key) { findings.push({ locale, cause, text, detail, key }); }
   if (snapshot.url !== `/${locale}` || snapshot.lang !== locale || snapshot.dir !== localeInfo[locale].direction) record('ROUTING_ERROR',snapshot.url,'route/lang/dir mismatch');
+  if (snapshot.translate !== false || snapshot.googleTranslate !== 'notranslate') record('BROWSER_TRANSLATION_GUARD',`${snapshot.translate}/${snapshot.googleTranslate}`,'browser translation can mutate verified Core copy');
   if (snapshot.overflow) record('LAYOUT_OVERFLOW','','horizontal overflow');
   for (const selector of snapshot.selectors) {
     const expected = Object.entries(localeInfo).map(([code,info])=>({lang:code,dir:info.direction,href:`/${code}`,text:info.name,current:code===locale?'page':null}));

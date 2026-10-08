@@ -73,6 +73,11 @@ Validation: Core 45 + Universal 45 states, 225 Core transitions, cache/safety/co
 
 Validation: Lint/Type Check/Build, 15-language parity/sanity (1,515 strings), 45 Core viewport/accessibility states, 45 Universal modal states, 75 customer-copy states, font coverage and all-locale favicon/metadata PASS. Initial CLS 0; no internal copy matches or troubleshooting-input transport. Hosted deployment is not inferred from local success.
 
+## 2026-10-08 — Core locale browser-translation guard
+
+- Prevented browser auto-translation from rewriting verified Core locale copy after render by adding the standard `translate=no` document policy and Google `notranslate` metadata. The reported Korean phrase does not exist in the dictionaries or Git history; translating the protected `FIX WORLD` brand into Korean identified post-render browser translation as the reproducible risk path.
+- Added guard assertions, mutation controls and 45 full-page screenshot artifacts to the rendered Golden Copy gate. Core dictionaries, Universal provider logic, routes, noindex policy, branding and layout are unchanged.
+
 ## 2026-10-08 — Language leakage detection and repair
 
 - Added permanent value/script/source, hard-coded UI/metadata/accessibility and real DOM leakage gates, with narrowly scoped native-name/brand/technical/shared-word exceptions and failing mutation controls.

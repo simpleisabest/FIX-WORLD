@@ -13,11 +13,12 @@ export const metadata: Metadata = {
   },
   applicationName: "FIX WORLD™",
   formatDetection: { email: false, address: false, telephone: false },
+  other: { google: "notranslate" },
   robots: { index: false, follow: false },
 };
 
 export default async function LocaleLayout({ children, params }: Readonly<{ children: React.ReactNode; params: Promise<{ locale: string }> }>) {
   const { locale } = await params;
   if (!isImplementedLocale(locale)) notFound();
-  return <html lang={locale} dir={localeInfo[locale].direction}><body>{children}</body></html>;
+  return <html lang={locale} dir={localeInfo[locale].direction} translate="no"><body>{children}</body></html>;
 }
