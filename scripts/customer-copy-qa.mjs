@@ -1,11 +1,13 @@
 import assert from 'node:assert/strict';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { chromium } from 'playwright';
+import { developerTerminology } from './i18n-policy.mjs';
+import { collectPage, homepageRules, renderedFindings } from './language-leakage-dom.mjs';
 
 const dictionaries = JSON.parse(readFileSync('lib/translations.json', 'utf8'));
 // Scan content, not framework attributes, code identifiers, internal docs, or user input.
 // Technical product/category names remain valid; none needs an exception at present.
-const internalCopy = /\b(?:frontend|front[- ]end|backend|back[- ]end|MVP|preview|production|API|placeholder|mock|translation provider|evidence pipeline)\b|미리보기|프런트엔드|프론트엔드|백엔드|플레이스홀더|프로덕션|プレビュー|フロントエンド|バックエンド|vista previa|prévia|Vorschau|aperçu|预览|預覽|前端|後端|पूर्वावलोकन|फ्रंटएंड|pratinjau|anteprima|bản xem trước|معاينة|الواجهة الأمامية|предпросмотр|предварительный просмотр|фронтенд|бэкенд/iu;
+const internalCopy = developerTerminology;
 function scan(text, context) {
   assert.equal(internalCopy.test(text), false, `${context}: internal terminology ${text.match(internalCopy)?.[0]}`);
 }
@@ -26,8 +28,8 @@ function wrongLanguageMatches(segments, locale) {
   }
   return { english, other };
 }
-for (const term of ['Frontend', 'Backend', 'MVP', 'Preview', 'Production', 'API', 'Placeholder', 'Mock', '미리보기', 'プレビュー', 'предпросмотр']) assert.ok(internalCopy.test(term), `scanner must detect ${term}`);
-scan('Error E42 · Model X1 · HTTPS · Programming & Development · FIX WORLD™', 'legitimate identifiers/category');
+for (const term of ['Frontend', 'Backend', 'MVP', 'Preview', 'Production', 'Placeholder', 'Mock', '미리보기', 'プレビュー', 'предпросмотр']) assert.ok(internalCopy.test(term), `scanner must detect ${term}`);
+scan('Error E42 · Model X1 · HTTP · DNS · TLS · Wi-Fi · USB · API · URL · Programming & Development · FIX WORLD™', 'legitimate identifiers/category');
 let count = 0;
 for (const [locale, t] of Object.entries(dictionaries)) {
   assert.equal('preview' in t || 'runtime' in t, false, `${locale}: retired status keys`);
@@ -53,15 +55,12 @@ try {
     assert.equal(response.status(), 200);
     assert.equal(await page.locator('.search-helper').innerText(), t.searchHelper);
     async function scanPage(state) {
-      const segments = await page.evaluate(() => {
-        const body = document.body.cloneNode(true);
-        // Language names intentionally use their own scripts in both selectors.
-        body.querySelectorAll('script, style, template, noscript, .language-option, .universal-picker__options').forEach(node => { node.remove(); });
-        return [document.title, document.querySelector('meta[name="description"]')?.content, ...body.innerText.split('\n'), ...Array.from(body.querySelectorAll('[aria-label], input[placeholder], img[alt]'), node => [node.getAttribute('aria-label'), node.getAttribute('placeholder'), node.getAttribute('alt')]).flat()].filter(Boolean).map(text => text.trim()).filter(Boolean);
-      });
-      const text = segments.join('\n');
-      scan(text, `${locale}: ${state}`);
-      if (locale !== 'ko') assert.equal(/[\uac00-\ud7a3]/u.test(text), false, `${locale}: ${state}: Korean leakage`);
+      const snapshot = await collectPage(page, homepageRules(locale));
+      // Keep the upstream wrong-source gate while sharing strict native-name
+      // context checks; no cloned DOM or whole language-container exclusion.
+      assert.deepEqual(renderedFindings(locale, snapshot), [], `${locale}: ${state}: rendered language bindings`);
+      const segments = [snapshot.title, snapshot.description, ...snapshot.text.map(item => item.text)].filter(Boolean);
+      scan(segments.join(String.fromCharCode(10)), `${locale}: ${state}`);
       const wrong = wrongLanguageMatches(segments, locale);
       assert.deepEqual(wrong.english, [], `${locale}: ${state}: English fallback`);
       assert.deepEqual(wrong.other, [], `${locale}: ${state}: wrong-locale value`);

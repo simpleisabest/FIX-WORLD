@@ -1,0 +1,274 @@
+[
+  {
+    "key": "nav.0",
+    "value": "Home",
+    "locales": [
+      "en",
+      "it"
+    ]
+  },
+  {
+    "key": "nav.1",
+    "value": "Diagnose",
+    "locales": [
+      "en",
+      "de"
+    ]
+  },
+  {
+    "key": "nav.2",
+    "value": "Solutions",
+    "locales": [
+      "en",
+      "fr"
+    ]
+  },
+  {
+    "key": "nav.5",
+    "value": "Community",
+    "locales": [
+      "en",
+      "de"
+    ]
+  },
+  {
+    "key": "quick.0",
+    "value": "Photo",
+    "locales": [
+      "en",
+      "fr"
+    ]
+  },
+  {
+    "key": "quick.4",
+    "value": "Audio",
+    "locales": [
+      "en",
+      "es",
+      "de",
+      "fr",
+      "id",
+      "it"
+    ]
+  },
+  {
+    "key": "safetyEyebrow",
+    "value": "BEFORE YOU FIX™",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "contactLabel",
+    "value": "Contact",
+    "locales": [
+      "en",
+      "fr"
+    ]
+  },
+  {
+    "key": "footer.0",
+    "value": "Service",
+    "locales": [
+      "en",
+      "de",
+      "fr"
+    ]
+  },
+  {
+    "key": "footer.3",
+    "value": "Community",
+    "locales": [
+      "en",
+      "de"
+    ]
+  },
+  {
+    "key": "footer.4",
+    "value": "Privacy",
+    "locales": [
+      "en",
+      "it"
+    ]
+  },
+  {
+    "key": "nav.2",
+    "value": "解決方法",
+    "locales": [
+      "ja",
+      "zh-TW"
+    ]
+  },
+  {
+    "key": "nav.4",
+    "value": "安全",
+    "locales": [
+      "ja",
+      "zh-CN",
+      "zh-TW"
+    ]
+  },
+  {
+    "key": "trust.3.0",
+    "value": "安全第一",
+    "locales": [
+      "ja",
+      "zh-CN",
+      "zh-TW"
+    ]
+  },
+  {
+    "key": "categoryNames.5",
+    "value": "農業機械",
+    "locales": [
+      "ja",
+      "zh-TW"
+    ]
+  },
+  {
+    "key": "steps.3",
+    "value": "解決",
+    "locales": [
+      "ja",
+      "zh-TW"
+    ]
+  },
+  {
+    "key": "footer.1",
+    "value": "安全",
+    "locales": [
+      "ja",
+      "zh-CN",
+      "zh-TW"
+    ]
+  },
+  {
+    "key": "footer.2",
+    "value": "方法論",
+    "locales": [
+      "ja",
+      "zh-TW"
+    ]
+  },
+  {
+    "key": "language",
+    "value": "Idioma",
+    "locales": [
+      "es",
+      "pt"
+    ]
+  },
+  {
+    "key": "nav.1",
+    "value": "Diagnóstico",
+    "locales": [
+      "es",
+      "pt"
+    ]
+  },
+  {
+    "key": "quick.0",
+    "value": "Foto",
+    "locales": [
+      "es",
+      "pt",
+      "de",
+      "id",
+      "it"
+    ]
+  },
+  {
+    "key": "steps.0",
+    "value": "Identificar",
+    "locales": [
+      "es",
+      "pt"
+    ]
+  },
+  {
+    "key": "steps.1",
+    "value": "Diagnosticar",
+    "locales": [
+      "es",
+      "pt"
+    ]
+  },
+  {
+    "key": "steps.3",
+    "value": "Resolver",
+    "locales": [
+      "es",
+      "pt"
+    ]
+  },
+  {
+    "key": "steps.4",
+    "value": "Verificar",
+    "locales": [
+      "es",
+      "pt"
+    ]
+  },
+  {
+    "key": "footer.6",
+    "value": "Idioma",
+    "locales": [
+      "es",
+      "pt"
+    ]
+  },
+  {
+    "key": "footer.2",
+    "value": "Metodologia",
+    "locales": [
+      "pt",
+      "it"
+    ]
+  },
+  {
+    "key": "title",
+    "value": "出故障，就找 FIX WORLD。",
+    "locales": [
+      "zh-CN",
+      "zh-TW"
+    ]
+  },
+  {
+    "key": "methodEyebrow",
+    "value": "使用方式",
+    "locales": [
+      "zh-CN",
+      "zh-TW"
+    ]
+  },
+  {
+    "key": "quick.0",
+    "value": "照片",
+    "locales": [
+      "zh-CN",
+      "zh-TW"
+    ]
+  },
+  {
+    "key": "categoryNames.9",
+    "value": "更多",
+    "locales": [
+      "zh-CN",
+      "zh-TW"
+    ]
+  }
+]

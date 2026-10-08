@@ -20,7 +20,9 @@
     "qa:logo": "node scripts/logo-qa.mjs",
     "qa:universal-domain": "node scripts/universal-domain-qa.mjs",
     "qa:universal": "node scripts/universal-browser-qa.mjs",
-    "qa:customer-copy": "node scripts/customer-copy-qa.mjs"
+    "qa:customer-copy": "node scripts/customer-copy-qa.mjs",
+    "qa:language-leakage": "node scripts/language-leakage-qa.mjs",
+    "prebuild": "node scripts/language-leakage-qa.mjs --static-only"
   },
   "dependencies": {
     "lucide-react": "1.52.0",

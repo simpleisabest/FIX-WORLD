@@ -165,7 +165,7 @@ export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; m
         </section>
       </main>
 
-      <AdSlot placement="after-content" />
+      <AdSlot placement="after-content" label={t.advertisement} />
       <footer className="footer" id="community">
         <div className="container footer__top">
           <div><Brand compact /><p className="footer__intro">{t.footerIntro}</p><p className="footer__contact">{t.contactLabel}: <a className="footer__contact-link" href={`mailto:${brandConfig.contactEmail}`} aria-label={`${t.contactLabel}: ${brandConfig.contactEmail}`}><bdi dir="ltr">{brandConfig.contactEmail}</bdi></a></p></div>

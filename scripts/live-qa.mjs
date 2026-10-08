@@ -22,7 +22,7 @@ try {
 await browser.close();
 // Reuse the full locale/viewport/functional/SEO/accessibility suite on the live site.
 const { spawnSync } = await import('node:child_process');
-for (const script of ['scripts/browser-qa.mjs', 'scripts/customer-copy-qa.mjs', 'scripts/universal-browser-qa.mjs', 'scripts/language-switch-qa.mjs', 'scripts/logo-qa.mjs', 'scripts/favicon-qa.mjs']) {
+for (const script of ['scripts/language-leakage-qa.mjs', 'scripts/browser-qa.mjs', 'scripts/customer-copy-qa.mjs', 'scripts/universal-browser-qa.mjs', 'scripts/language-switch-qa.mjs', 'scripts/logo-qa.mjs', 'scripts/favicon-qa.mjs']) {
   const result = spawnSync(process.execPath, [script], { stdio: 'inherit', env: { ...process.env, QA_BASE_URL: url.origin, QA_ARTIFACT_DIR: directory, QA_BROWSER_PROXY: process.env.HTTPS_PROXY ?? '' } });
   if (result.status !== 0) { writeFileSync(`${directory}/live-result.json`, JSON.stringify({ status: 'FAIL', script, target: url.origin })); process.exit(1); }
 }

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   ...brandMetadata,
   metadataBase: new URL("https://fixworld.app"),
   title: {
-    default: "FIX WORLD™ — Evidence-based troubleshooting",
+    default: "FIX WORLD™",
     template: "%s | FIX WORLD™",
   },
   applicationName: "FIX WORLD™",

@@ -126,7 +126,8 @@
       "helper": "Choose your preferred language.",
       "useCode": "Use language code",
       "invalidCode": "Enter a valid language code, such as th or he."
-    }
+    },
+    "advertisement": "Advertisement"
   },
   "ko": {
     "nav": [
@@ -255,7 +256,8 @@
       "helper": "원하는 언어를 선택하세요.",
       "useCode": "언어 코드 사용",
       "invalidCode": "th 또는 he와 같은 유효한 언어 코드를 입력하세요."
-    }
+    },
+    "advertisement": "광고"
   },
   "ja": {
     "eyebrow": "根拠に基づく問題解決",
@@ -384,7 +386,8 @@
       "helper": "希望する言語を選択してください。",
       "useCode": "言語コードを使用",
       "invalidCode": "thやheなどの有効な言語コードを入力してください。"
-    }
+    },
+    "advertisement": "広告"
   },
   "es": {
     "eyebrow": "Resolución de problemas basada en evidencias",
@@ -513,7 +516,8 @@
       "helper": "Elige el idioma que prefieras.",
       "useCode": "Usar código de idioma",
       "invalidCode": "Introduce un código de idioma válido, como th o he."
-    }
+    },
+    "advertisement": "Publicidad"
   },
   "pt": {
     "eyebrow": "Resolução de problemas baseada em evidências",
@@ -642,7 +646,8 @@
       "helper": "Escolha o idioma de sua preferência.",
       "useCode": "Usar código do idioma",
       "invalidCode": "Insira um código de idioma válido, como th ou he."
-    }
+    },
+    "advertisement": "Publicidade"
   },
   "de": {
     "eyebrow": "Evidenzbasierte Fehlerbehebung",
@@ -771,7 +776,8 @@
       "helper": "Wähle deine bevorzugte Sprache.",
       "useCode": "Sprachcode verwenden",
       "invalidCode": "Gib einen gültigen Sprachcode wie th oder he ein."
-    }
+    },
+    "advertisement": "Werbung"
   },
   "fr": {
     "eyebrow": "Dépannage fondé sur des preuves",
@@ -900,7 +906,8 @@
       "helper": "Choisissez votre langue préférée.",
       "useCode": "Utiliser le code de langue",
       "invalidCode": "Saisissez un code de langue valide, comme th ou he."
-    }
+    },
+    "advertisement": "Publicité"
   },
   "zh-CN": {
     "eyebrow": "基于证据的故障排查",
@@ -1029,7 +1036,8 @@
       "helper": "选择您偏好的语言。",
       "useCode": "使用语言代码",
       "invalidCode": "请输入有效的语言代码，如 th 或 he。"
-    }
+    },
+    "advertisement": "广告"
   },
   "zh-TW": {
     "eyebrow": "以證據為本的故障排查",
@@ -1158,7 +1166,8 @@
       "helper": "選擇您偏好的語言。",
       "useCode": "使用語言代碼",
       "invalidCode": "請輸入有效的語言代碼，例如 th 或 he。"
-    }
+    },
+    "advertisement": "廣告"
   },
   "hi": {
     "eyebrow": "साक्ष्य आधारित समस्या समाधान",
@@ -1287,7 +1296,8 @@
       "helper": "अपनी पसंद की भाषा चुनें।",
       "useCode": "भाषा कोड का उपयोग करें",
       "invalidCode": "th या he जैसा मान्य भाषा कोड दर्ज करें।"
-    }
+    },
+    "advertisement": "विज्ञापन"
   },
   "id": {
     "eyebrow": "Pemecahan masalah berbasis bukti",
@@ -1416,7 +1426,8 @@
       "helper": "Pilih bahasa yang Anda inginkan.",
       "useCode": "Gunakan kode bahasa",
       "invalidCode": "Masukkan kode bahasa yang valid, seperti th atau he."
-    }
+    },
+    "advertisement": "Iklan"
   },
   "it": {
     "eyebrow": "Risoluzione dei problemi basata su prove",
@@ -1545,7 +1556,8 @@
       "helper": "Scegli la lingua che preferisci.",
       "useCode": "Usa il codice della lingua",
       "invalidCode": "Inserisci un codice di lingua valido, come th o he."
-    }
+    },
+    "advertisement": "Pubblicità"
   },
   "vi": {
     "eyebrow": "Khắc phục sự cố dựa trên bằng chứng",
@@ -1674,7 +1686,8 @@
       "helper": "Chọn ngôn ngữ bạn muốn sử dụng.",
       "useCode": "Dùng mã ngôn ngữ",
       "invalidCode": "Nhập mã ngôn ngữ hợp lệ, như th hoặc he."
-    }
+    },
+    "advertisement": "Quảng cáo"
   },
   "ar": {
     "eyebrow": "حل المشكلات القائم على الأدلة",
@@ -1803,7 +1816,8 @@
       "helper": "اختر لغتك المفضلة.",
       "useCode": "استخدام رمز اللغة",
       "invalidCode": "أدخل رمز لغة صالحًا، مثل th أو he."
-    }
+    },
+    "advertisement": "إعلان"
   },
   "ru": {
     "eyebrow": "Устранение неполадок на основе доказательств",
@@ -1932,6 +1946,7 @@
       "helper": "Выберите предпочитаемый язык.",
       "useCode": "Использовать код языка",
       "invalidCode": "Введите допустимый код языка, например th или he."
-    }
+    },
+    "advertisement": "Реклама"
   }
 }

@@ -1,0 +1,54 @@
+name: Frontend I18N QA
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: frontend-i18n-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  local-i18n-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - name: Install browser and script fonts
+        run: |
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-core fonts-noto-cjk
+      - name: Software and translation source gates
+        run: |
+          npm run lint
+          npm run typecheck
+          npm run build
+          npm run qa:translation
+      - name: Actual rendered language, interaction, RTL and accessibility gates
+        env:
+          QA_BASE_URL: http://127.0.0.1:3017
+          QA_ARTIFACT_DIR: /tmp/frontend-i18n-qa
+        run: |
+          node node_modules/next/dist/bin/next start --port 3017 > /tmp/frontend-i18n-server.log 2>&1 &
+          qa_server_pid=$!
+          trap 'kill "$qa_server_pid"' EXIT
+          node --input-type=module - <<'JS'
+          let ready = false;
+          for (let attempt=0; attempt<50; attempt++) {
+            try { if ((await fetch(`${process.env.QA_BASE_URL}/en`)).ok) { ready=true; break; } } catch {}
+            await new Promise(resolve=>setTimeout(resolve,200));
+          }
+          if (!ready) throw new Error('QA server readiness failed');
+          JS
+          npm run qa:language-leakage
+          npm run qa:browser
+          npm run qa:universal
+          npm run qa:customer-copy
+          npm run qa:language-switch
+      # This job gates local I18N. It does not attest hosted deployment readiness.

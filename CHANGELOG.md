@@ -72,3 +72,13 @@ Validation: Core 45 + Universal 45 states, 225 Core transitions, cache/safety/co
 - Strengthened that gate so I18N requires both zero missing keys and zero rendered wrong-language leakage across visible copy, metadata, ARIA labels, placeholders, interaction notices, Footer disclosures and Universal Language status UI. Native language names in selectors remain intentional.
 
 Validation: Lint/Type Check/Build, 15-language parity/sanity (1,515 strings), 45 Core viewport/accessibility states, 45 Universal modal states, 75 customer-copy states, font coverage and all-locale favicon/metadata PASS. Initial CLS 0; no internal copy matches or troubleshooting-input transport. Hosted deployment is not inferred from local success.
+
+## 2026-10-08 — Language leakage detection and repair
+
+- Added permanent value/script/source, hard-coded UI/metadata/accessibility and real DOM leakage gates, with narrowly scoped native-name/brand/technical/shared-word exceptions and failing mutation controls.
+- Removed two hard-coded English metadata defaults and localized the inactive AdSlot accessible label across Core 15.
+- Replaced English-only Universal option subtitles with language codes; native/English/code search and fixed hydration-safe catalog names remain supported.
+- Added full rendered-copy comparison to all 225 language selector transitions/reloads and connected the 45-viewport interaction gate to AUTO QA, Live QA, prebuild and GitHub CI.
+- Preserved original branding, footer/contact, Arabic RTL, existing layout, disabled ads, noindex policy and disconnected diagnosis/translation services. Production Korean leakage is not attributed to a guessed cause when Live access is unavailable.
+
+Validation: 15×102 values, 45×22 rendered states, five failing mutation controls, 225 full-copy selector transitions/reloads, Core 45 and Universal 45 WCAG/RTL/layout states, software/prebuild/source/fallback/font gates PASS. No local Korean/other-script leakage remains. Local and hosted acceptance are recorded separately in `reports/15-language-leakage-qa.md`.
