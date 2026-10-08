@@ -69,5 +69,6 @@ Validation: Core 45 + Universal 45 states, 225 Core transitions, cache/safety/co
 - Rewrote policy, unavailable diagnosis/input and Universal-language guidance around actual customer-facing availability; no diagnosis/provider/upload backend was activated and input remains unsent.
 - Replaced evidence-pipeline wording in the empty Trending section with a truthful no-verified-data notice.
 - Added a reusable customer-copy terminology and rendered-state gate to local/live QA. Existing indexing, locale/RTL, SEO, brand assets and disabled advertisements are unchanged.
+- Strengthened that gate so I18N requires both zero missing keys and zero rendered wrong-language leakage across visible copy, metadata, ARIA labels, placeholders, interaction notices, Footer disclosures and Universal Language status UI. Native language names in selectors remain intentional.
 
 Validation: Lint/Type Check/Build, 15-language parity/sanity (1,515 strings), 45 Core viewport/accessibility states, 45 Universal modal states, 75 customer-copy states, font coverage and all-locale favicon/metadata PASS. Initial CLS 0; no internal copy matches or troubleshooting-input transport. Hosted deployment is not inferred from local success.

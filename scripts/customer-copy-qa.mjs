@@ -12,12 +12,27 @@ function scan(text, context) {
 function leaves(value, path = '') {
   return typeof value === 'string' ? [[path, value]] : Object.entries(value).flatMap(([key, item]) => leaves(item, path ? `${path}.${key}` : key));
 }
+const dictionaryValues = Object.fromEntries(Object.entries(dictionaries).map(([locale, value]) => [locale, new Set(leaves(value).map(([, text]) => text))]));
+function wrongLanguageMatches(segments, locale) {
+  const expected = dictionaryValues[locale];
+  const english = [];
+  const other = [];
+  for (const [sourceLocale, values] of Object.entries(dictionaryValues)) {
+    if (sourceLocale === locale) continue;
+    for (const value of values) {
+      if (value.length < 8 || expected.has(value) || !segments.includes(value)) continue;
+      (sourceLocale === 'en' ? english : other).push({ sourceLocale, value });
+    }
+  }
+  return { english, other };
+}
 for (const term of ['Frontend', 'Backend', 'MVP', 'Preview', 'Production', 'API', 'Placeholder', 'Mock', '미리보기', 'プレビュー', 'предпросмотр']) assert.ok(internalCopy.test(term), `scanner must detect ${term}`);
 scan('Error E42 · Model X1 · HTTPS · Programming & Development · FIX WORLD™', 'legitimate identifiers/category');
 let count = 0;
 for (const [locale, t] of Object.entries(dictionaries)) {
   assert.equal('preview' in t || 'runtime' in t, false, `${locale}: retired status keys`);
   for (const [key, text] of leaves(t)) { scan(text, `${locale}.${key}`); count++; }
+  if (locale !== 'ko') assert.equal(leaves(t).some(([, text]) => /[\uac00-\ud7a3]/u.test(text)), false, `${locale}: Hangul in dictionary`);
 }
 assert.equal(dictionaries.en.searchHelper, 'Enter a symptom or error code to find the right solution.');
 assert.equal(dictionaries.ko.searchHelper, '증상이나 오류 코드를 입력하면 해결 방법을 찾을 수 있습니다.');
@@ -38,8 +53,18 @@ try {
     assert.equal(response.status(), 200);
     assert.equal(await page.locator('.search-helper').innerText(), t.searchHelper);
     async function scanPage(state) {
-      const text = await page.evaluate(() => [document.title, document.querySelector('meta[name="description"]')?.content, document.body.innerText, ...Array.from(document.querySelectorAll('[aria-label], input[placeholder], img[alt]'), node => [node.getAttribute('aria-label'), node.getAttribute('placeholder'), node.getAttribute('alt')].filter(Boolean).join(' '))].join('\n'));
+      const segments = await page.evaluate(() => {
+        const body = document.body.cloneNode(true);
+        // Language names intentionally use their own scripts in both selectors.
+        body.querySelectorAll('script, style, template, noscript, .language-option, .universal-picker__options').forEach(node => { node.remove(); });
+        return [document.title, document.querySelector('meta[name="description"]')?.content, ...body.innerText.split('\n'), ...Array.from(body.querySelectorAll('[aria-label], input[placeholder], img[alt]'), node => [node.getAttribute('aria-label'), node.getAttribute('placeholder'), node.getAttribute('alt')]).flat()].filter(Boolean).map(text => text.trim()).filter(Boolean);
+      });
+      const text = segments.join('\n');
       scan(text, `${locale}: ${state}`);
+      if (locale !== 'ko') assert.equal(/[\uac00-\ud7a3]/u.test(text), false, `${locale}: ${state}: Korean leakage`);
+      const wrong = wrongLanguageMatches(segments, locale);
+      assert.deepEqual(wrong.english, [], `${locale}: ${state}: English fallback`);
+      assert.deepEqual(wrong.other, [], `${locale}: ${state}: wrong-locale value`);
     }
     await scanPage('initial');
     await page.locator('#problem-search').fill('Error E42 Model X1 HTTPS');
@@ -64,10 +89,10 @@ try {
     await scanPage('translation unavailable');
     assert.equal(await page.locator('html').getAttribute('lang'), locale);
     assert.deepEqual(requests, [], 'input was not transmitted');
-    results.push({ locale, status: 'PASS', states: 5, internalCopyMatches: 0 });
+    results.push({ locale, status: 'PASS', states: 5, internalCopyMatches: 0, koreanLeakage: 0, englishFallback: 0, otherWrongLanguage: 0 });
     await page.close();
     console.log(`PASS customer copy ${locale}: Hero, Footer, search/input notices, policies, unavailable translation`);
   }
 } finally { await browser.close(); }
-writeFileSync(`${directory}/customer-copy-results.json`, JSON.stringify({ status: 'PASS', strings: count, locales: results }, null, 2));
-console.log('Customer-facing copy QA PASS: 15 locales, 75 rendered states, no development terminology or transmitted diagnostic input.');
+writeFileSync(`${directory}/customer-copy-results.json`, JSON.stringify({ status: 'PASS', strings: count, locales: results, missingTranslationKeys: 0, koreanLeakage: 0, englishFallback: 0, otherWrongLanguage: 0 }, null, 2));
+console.log('Customer-facing copy and language leakage QA PASS: 15 locales, 75 rendered states, zero missing keys, Korean leakage, English fallback, other wrong-language values, development terminology or transmitted diagnostic input.');
