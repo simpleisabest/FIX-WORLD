@@ -45,6 +45,7 @@ const widths = (process.env.QA_WIDTHS ?? '390,768,1440').split(',').map(Number);
 const targetLocales = process.env.QA_LOCALES ? process.env.QA_LOCALES.split(',') : locales;
 const browser = await chromium.launch({headless:true,...(existsSync('/usr/bin/chromium')?{executablePath:'/usr/bin/chromium'}:{}),...(process.env.QA_BROWSER_PROXY?{proxy:{server:process.env.QA_BROWSER_PROXY}}:{})});
 const results = [], failures = [];
+const contentResults = [];
 let snapshots = 0, switches = 0, negativeControls = 0;
 try {
   for (const locale of targetLocales) for (const width of widths) {
@@ -157,7 +158,6 @@ try {
     results.push(row);await page.close();console.log(`${row.status} language leakage ${locale} ${width}px: ${row.error??'direct/switch/reload, full UI, interaction, policies, Universal, metadata, scripts and layout'}`);
   }
 // Content routes: 15 locale indexes plus the published English and Korean articles.
-const contentResults = [];
 for (const locale of targetLocales) {
   const page = await browser.newPage({viewport:{width:390,height:900},locale:'ko-KR',reducedMotion:'reduce'});
   const errors = [];
