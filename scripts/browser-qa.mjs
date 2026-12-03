@@ -82,6 +82,7 @@ try {
       assert.equal(await page.locator('.search-box button').innerText(), t.search);
       assert.deepEqual(await page.locator('.quick-inputs button').allTextContents(), t.quick);
       assert.equal(await page.locator('.category-card').count(), t.categoryNames.length);
+      assert.equal(await page.locator(`a.category-card[href="/${locale}/fixes"]`).count(), 1, 'approved category card links to its guides');
       for (const logo of await page.locator('.brand img').all()) {
         await logo.scrollIntoViewIfNeeded(); await logo.evaluate((img) => img.decode());
         const image = await logo.evaluate((img) => ({ ratio: img.clientWidth / img.clientHeight, alt: img.alt, href: img.closest('a').getAttribute('href'), transform: getComputedStyle(img).transform }));
@@ -122,7 +123,7 @@ try {
       }
       await page.locator('.search-box button').click(); assert.equal(await page.locator('#input-notice').innerText(), t.searchPending);
       for (const button of await page.locator('.quick-inputs button').all()) { await button.click(); assert.equal(await page.locator('#input-notice').innerText(), t.quickPending); }
-      for (const button of await page.locator('.category-card').all()) { await button.click(); assert.equal(await page.locator('#input-notice').innerText(), t.categoryPending); }
+      for (const button of await page.locator('button.category-card').all()) { await button.click(); assert.equal(await page.locator('#input-notice').innerText(), t.categoryPending); }
       assert.equal(await page.locator('#problem-search').evaluate((item) => item === document.activeElement), true);
       await page.locator('#problem-search').fill('');
       const contact = page.locator('.footer__contact-link'); const email = await contact.innerText();
