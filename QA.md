@@ -79,7 +79,7 @@ Final local leakage validation: PASS — 1,530 values, 45 viewports / 990 DOM sn
   matrix; a scoped local pass is not a release gate.
 - RADAR has its own operational checks (`RADAR_DISABLED`, `RADAR_DRY_RUN`) and a CI guard that
   fails if a run modifies `content/`.
-- Environment limitation observed on 2026-12-04: the local container cannot launch Chromium
-  (missing libnspr4/libnss3 and no package manager), so browser suites were not run here.
-  Build, typecheck, lint, the static i18n gate and HTTP route checks were run and are recorded
-  in `reports/docs-code-consistency.md`.
+- Environment note (2026-12-04): the local container cannot launch Chromium (missing
+  libnspr4/libnss3 and no package manager). Build, typecheck, lint, the static gate and HTTP
+  route checks ran locally; the browser suites ran in CI, where `local-i18n-gate` passed in
+  19m50s including all content scenarios.

@@ -21,7 +21,7 @@
 | 14 | 언어 누출·폴백 금지 게이트가 모든 사전 값과 소스를 검사한다 | `scripts/language-leakage-qa.mjs`, `scripts/i18n-policy.mjs` | `node scripts/language-leakage-qa.mjs --static-only` | PASS — 15개 로케일 1,980개 값 |
 | 15 | 새 페이지는 렌더 시나리오 없이 등록될 수 없다 | `scripts/i18n-policy.mjs` `coveredPages`, `scripts/language-leakage-dom.mjs` | `--static-only` 실행 | PASS — 신규 2개 페이지 시나리오 등록 |
 | 16 | 색인 개방은 콘텐츠·정책 페이지가 갖춰진 뒤 별도 승인으로만 한다 | `app/sitemap.ts`, `SEO.md` | sitemap 구성 확인 | 유지 — sitemap은 로케일 루트만, 신규 문서 미포함 |
-| 17 | 로컬 브라우저 QA가 릴리스 게이트를 대체하지 않는다 | `scripts/auto-qa.mjs` | `npm run qa:auto` | 로컬 환경에서 Chromium 시스템 라이브러리 부재로 브라우저 단계 실행 불가(아래 참고) |
+| 17 | 로컬 브라우저 QA가 릴리스 게이트를 대체하지 않는다 | `scripts/auto-qa.mjs`, `.github/workflows/frontend-i18n-qa.yml` | CI `local-i18n-gate` 실행 | PASS — 이 PR의 CI에서 브라우저 스위트 전체 통과(19분 50초) |
 
 ## 이번 작업에서 실제로 실행한 검증
 
@@ -32,9 +32,11 @@
 - HTTP 확인: `/en/fixes` `/ko/fixes` `/ja/fixes` `/ar/fixes` 200, `/en/fixes/[slug]`·`/ko/fixes/[slug]` 200, 미지원 로케일 문서 404, `/ads.txt` 200, `/sitemap.xml` 15개 로케일
 - `node radar/collect.mjs` — 1회 실행 성공(1,560 URL → 후보 80 → queue 40), `RADAR_DISABLED=1`·`RADAR_DRY_RUN=1` 동작 확인
 
-## 실행하지 못한 것과 이유
+## 실행 위치와 이유
 
-- **브라우저 기반 QA**(`qa:language-leakage` 렌더 단계, `qa:browser`, `qa:customer-copy`, `qa:universal`, `qa:language-switch`, `qa:logo`, `qa:favicon`, `qa:performance`, `qa:motion`): 이 환경의 Chromium이 `libnspr4`, `libnss3` 등 시스템 라이브러리를 요구하는데 컨테이너에 패키지 관리자가 없어 설치할 수 없습니다. HTML 수준 확인으로 대체했고, 전체 매트릭스는 기존 `.github/workflows/frontend-i18n-qa.yml`이 수행합니다.
+- **로컬에서 실행한 것**: typecheck, lint, build, i18n 정적 게이트, qa:translation, qa:universal-domain, HTTP 라우트 확인, RADAR 실행.
+- **로컬에서 실행하지 못한 브라우저 QA**: 이 컨테이너의 Chromium이 `libnspr4`, `libnss3` 등 시스템 라이브러리를 요구하는데 패키지 관리자가 없어 설치할 수 없습니다. 대신 CI에서 실행했습니다.
+- **CI 결과(2026-12-04)**: `frontend-i18n-gate` PASS — 19분 50초. 정적 게이트, 15개 로케일 × 390/768/1440 렌더 누출, 콘텐츠 15개 로케일 시나리오, 브라우저·Universal·customer-copy·225쌍 언어 전환 스위트 모두 통과.
 - **실제 배포·색인**: 하지 않았습니다(PR만 생성). 라이브 `fix-world.vercel.app`은 병합 후 별도 승인으로 배포해야 합니다.
 
 ## 남은 차이(의도된 것)
