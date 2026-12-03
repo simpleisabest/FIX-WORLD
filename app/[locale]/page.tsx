@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { HomePage } from "@/components/home-page";
 import { locales, localeInfo, isImplementedLocale, languageAlternates } from "@/lib/i18n";
+import { contentLocales, hasContent, homeCategoryRoutes, searchIndex } from "@/lib/content";
 import { getMessages } from "@/lib/messages";
 
 type PageProps = { params: Promise<{ locale: string }> };
@@ -20,5 +21,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function LocalePage({ params }: PageProps) {
   const { locale } = await params;
   if (!isImplementedLocale(locale)) notFound();
-  return <HomePage locale={locale} messages={getMessages(locale)} />;
+  const guidesLocale = hasContent(locale) ? locale : contentLocales[0];
+  const categoryHrefs = Object.fromEntries(
+    Object.entries(homeCategoryRoutes).map(([index, path]) => [Number(index), `/${locale}/${path}`]),
+  );
+  return (
+    <HomePage
+      locale={locale}
+      messages={getMessages(locale)}
+      searchEntries={searchIndex(guidesLocale)}
+      guidesLocale={guidesLocale}
+      categoryHrefs={categoryHrefs}
+    />
+  );
 }

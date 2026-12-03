@@ -83,7 +83,7 @@ function files(directory) {
 }
 export function sourceAudit() {
   const findings = [];
-  const coveredPages = new Set(['app/(root)/page.tsx', 'app/[locale]/page.tsx']);
+  const coveredPages = new Set(['app/(root)/page.tsx', 'app/[locale]/page.tsx', 'app/[locale]/fixes/page.tsx', 'app/[locale]/fixes/[slug]/page.tsx']);
   for (const file of [...files('app'), ...files('components'), ...files('lib')]) {
     if (file.startsWith('app/') && /\/page\.[jt]sx?$/.test(file) && !coveredPages.has(file)) findings.push({file,cause:'MISSING_UI_COVERAGE',detail:'Add a rendered locale scenario before registering this new page.'});
     const source = ts.createSourceFile(file, readFileSync(file, 'utf8'), ts.ScriptTarget.Latest, true, file.endsWith('.tsx') ? ts.ScriptKind.TSX : file.endsWith('.jsx') ? ts.ScriptKind.JSX : /\.[cm]?ts$/.test(file) ? ts.ScriptKind.TS : ts.ScriptKind.JS);

@@ -23,3 +23,10 @@ Advanced telemetry, graph diagnosis, wider RADAR, and narrowly gated AI fallback
 ## Universal Language Layer™ — 2026-10-08
 
 Next Universal milestones: trusted official translations and source/safety provenance; shared durable cache with atomic invalidation; server cost/rate/abuse/bot enforcement; provider/license/privacy review; semantic translation and script/font QA; then opt-in translation activation with Preview/Live acceptance. A language can become Core only after a reviewed demand proposal, human approval, full localization, metadata/hreflang/Sitemap and complete AUTO QA.
+
+## Phase 1 slice started — 2026-12-04
+
+First category (Printers & Office) shipped as read-only, evidence-backed guides in English and
+Korean, with local search, topic browsing, related documents, a discovery-only RADAR and
+fail-closed AdSense wiring. Still no accounts, community writing, telemetry, AI fallback or
+indexing.

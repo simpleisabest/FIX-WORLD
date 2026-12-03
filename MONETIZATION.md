@@ -1,7 +1,40 @@
 # Monetization Principles
 
-No monetization implementation is approved. Future models may be evaluated only after core trust and resolution quality are demonstrated.
+## Current state — AdSense wiring (2026-12-04)
 
-Safety and answer ordering cannot be purchased. Essential diagnosis remains usable without signup or payment. Ads, affiliates, sponsorships, professional referrals, or premium tools—if approved—must be clearly labeled, privacy-minimized, legally reviewed, and separated from evidence/confidence scoring. Dark patterns, disguised warnings, forced registration, and paywalled emergency guidance are prohibited.
+AdSense is **wired but off**. Nothing loads until an operator sets both values and deploys.
 
-Every proposal includes user impact, conflict-of-interest controls, regional rules, performance, privacy, and unit economics. UX and AUTO QA tests must prove monetization does not obscure actions or reduce safe completion.
+| Piece | Location | Behaviour |
+|---|---|---|
+| Publisher identity | `lib/ad-config.ts` | `pub-6775676862232694`, derived `ca-` client id, script URL |
+| ads.txt | `app/ads.txt/route.ts` → `/ads.txt` | Static `google.com, pub-…, DIRECT, f08c47fec0942fa0` |
+| Script loader | `components/adsense-script.tsx` | Loads `adsbygoogle.js` only when ads are enabled |
+| Placement | `components/ad-slot.tsx` | One slot, `after-content`, after the article body |
+| Environment | `.env.example` | `NEXT_PUBLIC_ADSENSE_ENABLED=false`, `NEXT_PUBLIC_ADSENSE_SLOT_AFTER_CONTENT=` |
+
+The gate is fail-closed: `adsEnabled = NEXT_PUBLIC_ADSENSE_ENABLED === "true" && slot !== ""`.
+With the default environment the DOM contains no `<ins class="adsbygoogle">`, no loader script
+and no empty reserved space.
+
+### Operator checklist (사람이 직접 수행)
+
+1. AdSense에서 `fixworld.app`(또는 배포 도메인)을 사이트로 추가하고 소유 확인을 마친다.
+2. 승인 후 광고 단위를 만들어 `data-ad-slot` 값을 받는다.
+3. Vercel 환경 변수에 `NEXT_PUBLIC_ADSENSE_ENABLED=true`, `NEXT_PUBLIC_ADSENSE_SLOT_AFTER_CONTENT=<slot>`을 넣고 재배포한다.
+4. `/ads.txt`가 200으로 게시자 ID를 반환하는지, 페이지에 광고가 본문 아래 한 곳만 있는지 확인한다.
+5. 색인 개방 전에는 광고 수익화가 검색 노출을 앞서지 않도록 한다(현재 전 페이지 `noindex`).
+
+Policy constraints that still apply: ads cannot be placed above the answer, inside the
+diagnosis or safety region, or disguised as warnings; no ad may sit between a user and an
+emergency or safety instruction; the guide text remains usable without ads, signup or payment.
+
+## Non-negotiables
+
+Safety and answer ordering cannot be purchased. Essential diagnosis remains usable without
+signup or payment. Ads, affiliates, sponsorships and referrals must stay labeled,
+privacy-minimized and separated from evidence/confidence scoring. Dark patterns, disguised
+warnings, forced registration and paywalled emergency guidance are prohibited.
+
+Every further proposal includes user impact, conflict-of-interest controls, regional rules,
+performance, privacy and unit economics. AUTO QA must prove monetization does not obscure
+actions or reduce safe completion.

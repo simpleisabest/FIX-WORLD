@@ -30,6 +30,17 @@ Core concepts include ERROR PASSPORT™, ERROR FINGERPRINT™, ERROR DNA™, ERR
 - Trust and operations: [SECURITY.md](SECURITY.md), [TESTING.md](TESTING.md), [QA.md](QA.md), [DEPLOYMENT.md](DEPLOYMENT.md), [MONITORING.md](MONITORING.md)
 - Planning and governance: [ROADMAP.md](ROADMAP.md), [DECISIONS.md](DECISIONS.md), [RISKS.md](RISKS.md), [TODO.md](TODO.md), [DEVELOPMENT.md](DEVELOPMENT.md)
 
+## First knowledge slice (2026-12-04)
+
+`/[locale]/fixes` and `/[locale]/fixes/[slug]` publish 17 printer and scanner guides built from
+official HP, Canon, Brother and Epson support documents, in English and Korean. Each record
+carries scope, risk, confidence, retrieval date and source links; safety checks come before any
+step. The homepage search matches these guides locally without sending input anywhere.
+
+`radar/` is a discovery-only pipeline (allowlist, robots check, sitemap hash, dedupe, reviewer
+queue, killswitch, budget) that never writes content and never deploys. `MONETIZATION.md` shows
+the AdSense wiring, which stays off until an operator sets the environment values.
+
 ## Frontend MVP
 
 The existing Next.js App Router, React, TypeScript, and plain CSS stack serves all 15 active locale routes from shared components, dictionaries, and metadata, including Arabic RTL and Russian. The mobile-first homepage includes the requested search, quick inputs, trust, trend empty state, categories, safety checks, steps, outcome empty state, and footer. Search and input controls explain preview availability without sending or storing troubleshooting data. No backend, database, AI engine, authentication, or fabricated statistics are implemented.

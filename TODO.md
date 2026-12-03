@@ -14,3 +14,13 @@
 - [ ] Choose a project license or explicitly retain proprietary status.
 
 Feature implementation, paid services, and production deployment are intentionally excluded until these gates are resolved.
+
+## Next after the first knowledge slice (2026-12-04)
+
+- [ ] Human review of the 17 printer/scanner guides (Korean wording, model scope) before indexing.
+- [ ] Decide whether `/[locale]/fixes` stays server-rendered or moves to static topic routes.
+- [ ] Add a second approved RADAR source once a vendor grants a permitted feed (HP/Canon/Epson/Samsung currently 403).
+- [ ] Define the reviewer workflow that turns `radar/queue` items into content PRs.
+- [ ] AdSense: add the site, verify, create the slot, set Vercel env, re-check `/ads.txt`.
+- [ ] Indexing decision: policy pages, content coverage for 15 locales, then sitemap/hreflang update.
+- [ ] Replace JSON records with a database/search layer when the catalogue passes a few hundred records.

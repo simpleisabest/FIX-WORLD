@@ -1,0 +1,393 @@
+{
+  "category": "printer-scanner",
+  "brand": "Brother",
+  "fixes": [
+    {
+      "slug": "brother-print-unable-xx",
+      "topic": "error-code",
+      "risk": "low",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Brother",
+          "title": "\"Unable to Print XX\" Error",
+          "url": "https://help.brother-usa.com/app/answers/detail/a_id/182777/~/unable-to-print-xx-error",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Brother shows \"Unable to Print XX\" or \"Print Unable XX\"",
+        "symptom": "The display shows Unable to Print XX, where XX is a two-digit number, and the machine will not print. Brother documents this as a paper feed or jam condition in most cases, with a dirty encoder strip and mechanical faults as the other possibilities.",
+        "appliesTo": "Brother machines that display the Unable to Print XX message. The linked answer lists the covered models at the bottom of the page.",
+        "before": [
+          "Note the two digits: different numbers point to different causes and some need service.",
+          "Turn the machine off before opening the back cover.",
+          "Do not touch the encoder strip with bare fingers; skin oil alone can cause new errors."
+        ],
+        "causes": [
+          "Jammed paper or a paper scrap inside the machine.",
+          "A dirty encoder strip affecting print head position.",
+          "Paper that does not meet the machine's specification.",
+          "A mechanical fault that needs service."
+        ],
+        "checks": [
+          "Read the complete message in the yellow bar at the top of the display.",
+          "Check the tray and back cover for jammed paper before anything else.",
+          "Check that the paper matches the specifications in the online user's guide."
+        ],
+        "steps": [
+          "Hold down the power button to switch the machine off.",
+          "Wait a few seconds and switch it back on.",
+          "If the message returns, unplug the machine, pull the paper tray out, open the back cover, and slowly pull out any jammed paper.",
+          "Close the back cover, reinsert the tray, power on, and print a test page.",
+          "If the message is still there, clean the encoder strip as Brother describes, or contact Brother support if the machine is in warranty."
+        ],
+        "rollback": "Reinserting the tray and closing the covers returns the machine to its previous state.",
+        "escalate": "If the same message remains after clearing jams and cleaning the encoder strip, the machine needs service. Out-of-warranty repair can cost more than replacement; Brother advises comparing the two.",
+        "searchTerms": ["Unable to Print", "Print Unable", "XX", "encoder strip", "paper jam"]
+      },
+      "ko": {
+        "title": "브라더에 'Unable to Print XX' 또는 'Print Unable XX'가 표시됩니다",
+        "symptom": "화면에 Unable to Print XX(XX는 두 자리 숫자)가 표시되고 인쇄되지 않습니다. 브라더는 대부분 용지 공급이나 걸림 문제로 설명하며, 그 밖에 엔코더 스트립 오염과 기계적 고장을 원인으로 듭니다.",
+        "appliesTo": "Unable to Print XX 메시지가 표시되는 브라더 기기. 연결된 답변 페이지 하단에 대상 모델 목록이 있습니다.",
+        "before": [
+          "두 자리 숫자를 적어 두세요. 숫자에 따라 원인과 서비스 필요 여부가 다릅니다.",
+          "뒷면 덮개를 열기 전에 기기 전원을 끄세요.",
+          "엔코더 스트립을 맨손으로 만지지 마세요. 손기름만 묻어도 새 오류가 생길 수 있습니다."
+        ],
+        "causes": [
+          "기기 안에 걸린 용지나 종이 조각.",
+          "프린트 헤드 위치에 영향을 주는 엔코더 스트립 오염.",
+          "기기 규격에 맞지 않는 용지.",
+          "서비스가 필요한 기계적 고장."
+        ],
+        "checks": [
+          "화면 위쪽 노란 막대의 메시지 전체를 읽으세요.",
+          "무엇보다 먼저 용지함과 뒷면 덮개에 걸린 용지가 있는지 확인하세요.",
+          "용지가 온라인 사용 설명서의 규격에 맞는지 확인하세요."
+        ],
+        "steps": [
+          "전원 버튼을 길게 눌러 기기 전원을 끕니다.",
+          "몇 초 기다렸다가 다시 켭니다.",
+          "메시지가 다시 나오면 전원 코드를 빼고 용지함을 완전히 빼낸 뒤 뒷면 덮개를 열고 걸린 용지를 천천히 빼냅니다.",
+          "뒷면 덮개를 닫고 용지함을 다시 넣은 뒤 전원을 켜고 시험 인쇄를 합니다.",
+          "그래도 메시지가 남아 있으면 브라더 안내대로 엔코더 스트립을 청소하고, 보증 기간이면 브라더 지원에 문의합니다."
+        ],
+        "rollback": "용지함을 다시 넣고 덮개를 닫으면 이전 상태로 돌아갑니다.",
+        "escalate": "걸림을 제거하고 엔코더 스트립을 청소해도 같은 메시지가 남으면 점검이 필요합니다. 보증이 끝난 수리는 새 제품 구입보다 비쌀 수 있어 브라더도 두 방법을 비교해 보라고 안내합니다.",
+        "searchTerms": ["Unable to Print", "Print Unable", "엔코더 스트립", "용지 걸림", "브라더"]
+      }
+    },
+    {
+      "slug": "brother-print-unable-30",
+      "topic": "error-code",
+      "risk": "low",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Brother",
+          "title": "\"Unable to Print 30\"",
+          "url": "https://help.brother-usa.com/app/answers/detail/a_id/145302/~/unable-to-print-30",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Brother shows \"Unable to Print 30\"",
+        "symptom": "The display shows Unable to Print 30 and printing stops. Brother attributes it to a foreign object such as a paper clip or a ripped piece of paper stuck inside, or to a mechanical malfunction.",
+        "appliesTo": "Brother inkjet models that display Unable to Print 30. Brother lists the covered models on the answer page.",
+        "before": [
+          "Unplug the machine before reaching inside, and keep fingers away from the print head path.",
+          "Do not touch the encoder strip.",
+          "If faxes are stored in memory, they will be held while the machine cannot print."
+        ],
+        "causes": [
+          "A foreign object such as a paper clip or a torn piece of paper inside the machine.",
+          "Paper scraps under the print head or in the corners of the platen area.",
+          "A mechanical malfunction that remains after clearing debris."
+        ],
+        "checks": [
+          "Open the scanner cover using the finger holds on both sides.",
+          "Check the left and right corners and the centre of the platen area.",
+          "Move the print head across and check underneath it with a torch."
+        ],
+        "steps": [
+          "Lift the scanner cover and remove any paper scraps in the corners and centre.",
+          "Move the print head from left to right and check for scraps under it.",
+          "Turn the machine around, open the jam clear cover at the back, and remove any foreign objects.",
+          "Close the covers, then unplug the machine for about one minute and plug it back in.",
+          "Print a print quality check sheet to confirm the machine prints."
+        ],
+        "rollback": "No setting is changed; powering back on returns the machine to its previous state.",
+        "escalate": "If Unable to Print 30 returns after clearing debris and a one-minute power cycle, the machine needs service.",
+        "searchTerms": ["Unable to Print 30", "foreign object", "paper scrap", "print head", "jam clear cover"]
+      },
+      "ko": {
+        "title": "브라더에 'Unable to Print 30'이 표시됩니다",
+        "symptom": "화면에 Unable to Print 30이 표시되고 인쇄가 멈춥니다. 브라더는 클립이나 찢어진 종이 같은 이물질이 안에 걸렸거나 기계적 고장이 있다고 설명합니다.",
+        "appliesTo": "Unable to Print 30이 표시되는 브라더 잉크젯 모델. 대상 모델은 브라더 답변 페이지에 나와 있습니다.",
+        "before": [
+          "안쪽을 들여다보기 전에 전원 코드를 빼고, 프린트 헤드 경로에 손이 닿지 않게 하세요.",
+          "엔코더 스트립을 만지지 마세요.",
+          "메모리에 저장된 팩스는 인쇄할 수 없는 동안 보관됩니다."
+        ],
+        "causes": [
+          "클립이나 찢어진 종이 같은 이물질이 기기 안에 있음.",
+          "프린트 헤드 아래나 원고대 모서리에 남은 종이 조각.",
+          "이물질을 치운 뒤에도 남는 기계적 고장."
+        ],
+        "checks": [
+          "양쪽 손잡이를 이용해 스캐너 덮개를 엽니다.",
+          "원고대 공간의 왼쪽, 오른쪽 모서리와 가운데를 확인하세요.",
+          "프린트 헤드를 좌우로 옮기며 아래쪽을 손전등으로 확인하세요."
+        ],
+        "steps": [
+          "스캐너 덮개를 들고 모서리와 가운데의 종이 조각을 제거합니다.",
+          "프린트 헤드를 왼쪽에서 오른쪽으로 옮기며 아래에 조각이 있는지 확인합니다.",
+          "기기를 돌려 뒤쪽 걸림 제거 덮개를 열고 이물질을 제거합니다.",
+          "덮개를 닫고 전원 코드를 약 1분간 뺀 뒤 다시 꽂습니다.",
+          "인쇄 품질 확인 시트를 인쇄해 정상 동작을 확인합니다."
+        ],
+        "rollback": "설정은 바뀌지 않으며 전원을 다시 켜면 이전 상태로 돌아갑니다.",
+        "escalate": "이물질을 치우고 1분간 전원을 뺐다 켜도 Unable to Print 30이 다시 나오면 점검이 필요합니다.",
+        "searchTerms": ["Unable to Print 30", "이물질", "종이 조각", "프린트 헤드", "걸림 제거 덮개"]
+      }
+    },
+    {
+      "slug": "brother-print-unable-35",
+      "topic": "error-code",
+      "risk": "medium",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Brother",
+          "title": "\"Unable to Print 35\"",
+          "url": "https://help.brother-usa.com/app/answers/detail/a_id/155229/~/unable-to-print-35",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Brother shows \"Unable to Print 35\"",
+        "symptom": "The display shows Unable to Print 35. Brother lists a foreign object inside the machine, a soiled encoder strip, or a mechanical malfunction as the causes.",
+        "appliesTo": "Brother inkjet models that display Unable to Print 35. Brother lists the covered models on the answer page.",
+        "before": [
+          "Unplug the machine before opening covers or cleaning the encoder strip.",
+          "Never touch the encoder strip with bare fingers; use a soft dry lint-free cloth.",
+          "Do not use tissue paper, which sheds fibres onto the strip."
+        ],
+        "causes": [
+          "Paper scraps or a foreign object stuck inside the machine.",
+          "A soiled encoder strip that misreports the print head position.",
+          "A mechanical malfunction after debris and strip cleaning are ruled out."
+        ],
+        "checks": [
+          "Read the full message in the yellow bar.",
+          "Check the back cover and inside the platen area for paper scraps.",
+          "Inspect the encoder strip for ink, grease or fingerprints."
+        ],
+        "steps": [
+          "Remove jammed paper from the jam clear cover at the back and from inside the machine.",
+          "Press and hold Stop/Exit for at least five seconds so the print head moves to the centre; if it does not move, power cycle and retry.",
+          "Check both corners and under the print head for scraps with a torch.",
+          "Unplug the machine for one full minute, then plug it back in.",
+          "If the message returns, clean the grey encoder strip with a soft dry lint-free cloth, rubbing firmly from side to side at least three times.",
+          "Print a print quality check sheet to confirm the error is gone."
+        ],
+        "rollback": "Cleaning changes no software setting; if the error clears, the machine returns to normal operation.",
+        "escalate": "If Unable to Print 35 remains after cleaning, the machine needs service. Brother also warns that faxes in memory can be lost if the machine is replaced without transferring them.",
+        "searchTerms": ["Unable to Print 35", "encoder strip", "print head", "paper scrap", "PQCS"]
+      },
+      "ko": {
+        "title": "브라더에 'Unable to Print 35'가 표시됩니다",
+        "symptom": "화면에 Unable to Print 35가 표시됩니다. 브라더는 기기 안의 이물질, 엔코더 스트립 오염, 기계적 고장을 원인으로 듭니다.",
+        "appliesTo": "Unable to Print 35가 표시되는 브라더 잉크젯 모델. 대상 모델은 브라더 답변 페이지에 있습니다.",
+        "before": [
+          "덮개를 열거나 엔코더 스트립을 청소하기 전에 전원 코드를 빼세요.",
+          "엔코더 스트립을 맨손으로 만지지 말고 부드럽고 마른 보푸라기 없는 천을 사용하세요.",
+          "보푸라기가 묻는 화장지나 티슈는 사용하지 마세요."
+        ],
+        "causes": [
+          "기기 안에 걸린 종이 조각이나 이물질.",
+          "프린트 헤드 위치를 잘못 보고하게 하는 엔코더 스트립 오염.",
+          "이물질 제거와 스트립 청소 후에도 남는 기계적 고장."
+        ],
+        "checks": [
+          "노란 막대의 메시지 전체를 읽으세요.",
+          "뒷면 덮개와 원고대 공간 안쪽에 종이 조각이 있는지 확인하세요.",
+          "엔코더 스트립에 잉크, 기름, 지문이 묻었는지 보세요."
+        ],
+        "steps": [
+          "뒤쪽 걸림 제거 덮개와 기기 안쪽에서 걸린 용지를 제거합니다.",
+          "정지/종료 버튼을 5초 이상 눌러 프린트 헤드를 가운데로 옮깁니다. 움직이지 않으면 전원을 껐다 켠 뒤 다시 시도합니다.",
+          "양쪽 모서리와 프린트 헤드 아래를 손전등으로 비추어 종이 조각을 확인합니다.",
+          "전원 코드를 1분간 완전히 뺀 뒤 다시 꽂습니다.",
+          "메시지가 다시 나오면 회색 엔코더 스트립을 부드럽고 마른 천으로 잡고 좌우로 세 번 이상 힘 있게 닦습니다.",
+          "인쇄 품질 확인 시트를 인쇄해 오류가 사라졌는지 확인합니다."
+        ],
+        "rollback": "청소는 소프트웨어 설정을 바꾸지 않으며, 오류가 사라지면 정상 사용 상태로 돌아갑니다.",
+        "escalate": "청소 후에도 Unable to Print 35가 남으면 점검이 필요합니다. 브라더는 팩스를 옮기지 않고 기기를 교체하면 메모리에 있던 팩스가 사라질 수 있다고 경고합니다.",
+        "searchTerms": ["Unable to Print 35", "엔코더 스트립", "프린트 헤드", "종이 조각", "인쇄 품질 확인 시트"]
+      }
+    },
+    {
+      "slug": "brother-laser-paper-jam",
+      "topic": "paper-jam",
+      "risk": "low",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Brother",
+          "title": "Jam Error Messages",
+          "url": "https://help.brother-usa.com/app/answers/detail/a_id/182769/~/jam-error-messages",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Brother laser printer keeps showing a jam message",
+        "symptom": "The display shows a jam message and printing stops, even when no paper is visible at the front. Brother's laser procedure looks in the tray bay and behind the back cover.",
+        "appliesTo": "Brother laser printers and multifunction machines covered by Brother's Jam Error Messages answer, including mono and colour laser models.",
+        "before": [
+          "Turn the machine off or unplug it before opening the back cover.",
+          "Check that the paper meets the media specifications in the online user's guide.",
+          "Pull paper slowly and in the direction of the paper path to avoid leaving scraps."
+        ],
+        "causes": [
+          "Paper stuck in the paper tray bay or behind the back cover.",
+          "Paper scraps left from an earlier jam.",
+          "Paper outside the machine's specification, such as curled, damp or too heavy stock.",
+          "Worn pickup rollers that no longer feed reliably."
+        ],
+        "checks": [
+          "Pull the tray out and look into the bay where it sits.",
+          "Open the back cover and check the whole paper path.",
+          "Check the paper stack for damage, curl or overfilling."
+        ],
+        "steps": [
+          "Turn off or unplug the machine.",
+          "Pull the paper tray completely out and remove any scraps or stuck paper from the bay.",
+          "Open the back cover and slowly pull any jammed paper out with both hands.",
+          "Close the back cover and reinsert the tray until it clicks.",
+          "Turn the machine on and print a test page.",
+          "If the message returns, the machine needs service."
+        ],
+        "rollback": "Reinserting the tray and closing the cover restores the previous state.",
+        "escalate": "If the jam message persists with no paper present, a sensor or roller needs service.",
+        "searchTerms": ["paper jam", "jam message", "back cover", "tray bay", "laser"]
+      },
+      "ko": {
+        "title": "브라더 레이저 프린터에 걸림 메시지가 계속 표시됩니다",
+        "symptom": "앞쪽에 보이는 용지가 없는데도 걸림 메시지가 표시되고 인쇄가 멈춥니다. 브라더의 레이저 절차는 용지함 자리와 뒷면 덮개 안쪽을 확인합니다.",
+        "appliesTo": "브라더의 Jam Error Messages 답변이 대상으로 하는 브라더 레이저 프린터와 복합기(흑백 및 컬러 레이저 모델 포함).",
+        "before": [
+          "뒷면 덮개를 열기 전에 전원을 끄거나 코드를 빼세요.",
+          "용지가 온라인 사용 설명서의 규격에 맞는지 확인하세요.",
+          "종이 조각이 남지 않도록 용지 경로 방향으로 천천히 당기세요."
+        ],
+        "causes": [
+          "용지함 자리나 뒷면 덮개 안쪽에 용지가 걸린 경우.",
+          "이전 걸림 때 남은 종이 조각.",
+          "말리거나 습하거나 너무 두꺼운 등 규격을 벗어난 용지.",
+          "마모되어 공급이 불안정한 픽업 롤러."
+        ],
+        "checks": [
+          "용지함을 빼고 용지함이 들어가던 자리 안쪽을 보세요.",
+          "뒷면 덮개를 열어 용지 경로 전체를 확인하세요.",
+          "용지 더미에 손상, 말림, 과적재가 있는지 확인하세요."
+        ],
+        "steps": [
+          "기기 전원을 끄거나 코드를 뺍니다.",
+          "용지함을 완전히 빼고 자리 안쪽의 종이 조각이나 걸린 용지를 제거합니다.",
+          "뒷면 덮개를 열고 걸린 용지를 양손으로 천천히 빼냅니다.",
+          "뒷면 덮개를 닫고 용지함을 딸깍 소리가 날 때까지 다시 넣습니다.",
+          "전원을 켜고 시험 인쇄를 합니다.",
+          "메시지가 다시 나오면 점검이 필요합니다."
+        ],
+        "rollback": "용지함을 다시 넣고 덮개를 닫으면 이전 상태로 돌아갑니다.",
+        "escalate": "용지가 없는데도 걸림 메시지가 계속되면 센서나 롤러 점검이 필요합니다.",
+        "searchTerms": ["용지 걸림", "걸림 메시지", "뒷면 덮개", "용지함", "레이저"]
+      }
+    },
+    {
+      "slug": "brother-inkjet-paper-jam-encoder",
+      "topic": "paper-jam",
+      "risk": "medium",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Brother",
+          "title": "How do I clear the message 'Paper Jam' from the display?",
+          "url": "https://help.brother-usa.com/app/answers/detail/a_id/56321/~/how-do-i-clear-the-message-paper-jam-from-the-display%3F",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Brother inkjet shows Paper Jam and the sheet is not visible",
+        "symptom": "The display shows Paper Jam although the tray looks clear. On Brother inkjet machines, a torn scrap under the print head or a dirty encoder strip can hold the message on the display.",
+        "appliesTo": "Brother inkjet and inkjet multifunction machines covered by Brother's Paper Jam answer, including models where the scanner cover lifts to expose the print head.",
+        "before": [
+          "Unplug the machine before putting a hand inside; the print head can move and injure a hand.",
+          "Do not touch the encoder strip, the clear plastic strip in front of the white band.",
+          "A paper scrap may be saturated with ink and almost black; use a torch."
+        ],
+        "causes": [
+          "A torn piece of paper in the platen area, especially in the corners or under the print head.",
+          "Ink, grease or fingerprints on the encoder strip.",
+          "Paper that jammed earlier and left a scrap behind.",
+          "Paper outside the machine's specifications."
+        ],
+        "checks": [
+          "Open the scanner cover and check both corners and the area under the print head.",
+          "Inspect the encoder strip for marks.",
+          "Check the paper type and weight against the specifications."
+        ],
+        "steps": [
+          "Unplug the machine and pull the tray out; remove any paper in the tray bay.",
+          "Open the jam clear cover at the back and remove jammed paper, then close it.",
+          "Lift the scanner cover and move the print head to the middle to inspect the corners and underneath.",
+          "Remove scraps with tweezers if needed, without touching the encoder strip.",
+          "Close the scanner cover, plug the machine in, and print a print quality check sheet.",
+          "If the message remains, clean the encoder strip with a lint-free cloth and test again."
+        ],
+        "rollback": "The procedure changes no settings; closing the covers and restoring power returns the machine to normal.",
+        "escalate": "If Paper Jam returns after the platen area and encoder strip are clean, the machine needs service. Out-of-warranty repair may not be economic.",
+        "searchTerms": ["Paper Jam", "encoder strip", "print head", "platen", "scrap"]
+      },
+      "ko": {
+        "title": "브라더 잉크젯에 Paper Jam이 표시되는데 용지가 보이지 않습니다",
+        "symptom": "용지함은 비어 보이는데 화면에 Paper Jam이 표시됩니다. 브라더 잉크젯에서는 프린트 헤드 아래 찢어진 조각이나 엔코더 스트립 오염이 메시지를 계속 띄울 수 있습니다.",
+        "appliesTo": "브라더의 Paper Jam 답변이 대상으로 하는 브라더 잉크젯 및 잉크젯 복합기. 스캐너 덮개를 들어 프린트 헤드가 보이는 모델을 포함합니다.",
+        "before": [
+          "손을 넣기 전에 전원 코드를 빼세요. 프린트 헤드가 움직여 손을 다칠 수 있습니다.",
+          "흰색 밴드 앞의 투명 플라스틱 띠인 엔코더 스트립을 만지지 마세요.",
+          "종이 조각이 잉크에 젖어 거의 검게 보일 수 있으니 손전등을 사용하세요."
+        ],
+        "causes": [
+          "원고대 공간, 특히 모서리나 프린트 헤드 아래의 찢어진 종이 조각.",
+          "엔코더 스트립에 묻은 잉크, 기름, 지문.",
+          "이전 걸림 때 남은 종이 조각.",
+          "기기 규격을 벗어난 용지."
+        ],
+        "checks": [
+          "스캐너 덮개를 열고 양쪽 모서리와 프린트 헤드 아래를 확인하세요.",
+          "엔코더 스트립에 자국이 있는지 보세요.",
+          "용지 종류와 평량이 규격에 맞는지 확인하세요."
+        ],
+        "steps": [
+          "전원 코드를 빼고 용지함을 빼서 자리 안쪽 용지를 제거합니다.",
+          "뒷면 걸림 제거 덮개를 열어 걸린 용지를 빼고 닫습니다.",
+          "스캐너 덮개를 들어 프린트 헤드를 가운데로 옮기고 모서리와 아래쪽을 확인합니다.",
+          "필요하면 핀셋으로 조각을 제거하되 엔코더 스트립은 건드리지 않습니다.",
+          "스캐너 덮개를 닫고 전원을 연결한 뒤 인쇄 품질 확인 시트를 인쇄합니다.",
+          "메시지가 남으면 보푸라기 없는 천으로 엔코더 스트립을 청소하고 다시 시험합니다."
+        ],
+        "rollback": "설정은 바뀌지 않으며 덮개를 닫고 전원을 넣으면 정상 상태로 돌아갑니다.",
+        "escalate": "원고대 공간과 엔코더 스트립이 깨끗한데도 Paper Jam이 다시 나오면 점검이 필요합니다. 보증이 끝난 수리는 경제성이 없을 수 있습니다.",
+        "searchTerms": ["Paper Jam", "엔코더 스트립", "프린트 헤드", "원고대", "종이 조각"]
+      }
+    }
+  ]
+}

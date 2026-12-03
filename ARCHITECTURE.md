@@ -31,3 +31,17 @@ The frontend uses Next.js 16.4.0 App Router, React 19.3.0, TypeScript 5.9.3, and
 ## Universal Language Layer™ — 2026-10-08
 
 `lib/universal/` extends the existing shared language architecture: languages/detection/preference, TranslationService/Adapter/Cache and existing-RADAR extension ports. Requests use canonical content ID + source version/hash + target tag + translation version. The current cache is bounded in-memory with TTL and stale-source invalidation; a future shared cache must implement the same port. No persistent store, service or engine is duplicated. Frontend selected-locale-only payload delivery remains.
+
+## Approved content and search — 2026-12-04
+
+- Knowledge records are versioned JSON in `content/fixes/`, aggregated by `lib/content.ts`.
+  No database, CMS or runtime AI is introduced for this slice.
+- `/fixes` and `/fixes/[slug]` render from those records; articles are static, the index is
+  server-rendered for the `?topic=` filter.
+- The homepage search box filters the same records in the browser through a small
+  `searchIndex(locale)` projection (title, symptom, search terms). The query never leaves the
+  device; there is no API call and no logging.
+- `radar/collect.mjs` is an isolated ingestion process. It writes only to `radar/`, can be
+  disabled by file or environment, and its output is a review queue, not published data.
+- Ads: `lib/ad-config.ts` (fail-closed flags) + `components/adsense-script.tsx` (conditional
+  loader) + `components/ad-slot.tsx` (one placement after the article body).

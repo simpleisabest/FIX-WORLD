@@ -22,3 +22,13 @@
 - AUTO QA™ and 24/7 RADAR
 
 Availability is phase- and evidence-gated. Inclusion here is not an implementation claim.
+
+## Implemented in the first knowledge slice — 2026-12-04
+
+- One approved category (Printers & Office) with 17 evidence-backed guides in English and Korean.
+- Guide index with topic filters and article pages carrying BEFORE YOU FIX™ safety text, scope,
+  causes, ordered checks, steps, rollback, escalation, sources with retrieval dates, risk and
+  confidence labels, and related guides.
+- Homepage search that matches those guides locally, and a category card that opens the section.
+- 24/7 RADAR discovery pipeline with an allowlist, killswitch and reviewer queue (no publishing).
+- AdSense wiring that stays invisible until an operator enables it.

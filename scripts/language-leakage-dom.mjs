@@ -128,3 +128,68 @@ export async function waitForLocaleRender(page, locale) {
     && document.querySelector('meta[property="og:description"]')?.content === expected.eyebrow,
   {locale,title:`${t.question} | FIX WORLD™`,description:t.seoDescription,eyebrow:t.eyebrow}, {timeout:5000});
 }
+
+// Content routes carry approved knowledge text that is not UI copy. The checks
+// below still demand the locale chrome, metadata-free structure and language
+// attributes; article text is allowed only from the reviewed JSON records.
+export function contentIndexRules(locale) {
+  const t = dictionaries[locale];
+  const readable = ['en', 'ko'].includes(locale);
+  const rules = [
+    { selector: '.fixes-hero .section-kicker', key: 'content.eyebrow', expected: t.content.eyebrow },
+    { selector: '.fixes-hero h1', key: 'content.indexTitle', expected: t.content.indexTitle },
+    { selector: '.fixes-hero__intro', key: 'content.indexIntro', expected: t.content.indexIntro },
+    { selector: '.fixes-hero__notice', key: 'content.languageNotice', expected: readable ? t.content.availableNotice : t.content.languageNotice },
+    { selector: '.topic-filter .topic-chip', index: 0, key: 'content.allTopics', expected: t.content.allTopics },
+  ];
+  for (const [index, text] of Object.values(t.content.topics).entries()) rules.push({ selector: '.topic-filter .topic-chip', index: index + 1, key: `content.topics.${index}`, expected: text });
+  return rules;
+}
+
+export function contentArticleRules(locale, fix) {
+  const t = dictionaries[locale];
+  const text = fix[locale] ?? fix.en;
+  return [
+    { selector: '.back-link', key: 'content.backToIndex', expected: t.content.backToIndex },
+    { selector: '.fix-article__title', key: 'content.articleTitle', expected: text.title },
+    { selector: '.fix-article__symptom', key: 'content.articleSymptom', expected: text.symptom },
+    { selector: '.fix-section h2', index: 0, key: 'safetyEyebrow', expected: t.safetyEyebrow },
+    { selector: '#scope-heading', key: 'content.appliesTo', expected: t.content.appliesTo },
+    { selector: '#causes-heading', key: 'content.causes', expected: t.content.causes },
+    { selector: '#checks-heading', key: 'content.checks', expected: t.content.checks },
+    { selector: '#steps-heading', key: 'content.steps', expected: t.content.steps },
+    { selector: '#rollback-heading', key: 'content.rollback', expected: t.content.rollback },
+    { selector: '#escalate-heading', key: 'content.escalate', expected: t.content.escalate },
+    { selector: '#sources-heading', key: 'content.sources', expected: t.content.sources },
+  ];
+}
+
+export function contentPageFindings(locale, snapshot, { url, allowed = [] }) {
+  const findings = [];
+  const permitted = allowed.map(normalize);
+  function record(cause, text, detail, key) { findings.push({ locale, cause, text, detail, key }); }
+  if (snapshot.url !== url || snapshot.lang !== locale || snapshot.dir !== localeInfo[locale].direction) record('ROUTING_ERROR', snapshot.url, 'route/lang/dir mismatch');
+  if (snapshot.translate !== false || snapshot.googleTranslate !== 'notranslate') record('BROWSER_TRANSLATION_GUARD', `${snapshot.translate}/${snapshot.googleTranslate}`, 'browser translation can mutate verified copy');
+  if (snapshot.overflow) record('LAYOUT_OVERFLOW', '', 'horizontal overflow');
+  for (const selector of snapshot.selectors) {
+    const expected = Object.entries(localeInfo).map(([code, info]) => ({ lang: code, dir: info.direction, href: `/${code}`, text: info.name, current: code === locale ? 'page' : null }));
+    if (JSON.stringify(selector.options) !== JSON.stringify(expected)) record('ROUTING_ERROR', '', 'language native name/code/active mapping');
+  }
+  for (const item of snapshot.bindings) {
+    if (normalize(item.actual ?? '') !== normalize(item.expected ?? '')) record(scriptIssue(locale, item.actual ?? '') ?? 'WRONG_TRANSLATION_VALUE', item.actual, item.selector, item.key);
+  }
+  for (const item of snapshot.text) {
+    let text = normalize(item.text);
+    const native = catalogue.find((language) => language.code === item.lang && language.nativeName === text);
+    if (native && (item.option || item.summary && item.lang === locale)) continue;
+    if (item.selectorAria && item.attribute === 'aria-label' && text === `${dictionaries[locale].language}: ${localeInfo[locale].name}`) text = dictionaries[locale].language;
+    if (isIdentifier(text)) continue;
+    if (item.attribute === 'aria-label' && item.locator === 'a.footer__contact-link' && text === `${dictionaries[locale].contactLabel}: ${contactEmail}`) continue;
+    text = text.replace(/^[\s©\d:·—.,]+|[\s:·—.,]+$/gu, '');
+    if (!/\p{L}/u.test(text) || isIdentifier(text)) continue;
+    const script = scriptIssue(locale, text);
+    if (script) { record(script, text, item.locator); continue; }
+    if (!permitted.some((value) => value.includes(text))) record('HARD_CODED_STRING', text, item.locator);
+  }
+  return findings;
+}

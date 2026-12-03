@@ -67,3 +67,19 @@ Run `npm run qa:language-leakage` with `QA_BASE_URL` against the built server. T
 Rendered locale acceptance additionally requires `translate=no`, Google `notranslate` metadata, exact Golden Copy bindings, direct/reload/switch state checks and 45 linked full-page screenshots. This blocks browser auto-translation from converting protected Core copy or the FIX WORLD brand into the browser's preferred language after the application renders.
 
 Final local leakage validation: PASS — 1,530 values, 45 viewports / 990 DOM snapshots, seven caught DOM mutation controls, 225 selector pairs with full-copy navigation/reload comparison, 45 Core responsive/axe screens and 45 Universal modal/axe screens. Lint/Type Check/Build/prebuild, fallback sanity and font coverage pass. Korean/other-script dictionary leakage and current source issues are 0; initial CLS is 0. Four earlier source paths plus the missing browser-translation guard were repaired. See `reports/15-language-leakage-qa.md`; hosted confirmation remains BLOCKED until Live access is possible.
+
+## Content and RADAR coverage — 2026-12-04
+
+- Static gate: 15 locales, 1,980 values, plus source audit. New pages are registered in
+  `scripts/i18n-policy.mjs` `coveredPages`.
+- Rendered gate: `scripts/language-leakage-qa.mjs` now checks `/fixes` in all 15 locales and
+  one English and Korean article, including chrome bindings, language attributes, `lang` on
+  published-language text, and content provenance (only reviewed JSON values are allowed).
+- `QA_WIDTHS` and `QA_LOCALES` allow a scoped local run. CI keeps the full 15 × 390/768/1440
+  matrix; a scoped local pass is not a release gate.
+- RADAR has its own operational checks (`RADAR_DISABLED`, `RADAR_DRY_RUN`) and a CI guard that
+  fails if a run modifies `content/`.
+- Environment limitation observed on 2026-12-04: the local container cannot launch Chromium
+  (missing libnspr4/libnss3 and no package manager), so browser suites were not run here.
+  Build, typecheck, lint, the static i18n gate and HTTP route checks were run and are recorded
+  in `reports/docs-code-consistency.md`.

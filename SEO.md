@@ -21,3 +21,19 @@ All 15 locale pages have localized title/description/Open Graph metadata, exact 
 ## Universal Language Layer™ — 2026-10-08
 
 Universal requests create no language routes or bulk pages. On-demand content defaults to noindex and is excluded from hreflang/Sitemap until full-locale promotion, human approval, full localization and local/live QA. Core 15 retains existing metadata/alternates/Sitemap and preview noindex policy; eligibility for future Core indexing is not permission to enable indexing now.
+
+## Content routes and indexing — 2026-12-04
+
+`/[locale]/fixes` (all 15 locales) and `/[locale]/fixes/[slug]` (English and Korean only)
+serve the first approved category, Printers & Office. Both routes inherit the preview
+`noindex, nofollow` policy; nothing about them is submitted for indexing.
+
+- Canonical: `/{locale}/fixes` and `/{locale}/fixes/{slug}`.
+- Article alternates: `en`/`ko` only, because those are the only published versions. Other
+  locales link to the published language rather than serving machine-translated copies.
+- `sitemap.xml` still lists locale roots only. Adding content URLs to the Sitemap is deferred
+  until indexing is approved; a Sitemap entry would otherwise contradict the robots meta.
+- The index page is server-rendered because it filters by `?topic=`; article pages are static.
+- No structured data is emitted while pages are `noindex`. FAQ/HowTo markup without visible
+  matching content is a policy risk we do not take.
+- Dates come from each record's `retrieved` value (real check date), never from render time.
