@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "updated": "2026-12-04",
+  "userAgent": "FixWorldRadar/0.1 (+https://fixworld.app; review queue only)",
+  "policy": {
+    "autoPublish": false,
+    "maxRequestsPerRun": 12,
+    "maxCandidatesPerSource": 80,
+    "maxQueueItemsPerRun": 40,
+    "requestDelayMs": 2000,
+    "retries": 2,
+    "timeoutMs": 15000
+  },
+  "sources": [
+    {
+      "id": "brother-usa-product-support",
+      "publisher": "Brother",
+      "label": "Brother USA product support sitemap",
+      "kind": "sitemap",
+      "url": "https://www.brother-usa.com/sitemap_product_support.xml",
+      "robots": "https://www.brother-usa.com/robots.txt",
+      "robotsChecked": "2026-12-04",
+      "robotsResult": "Allows generic crawlers; disallows /search, query-string refinements, cart and account paths. The sitemap URL is allowed.",
+      "termsNote": "Sitemap is published for crawlers. We store URLs and a hash only, never page bodies or manual text.",
+      "cadence": "daily",
+      "include": "/product-support/",
+      "includeModelPrefixes": ["HL", "DCP", "MFC", "ADS", "DS", "PJ", "QL", "TD", "RJ", "MW", "PT", "VC", "SDX", "DCPL"],
+      "excludeModelPrefixes": ["PE", "SE", "NV", "LB", "CM", "XR", "CE", "FS", "PR", "HE", "BM", "CS", "CV"],
+      "enabled": true
+    }
+  ],
+  "rejected": [
+    {
+      "id": "hp-support",
+      "host": "support.hp.com",
+      "reason": "robots.txt and support documents answered 403 to automated requests from this environment; access control is not bypassed."
+    },
+    {
+      "id": "canon-usa",
+      "host": "www.usa.canon.com",
+      "reason": "robots.txt answered 403; no permitted machine-readable index was confirmed."
+    },
+    {
+      "id": "epson-us",
+      "host": "epson.com",
+      "reason": "Site root robots.txt allows crawlers but sitemap.xml answered 403, so no stable permitted feed was confirmed."
+    },
+    {
+      "id": "samsung-kr",
+      "host": "www.samsung.com",
+      "reason": "Regional robots.txt answered Access Denied from this environment; robots rules could not be verified, so the source stays out."
+    },
+    {
+      "id": "brother-answers",
+      "host": "help.brother-usa.com",
+      "reason": "robots.txt points to a sitemap, but both the sitemap and answer pages refused this client address; the vendor product-support sitemap is used instead."
+    }
+  ]
+}

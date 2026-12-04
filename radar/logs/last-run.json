@@ -1,0 +1,624 @@
+{
+  "runDate": "2026-12-03",
+  "startedAt": "2026-12-03T21:53:17.362Z",
+  "killswitch": false,
+  "sources": [
+    {
+      "id": "brother-usa-product-support",
+      "url": "https://www.brother-usa.com/sitemap_product_support.xml",
+      "status": "ok",
+      "items": [
+        {
+          "id": "50f00ac9ad6e0f16",
+          "url": "https://www.brother-usa.com/product-support/MFCL8930CDW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "53c81b949ead024a",
+          "url": "https://www.brother-usa.com/product-support/MFCJ6960DW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "3c2c45b333ef6e8a",
+          "url": "https://www.brother-usa.com/product-support/HLL3220CDW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "6781b47b6812ddf7",
+          "url": "https://www.brother-usa.com/product-support/HLL6210DW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "923d21a016076550",
+          "url": "https://www.brother-usa.com/product-support/HLL6210DWT",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "aa312634890d30e4",
+          "url": "https://www.brother-usa.com/product-support/HLL8430CDW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "ad9a541a26f999e9",
+          "url": "https://www.brother-usa.com/product-support/HLL3295CDW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "fcc90a4009a976e2",
+          "url": "https://www.brother-usa.com/product-support/HLL6310DW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "b8cfbc2735519be7",
+          "url": "https://www.brother-usa.com/product-support/MFCJ1365DW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "e4b57529868b6881",
+          "url": "https://www.brother-usa.com/product-support/PTP750W",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "2d6bbbf7b04e95e2",
+          "url": "https://www.brother-usa.com/product-support/PTD215EMIKR",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "43d56a13c94e5e6e",
+          "url": "https://www.brother-usa.com/product-support/DCPL5510DN",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "9e71abf7c4d4e67a",
+          "url": "https://www.brother-usa.com/product-support/MFCT580DW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "8abc9cc1e1366bb9",
+          "url": "https://www.brother-usa.com/product-support/RJ4255WBL",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "c186f8be68726b1d",
+          "url": "https://www.brother-usa.com/product-support/QL1110NWBC",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "16b394da7e639ddd",
+          "url": "https://www.brother-usa.com/product-support/ADS1800W",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "e72b5f5032c3c23f",
+          "url": "https://www.brother-usa.com/product-support/PTH110",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "ab41e6f2fbb8d51b",
+          "url": "https://www.brother-usa.com/product-support/PTD610BTVP",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "8054a794d5012019",
+          "url": "https://www.brother-usa.com/product-support/ADS1350W",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "e9ca141116d7200f",
+          "url": "https://www.brother-usa.com/product-support/PTH110BP",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "d3b5c2b02413df07",
+          "url": "https://www.brother-usa.com/product-support/PTN25BTV3",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "0d775a95d5ba698e",
+          "url": "https://www.brother-usa.com/product-support/PTP900C",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "6b8829fb1b2f5467",
+          "url": "https://www.brother-usa.com/product-support/PTP300BT",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "710d892234eb4485",
+          "url": "https://www.brother-usa.com/product-support/PTE720BT",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "7a36115fe253a29a",
+          "url": "https://www.brother-usa.com/product-support/PTP300BTBU",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "f060c0d5a79fc833",
+          "url": "https://www.brother-usa.com/product-support/MFCJ1355DW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "3e4e7a6e02cfb3c9",
+          "url": "https://www.brother-usa.com/product-support/HLJF1",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "bf8094c4e08e52d3",
+          "url": "https://www.brother-usa.com/product-support/SDX230DI",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "8836f4a0c6726a00",
+          "url": "https://www.brother-usa.com/product-support/TD4550DNWB",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "f8523a0c16056c8d",
+          "url": "https://www.brother-usa.com/product-support/PTH300",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "7b167b4b994f4852",
+          "url": "https://www.brother-usa.com/product-support/PJ822",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "08dffee132d03bb6",
+          "url": "https://www.brother-usa.com/product-support/MFCJ5110DW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "c92172903ed5a61c",
+          "url": "https://www.brother-usa.com/product-support/PTD460BT",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "9de4819a0cfd02ed",
+          "url": "https://www.brother-usa.com/product-support/PTD800W",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "952c96742d32c436",
+          "url": "https://www.brother-usa.com/product-support/MFCL2760DW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "70f83699b38e2e07",
+          "url": "https://www.brother-usa.com/product-support/RJ2035B",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "42826800e39718c2",
+          "url": "https://www.brother-usa.com/product-support/HLL3290CDW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "18b4337aa93f446b",
+          "url": "https://www.brother-usa.com/product-support/RJ4230B",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "008c812d3abb2980",
+          "url": "https://www.brother-usa.com/product-support/MFCL2710DW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        },
+        {
+          "id": "84446582886674bc",
+          "url": "https://www.brother-usa.com/product-support/MFCL2740DW",
+          "source": "brother-usa-product-support",
+          "publisher": "Brother",
+          "status": "pending_review",
+          "reason": "New official support page discovered by RADAR; needs a reviewer to map it to a product family and decide whether a guide is warranted.",
+          "matched": "model-prefix",
+          "evidence": {
+            "sitemap": "https://www.brother-usa.com/sitemap_product_support.xml",
+            "sitemapHash": "05a7ffd9bbd7d62e"
+          },
+          "discoveredAt": "2026-12-03",
+          "humanApproved": false
+        }
+      ],
+      "notes": [],
+      "robotsStatus": 200,
+      "sitemapHash": "05a7ffd9bbd7d62e",
+      "sitemapBytes": 306581,
+      "urlCount": 1560,
+      "candidateCount": 80
+    }
+  ],
+  "errors": [],
+  "queued": 40,
+  "skipped": 40,
+  "status": "completed"
+}

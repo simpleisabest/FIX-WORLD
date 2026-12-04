@@ -28,10 +28,12 @@ import {
   X,
 } from "lucide-react";
 import { type FormEvent, useRef, useState } from "react";
+import Link from "next/link";
 import { Brand } from "./brand";
 import { LanguageSelector } from "./language-selector";
 import type { ImplementedLocale } from "@/lib/i18n";
 import type { Messages } from "@/lib/messages";
+import type { SearchEntry } from "@/lib/content";
 import { AdSlot } from "./ad-slot";
 import { brandConfig } from "@/lib/brand-config";
 
@@ -44,11 +46,12 @@ function BrandText({ text }: { text: string }) {
   return text.split(/(FIX WORLD™?)/u).map((part) => part.startsWith("FIX WORLD") ? <bdi dir="ltr" key={part}>{part}</bdi> : part);
 }
 
-export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; messages: Messages }) {
+export function HomePage({ locale, messages: t, searchEntries, guidesLocale, categoryHrefs }: { locale: ImplementedLocale; messages: Messages; searchEntries: SearchEntry[]; guidesLocale: "en" | "ko"; categoryHrefs: Record<number, string> }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [notice, setNotice] = useState("");
   const [problem, setProblem] = useState("");
   const [invalid, setInvalid] = useState(false);
+  const [results, setResults] = useState<SearchEntry[]>([]);
   const inputRef = useRef<HTMLInputElement>(null);
   const menuRef = useRef<HTMLButtonElement>(null);
 
@@ -56,8 +59,19 @@ export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; m
     event.preventDefault();
     const empty = !problem.trim();
     setInvalid(empty);
-    setNotice(empty ? t.emptyInput : t.searchPending);
-    if (empty) inputRef.current?.focus();
+    if (empty) {
+      setResults([]);
+      setNotice(t.emptyInput);
+      inputRef.current?.focus();
+      return;
+    }
+    const needle = problem.trim().toLowerCase();
+    const matches = searchEntries.filter((entry) => {
+      const haystack = [entry.title, entry.symptom, ...entry.terms].join(" ").toLowerCase();
+      return needle.split(/\s+/u).every((part) => haystack.includes(part));
+    });
+    setResults(matches);
+    setNotice(matches.length > 0 ? "" : t.searchPending);
   }
 
   return (
@@ -95,7 +109,7 @@ export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; m
               <form className="search-box" onSubmit={onSearch}>
                 <Search className="search-box__icon" aria-hidden="true" />
                 <label className="sr-only" htmlFor="problem-search">{t.placeholder}</label>
-                <input ref={inputRef} value={problem} onChange={(event) => { setProblem(event.target.value); setInvalid(false); setNotice(""); }} aria-invalid={invalid} aria-describedby="input-notice" dir="auto" id="problem-search" name="problem" type="search" maxLength={500} autoComplete="off" placeholder={t.placeholder} />
+                <input ref={inputRef} value={problem} onChange={(event) => { setProblem(event.target.value); setInvalid(false); setNotice(""); setResults([]); }} aria-invalid={invalid} aria-describedby="input-notice" dir="auto" id="problem-search" name="problem" type="search" maxLength={500} autoComplete="off" placeholder={t.placeholder} />
                 <button type="submit">{t.search}<ArrowRight aria-hidden="true" size={18} /></button>
               </form>
             </search>
@@ -109,6 +123,19 @@ export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; m
               </div>
             </fieldset>
             <p id="input-notice" className={notice ? "form-notice is-visible" : "form-notice"} aria-live="polite">{notice}</p>
+            {results.length > 0 && (
+              <div className="search-results">
+                <p className="search-results__title">{t.content.searchResults}</p>
+                <ul className="search-results__list">
+                  {results.map((entry) => (
+                    <li key={entry.slug}>
+                      <Link href={`/${guidesLocale}/fixes/${entry.slug}`} lang={guidesLocale}>{entry.title}</Link>
+                      <span className="search-results__symptom" lang={guidesLocale}>{entry.symptom}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         </section>
 
@@ -134,7 +161,11 @@ export function HomePage({ locale, messages: t }: { locale: ImplementedLocale; m
             <div className="category-grid">
               {t.categoryNames.map((name, index) => {
                 const Icon = categoryIcons[index];
-                return <button type="button" className="category-card" key={name} onClick={() => { setProblem(`${name}: `); setInvalid(false); setNotice(t.categoryPending); inputRef.current?.focus(); }}><span className="category-card__icon"><Icon aria-hidden="true" /></span><span>{name}</span><ChevronRight aria-hidden="true" className="category-card__arrow" /></button>;
+                const href = categoryHrefs[index];
+                const inner = <><span className="category-card__icon"><Icon aria-hidden="true" /></span><span>{name}</span><ChevronRight aria-hidden="true" className="category-card__arrow" /></>;
+                return href
+                  ? <Link className="category-card" key={name} href={href}>{inner}</Link>
+                  : <button type="button" className="category-card" key={name} onClick={() => { setProblem(`${name}: `); setInvalid(false); setNotice(t.categoryPending); inputRef.current?.focus(); }}>{inner}</button>;
               })}
             </div>
           </div>

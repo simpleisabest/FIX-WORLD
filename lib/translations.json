@@ -127,7 +127,41 @@
       "useCode": "Use language code",
       "invalidCode": "Enter a valid language code, such as th or he."
     },
-    "advertisement": "Advertisement"
+    "advertisement": "Advertisement",
+    "content": {
+      "eyebrow": "Verified guides",
+      "indexTitle": "Printer and scanner fixes",
+      "indexIntro": "Step-by-step checks built from manufacturer support documents. Each guide lists the models it covers, the sources it was checked against, and when to stop and call service.",
+      "guidesLabel": "guides",
+      "allTopics": "All topics",
+      "topics": {
+        "paperJam": "Paper jams",
+        "errorCode": "Error codes",
+        "supplies": "Ink and toner",
+        "scanner": "Scanning"
+      },
+      "symptom": "What you see",
+      "appliesTo": "Applies to",
+      "causes": "Likely causes",
+      "checks": "Check these first",
+      "steps": "What to do",
+      "rollback": "Undo and restore",
+      "escalate": "When to call service",
+      "sources": "Sources",
+      "retrievedLabel": "Checked",
+      "risk": "Risk",
+      "confidence": "Confidence",
+      "riskLow": "Low",
+      "riskMedium": "Medium",
+      "riskHigh": "High",
+      "confidenceHigh": "High",
+      "confidenceMedium": "Medium",
+      "related": "Related guides",
+      "backToIndex": "All printer and scanner guides",
+      "availableNotice": "These guides are published in English and Korean only. No machine translation is used.",
+      "languageNotice": "Guide text is published in English and Korean. Titles below stay in their published language.",
+      "searchResults": "Matching guides"
+    }
   },
   "ko": {
     "nav": [
@@ -257,7 +291,41 @@
       "useCode": "언어 코드 사용",
       "invalidCode": "th 또는 he와 같은 유효한 언어 코드를 입력하세요."
     },
-    "advertisement": "광고"
+    "advertisement": "광고",
+    "content": {
+      "eyebrow": "검증된 가이드",
+      "indexTitle": "프린터·스캐너 문제 해결",
+      "indexIntro": "제조사 지원 문서를 바탕으로 정리한 단계별 점검입니다. 각 가이드는 적용 모델, 확인한 출처, 서비스에 맡겨야 하는 시점을 함께 보여 줍니다.",
+      "guidesLabel": "개 가이드",
+      "allTopics": "전체 주제",
+      "topics": {
+        "paperJam": "용지 걸림",
+        "errorCode": "오류 코드",
+        "supplies": "잉크·토너",
+        "scanner": "스캔"
+      },
+      "symptom": "증상",
+      "appliesTo": "적용 범위",
+      "causes": "원인 후보",
+      "checks": "먼저 확인할 것",
+      "steps": "해결 단계",
+      "rollback": "되돌리기",
+      "escalate": "서비스가 필요한 때",
+      "sources": "출처",
+      "retrievedLabel": "확인일",
+      "risk": "위험도",
+      "confidence": "신뢰도",
+      "riskLow": "낮음",
+      "riskMedium": "보통",
+      "riskHigh": "높음",
+      "confidenceHigh": "높음",
+      "confidenceMedium": "보통",
+      "related": "관련 가이드",
+      "backToIndex": "프린터·스캐너 가이드 전체",
+      "availableNotice": "이 가이드는 영어와 한국어로만 제공하며 기계 번역을 쓰지 않습니다.",
+      "languageNotice": "가이드 본문은 영어와 한국어로 제공됩니다. 아래 제목은 발행 언어 그대로 표시합니다.",
+      "searchResults": "일치하는 가이드"
+    }
   },
   "ja": {
     "eyebrow": "根拠に基づく問題解決",
@@ -387,7 +455,41 @@
       "useCode": "言語コードを使用",
       "invalidCode": "thやheなどの有効な言語コードを入力してください。"
     },
-    "advertisement": "広告"
+    "advertisement": "広告",
+    "content": {
+      "eyebrow": "検証済みガイド",
+      "indexTitle": "プリンター・スキャナーのトラブル解決",
+      "indexIntro": "メーカーのサポート文書をもとにまとめた手順です。各ガイドには対象モデル、確認した出典、サービスに依頼すべき時点を示しています。",
+      "guidesLabel": "件のガイド",
+      "allTopics": "すべてのテーマ",
+      "topics": {
+        "paperJam": "用紙詰まり",
+        "errorCode": "エラーコード",
+        "supplies": "インク・トナー",
+        "scanner": "スキャン"
+      },
+      "symptom": "症状",
+      "appliesTo": "対象",
+      "causes": "考えられる原因",
+      "checks": "まず確認すること",
+      "steps": "対処手順",
+      "rollback": "元に戻す",
+      "escalate": "サービス依頼の目安",
+      "sources": "出典",
+      "retrievedLabel": "確認日",
+      "risk": "リスク",
+      "confidence": "信頼度",
+      "riskLow": "低い",
+      "riskMedium": "中程度",
+      "riskHigh": "高い",
+      "confidenceHigh": "高い",
+      "confidenceMedium": "中程度",
+      "related": "関連ガイド",
+      "backToIndex": "プリンター・スキャナーのガイド一覧",
+      "availableNotice": "このガイドは英語と韓国語のみで提供しています。機械翻訳は使用していません。",
+      "languageNotice": "ガイド本文は英語と韓国語で提供しています。以下のタイトルは公開時の言語のまま表示しています。",
+      "searchResults": "該当するガイド"
+    }
   },
   "es": {
     "eyebrow": "Resolución de problemas basada en evidencias",
@@ -517,7 +619,41 @@
       "useCode": "Usar código de idioma",
       "invalidCode": "Introduce un código de idioma válido, como th o he."
     },
-    "advertisement": "Publicidad"
+    "advertisement": "Publicidad",
+    "content": {
+      "eyebrow": "Guías verificadas",
+      "indexTitle": "Soluciones para impresoras y escáneres",
+      "indexIntro": "Comprobaciones paso a paso elaboradas a partir de documentos de soporte del fabricante. Cada guía indica los modelos cubiertos, las fuentes consultadas y cuándo detenerse y llamar al servicio técnico.",
+      "guidesLabel": "guías",
+      "allTopics": "Todos los temas",
+      "topics": {
+        "paperJam": "Atascos de papel",
+        "errorCode": "Códigos de error",
+        "supplies": "Tinta y tóner",
+        "scanner": "Escaneo"
+      },
+      "symptom": "Lo que se ve",
+      "appliesTo": "Se aplica a",
+      "causes": "Causas probables",
+      "checks": "Comprueba primero",
+      "steps": "Qué hacer",
+      "rollback": "Revertir y restaurar",
+      "escalate": "Cuándo llamar al servicio",
+      "sources": "Fuentes",
+      "retrievedLabel": "Revisado",
+      "risk": "Riesgo",
+      "confidence": "Confianza",
+      "riskLow": "Bajo",
+      "riskMedium": "Medio",
+      "riskHigh": "Alto",
+      "confidenceHigh": "Alta",
+      "confidenceMedium": "Media",
+      "related": "Guías relacionadas",
+      "backToIndex": "Todas las guías de impresoras y escáneres",
+      "availableNotice": "Estas guías se publican solo en inglés y coreano. No se utiliza traducción automática.",
+      "languageNotice": "El texto de las guías se publica en inglés y coreano. Los títulos siguientes se muestran en su idioma de publicación.",
+      "searchResults": "Guías coincidentes"
+    }
   },
   "pt": {
     "eyebrow": "Resolução de problemas baseada em evidências",
@@ -647,7 +783,41 @@
       "useCode": "Usar código do idioma",
       "invalidCode": "Insira um código de idioma válido, como th ou he."
     },
-    "advertisement": "Publicidade"
+    "advertisement": "Publicidade",
+    "content": {
+      "eyebrow": "Guias verificados",
+      "indexTitle": "Soluções para impressoras e scanners",
+      "indexIntro": "Verificações passo a passo criadas a partir de documentos de suporte do fabricante. Cada guia lista os modelos abrangidos, as fontes consultadas e quando parar e chamar a assistência.",
+      "guidesLabel": "guias",
+      "allTopics": "Todos os temas",
+      "topics": {
+        "paperJam": "Papel encravado",
+        "errorCode": "Códigos de erro",
+        "supplies": "Tinta e toner",
+        "scanner": "Digitalização"
+      },
+      "symptom": "O que aparece",
+      "appliesTo": "Aplica-se a",
+      "causes": "Causas prováveis",
+      "checks": "Verifique primeiro",
+      "steps": "O que fazer",
+      "rollback": "Desfazer e restaurar",
+      "escalate": "Quando chamar a assistência",
+      "sources": "Fontes",
+      "retrievedLabel": "Verificado",
+      "risk": "Risco",
+      "confidence": "Confiança",
+      "riskLow": "Baixo",
+      "riskMedium": "Médio",
+      "riskHigh": "Elevado",
+      "confidenceHigh": "Elevada",
+      "confidenceMedium": "Média",
+      "related": "Guias relacionados",
+      "backToIndex": "Todos os guias de impressoras e scanners",
+      "availableNotice": "Estes guias são publicados apenas em inglês e coreano. Não usamos tradução automática.",
+      "languageNotice": "O texto dos guias é publicado em inglês e coreano. Os títulos abaixo aparecem no idioma de publicação.",
+      "searchResults": "Guias correspondentes"
+    }
   },
   "de": {
     "eyebrow": "Evidenzbasierte Fehlerbehebung",
@@ -777,7 +947,41 @@
       "useCode": "Sprachcode verwenden",
       "invalidCode": "Gib einen gültigen Sprachcode wie th oder he ein."
     },
-    "advertisement": "Werbung"
+    "advertisement": "Werbung",
+    "content": {
+      "eyebrow": "Geprüfte Anleitungen",
+      "indexTitle": "Lösungen für Drucker und Scanner",
+      "indexIntro": "Schrittweise Prüfungen auf Basis von Hersteller-Supportdokumenten. Jede Anleitung nennt die abgedeckten Modelle, die geprüften Quellen und wann Sie aufhören und den Kundendienst rufen sollten.",
+      "guidesLabel": "Anleitungen",
+      "allTopics": "Alle Themen",
+      "topics": {
+        "paperJam": "Papierstau",
+        "errorCode": "Fehlercodes",
+        "supplies": "Tinte und Toner",
+        "scanner": "Scannen"
+      },
+      "symptom": "Das sehen Sie",
+      "appliesTo": "Gilt für",
+      "causes": "Mögliche Ursachen",
+      "checks": "Zuerst prüfen",
+      "steps": "So gehen Sie vor",
+      "rollback": "Rückgängig und wiederherstellen",
+      "escalate": "Wann der Kundendienst nötig ist",
+      "sources": "Quellen",
+      "retrievedLabel": "Geprüft",
+      "risk": "Risikograd",
+      "confidence": "Verlässlichkeit",
+      "riskLow": "Niedrig",
+      "riskMedium": "Mittel",
+      "riskHigh": "Hoch",
+      "confidenceHigh": "Hoch",
+      "confidenceMedium": "Mittel",
+      "related": "Verwandte Anleitungen",
+      "backToIndex": "Alle Anleitungen für Drucker und Scanner",
+      "availableNotice": "Diese Anleitungen erscheinen nur auf Englisch und Koreanisch. Maschinelle Übersetzung wird nicht verwendet.",
+      "languageNotice": "Der Anleitungstext erscheint auf Englisch und Koreanisch. Die Titel unten stehen in ihrer Veröffentlichungssprache.",
+      "searchResults": "Passende Anleitungen"
+    }
   },
   "fr": {
     "eyebrow": "Dépannage fondé sur des preuves",
@@ -907,7 +1111,41 @@
       "useCode": "Utiliser le code de langue",
       "invalidCode": "Saisissez un code de langue valide, comme th ou he."
     },
-    "advertisement": "Publicité"
+    "advertisement": "Publicité",
+    "content": {
+      "eyebrow": "Guides vérifiés",
+      "indexTitle": "Solutions pour imprimantes et scanners",
+      "indexIntro": "Des vérifications étape par étape rédigées à partir des documents d'assistance du fabricant. Chaque guide indique les modèles concernés, les sources consultées et le moment où il faut s'arrêter et appeler le service.",
+      "guidesLabel": "fiches",
+      "allTopics": "Tous les thèmes",
+      "topics": {
+        "paperJam": "Bourrages papier",
+        "errorCode": "Codes d'erreur",
+        "supplies": "Encre et toner",
+        "scanner": "Numérisation"
+      },
+      "symptom": "Ce que vous voyez",
+      "appliesTo": "S'applique à",
+      "causes": "Causes probables",
+      "checks": "À vérifier d'abord",
+      "steps": "Que faire",
+      "rollback": "Annuler et restaurer",
+      "escalate": "Quand appeler le service",
+      "sources": "Références",
+      "retrievedLabel": "Vérifié",
+      "risk": "Risque",
+      "confidence": "Fiabilité",
+      "riskLow": "Faible",
+      "riskMedium": "Moyen",
+      "riskHigh": "Élevé",
+      "confidenceHigh": "Élevée",
+      "confidenceMedium": "Moyenne",
+      "related": "Guides associés",
+      "backToIndex": "Tous les guides imprimantes et scanners",
+      "availableNotice": "Ces guides sont publiés uniquement en anglais et en coréen. Aucune traduction automatique n'est utilisée.",
+      "languageNotice": "Le texte des guides est publié en anglais et en coréen. Les titres ci-dessous restent dans leur langue de publication.",
+      "searchResults": "Guides correspondants"
+    }
   },
   "zh-CN": {
     "eyebrow": "基于证据的故障排查",
@@ -1037,7 +1275,41 @@
       "useCode": "使用语言代码",
       "invalidCode": "请输入有效的语言代码，如 th 或 he。"
     },
-    "advertisement": "广告"
+    "advertisement": "广告",
+    "content": {
+      "eyebrow": "已核实的指南",
+      "indexTitle": "打印机与扫描仪故障处理",
+      "indexIntro": "依据厂商支持文档整理的逐步检查。每篇指南列出适用型号、核对过的来源,以及何时应停止操作并联系维修。",
+      "guidesLabel": "篇指南",
+      "allTopics": "全部主题",
+      "topics": {
+        "paperJam": "卡纸",
+        "errorCode": "错误代码",
+        "supplies": "墨水与碳粉",
+        "scanner": "扫描"
+      },
+      "symptom": "现象",
+      "appliesTo": "适用范围",
+      "causes": "可能原因",
+      "checks": "先检查这些",
+      "steps": "处理步骤",
+      "rollback": "撤销与恢复",
+      "escalate": "何时联系维修",
+      "sources": "来源",
+      "retrievedLabel": "核对日期",
+      "risk": "风险",
+      "confidence": "可信度",
+      "riskLow": "低",
+      "riskMedium": "中",
+      "riskHigh": "高",
+      "confidenceHigh": "高",
+      "confidenceMedium": "中",
+      "related": "相关指南",
+      "backToIndex": "全部打印机与扫描仪指南",
+      "availableNotice": "这些指南目前仅提供英文和韩文,不使用机器翻译。",
+      "languageNotice": "指南正文以英文和韩文发布。下方标题保留发布语言。",
+      "searchResults": "匹配的指南"
+    }
   },
   "zh-TW": {
     "eyebrow": "以證據為本的故障排查",
@@ -1167,7 +1439,41 @@
       "useCode": "使用語言代碼",
       "invalidCode": "請輸入有效的語言代碼，例如 th 或 he。"
     },
-    "advertisement": "廣告"
+    "advertisement": "廣告",
+    "content": {
+      "eyebrow": "已核實的指南",
+      "indexTitle": "印表機與掃描器故障處理",
+      "indexIntro": "依據廠商支援文件整理的逐步檢查。每篇指南列出適用機型、核對過的來源,以及何時應停止操作並聯絡維修。",
+      "guidesLabel": "份指南",
+      "allTopics": "全部主題",
+      "topics": {
+        "paperJam": "卡紙",
+        "errorCode": "錯誤代碼",
+        "supplies": "墨水與碳粉",
+        "scanner": "掃描"
+      },
+      "symptom": "現象",
+      "appliesTo": "適用範圍",
+      "causes": "可能的原因",
+      "checks": "先檢查這些",
+      "steps": "處理步驟",
+      "rollback": "復原與還原",
+      "escalate": "何時聯絡維修",
+      "sources": "來源",
+      "retrievedLabel": "核對日期",
+      "risk": "風險",
+      "confidence": "可靠度",
+      "riskLow": "偏低",
+      "riskMedium": "中等",
+      "riskHigh": "偏高",
+      "confidenceHigh": "較高",
+      "confidenceMedium": "中等",
+      "related": "相關指南",
+      "backToIndex": "全部印表機與掃描器指南",
+      "availableNotice": "這些指南目前僅提供英文與韓文,不使用機器翻譯。",
+      "languageNotice": "指南正文以英文與韓文發布。下方標題保留發布語言。",
+      "searchResults": "相符的指南"
+    }
   },
   "hi": {
     "eyebrow": "साक्ष्य आधारित समस्या समाधान",
@@ -1297,7 +1603,41 @@
       "useCode": "भाषा कोड का उपयोग करें",
       "invalidCode": "th या he जैसा मान्य भाषा कोड दर्ज करें।"
     },
-    "advertisement": "विज्ञापन"
+    "advertisement": "विज्ञापन",
+    "content": {
+      "eyebrow": "सत्यापित गाइड",
+      "indexTitle": "प्रिंटर और स्कैनर की समस्याओं का समाधान",
+      "indexIntro": "निर्माता के सहायता दस्तावेज़ों से तैयार किए गए चरण-दर-चरण जाँच। हर गाइड में शामिल मॉडल, जाँचे गए स्रोत और सेवा को कब बुलाना है, यह बताया गया है।",
+      "guidesLabel": "गाइड",
+      "allTopics": "सभी विषय",
+      "topics": {
+        "paperJam": "कागज़ अटकना",
+        "errorCode": "त्रुटि कोड",
+        "supplies": "स्याही और टोनर",
+        "scanner": "स्कैनिंग"
+      },
+      "symptom": "क्या दिखाई देता है",
+      "appliesTo": "किन पर लागू",
+      "causes": "संभावित कारण",
+      "checks": "पहले ये जाँचें",
+      "steps": "क्या करें",
+      "rollback": "पूर्ववत करें",
+      "escalate": "सेवा कब बुलाएँ",
+      "sources": "स्रोत",
+      "retrievedLabel": "जाँच तिथि",
+      "risk": "जोखिम",
+      "confidence": "विश्वसनीयता",
+      "riskLow": "कम",
+      "riskMedium": "मध्यम",
+      "riskHigh": "अधिक",
+      "confidenceHigh": "अधिक",
+      "confidenceMedium": "मध्यम",
+      "related": "संबंधित गाइड",
+      "backToIndex": "प्रिंटर और स्कैनर की सभी गाइड",
+      "availableNotice": "ये गाइड केवल अंग्रेज़ी और कोरियाई में प्रकाशित हैं। मशीन अनुवाद का उपयोग नहीं होता।",
+      "languageNotice": "गाइड का पाठ अंग्रेज़ी और कोरियाई में प्रकाशित है। नीचे के शीर्षक अपनी प्रकाशन भाषा में हैं।",
+      "searchResults": "मेल खाती गाइड"
+    }
   },
   "id": {
     "eyebrow": "Pemecahan masalah berbasis bukti",
@@ -1427,7 +1767,41 @@
       "useCode": "Gunakan kode bahasa",
       "invalidCode": "Masukkan kode bahasa yang valid, seperti th atau he."
     },
-    "advertisement": "Iklan"
+    "advertisement": "Iklan",
+    "content": {
+      "eyebrow": "Panduan terverifikasi",
+      "indexTitle": "Solusi printer dan pemindai",
+      "indexIntro": "Pemeriksaan langkah demi langkah yang disusun dari dokumen dukungan pabrikan. Setiap panduan mencantumkan model yang berlaku, sumber yang diperiksa, dan kapan harus berhenti dan menghubungi servis.",
+      "guidesLabel": "panduan",
+      "allTopics": "Semua topik",
+      "topics": {
+        "paperJam": "Kertas macet",
+        "errorCode": "Kode kesalahan",
+        "supplies": "Tinta dan toner",
+        "scanner": "Pemindaian"
+      },
+      "symptom": "Yang terlihat",
+      "appliesTo": "Berlaku untuk",
+      "causes": "Kemungkinan penyebab",
+      "checks": "Periksa ini dulu",
+      "steps": "Yang perlu dilakukan",
+      "rollback": "Batalkan dan pulihkan",
+      "escalate": "Kapan menghubungi servis",
+      "sources": "Sumber",
+      "retrievedLabel": "Diperiksa",
+      "risk": "Risiko",
+      "confidence": "Keyakinan",
+      "riskLow": "Rendah",
+      "riskMedium": "Sedang",
+      "riskHigh": "Tinggi",
+      "confidenceHigh": "Tinggi",
+      "confidenceMedium": "Sedang",
+      "related": "Panduan terkait",
+      "backToIndex": "Semua panduan printer dan pemindai",
+      "availableNotice": "Panduan ini hanya tersedia dalam bahasa Inggris dan Korea. Tidak ada terjemahan mesin.",
+      "languageNotice": "Teks panduan tersedia dalam bahasa Inggris dan Korea. Judul di bawah tetap dalam bahasa terbitnya.",
+      "searchResults": "Panduan yang cocok"
+    }
   },
   "it": {
     "eyebrow": "Risoluzione dei problemi basata su prove",
@@ -1557,7 +1931,41 @@
       "useCode": "Usa il codice della lingua",
       "invalidCode": "Inserisci un codice di lingua valido, come th o he."
     },
-    "advertisement": "Pubblicità"
+    "advertisement": "Pubblicità",
+    "content": {
+      "eyebrow": "Guide verificate",
+      "indexTitle": "Soluzioni per stampanti e scanner",
+      "indexIntro": "Controlli passo passo ricavati dai documenti di assistenza del produttore. Ogni guida indica i modelli interessati, le fonti consultate e quando fermarsi e chiamare l'assistenza.",
+      "guidesLabel": "guide",
+      "allTopics": "Tutti gli argomenti",
+      "topics": {
+        "paperJam": "Inceppamenti",
+        "errorCode": "Codici di errore",
+        "supplies": "Inchiostro e toner",
+        "scanner": "Scansione"
+      },
+      "symptom": "Cosa si vede",
+      "appliesTo": "Si applica a",
+      "causes": "Cause probabili",
+      "checks": "Controlla prima",
+      "steps": "Cosa fare",
+      "rollback": "Annulla e ripristina",
+      "escalate": "Quando chiamare l'assistenza",
+      "sources": "Fonti",
+      "retrievedLabel": "Verificato",
+      "risk": "Rischio",
+      "confidence": "Affidabilità",
+      "riskLow": "Basso",
+      "riskMedium": "Moderato",
+      "riskHigh": "Elevato",
+      "confidenceHigh": "Elevata",
+      "confidenceMedium": "Moderata",
+      "related": "Guide correlate",
+      "backToIndex": "Tutte le guide per stampanti e scanner",
+      "availableNotice": "Queste guide sono pubblicate solo in inglese e coreano. Non viene usata la traduzione automatica.",
+      "languageNotice": "Il testo delle guide è pubblicato in inglese e coreano. I titoli sotto restano nella lingua di pubblicazione.",
+      "searchResults": "Guide corrispondenti"
+    }
   },
   "vi": {
     "eyebrow": "Khắc phục sự cố dựa trên bằng chứng",
@@ -1687,7 +2095,41 @@
       "useCode": "Dùng mã ngôn ngữ",
       "invalidCode": "Nhập mã ngôn ngữ hợp lệ, như th hoặc he."
     },
-    "advertisement": "Quảng cáo"
+    "advertisement": "Quảng cáo",
+    "content": {
+      "eyebrow": "Hướng dẫn đã xác minh",
+      "indexTitle": "Xử lý sự cố máy in và máy quét",
+      "indexIntro": "Các bước kiểm tra được biên soạn từ tài liệu hỗ trợ của nhà sản xuất. Mỗi hướng dẫn nêu rõ dòng máy áp dụng, nguồn đã đối chiếu và thời điểm nên dừng lại để gọi dịch vụ.",
+      "guidesLabel": "hướng dẫn",
+      "allTopics": "Tất cả chủ đề",
+      "topics": {
+        "paperJam": "Kẹt giấy",
+        "errorCode": "Mã lỗi",
+        "supplies": "Mực và toner",
+        "scanner": "Quét tài liệu"
+      },
+      "symptom": "Hiện tượng",
+      "appliesTo": "Áp dụng cho",
+      "causes": "Nguyên nhân có thể",
+      "checks": "Kiểm tra trước",
+      "steps": "Cần làm gì",
+      "rollback": "Hoàn tác và khôi phục",
+      "escalate": "Khi nào cần gọi dịch vụ",
+      "sources": "Nguồn",
+      "retrievedLabel": "Ngày kiểm tra",
+      "risk": "Rủi ro",
+      "confidence": "Độ tin cậy",
+      "riskLow": "Thấp",
+      "riskMedium": "Trung bình",
+      "riskHigh": "Cao",
+      "confidenceHigh": "Cao",
+      "confidenceMedium": "Trung bình",
+      "related": "Hướng dẫn liên quan",
+      "backToIndex": "Tất cả hướng dẫn máy in và máy quét",
+      "availableNotice": "Các hướng dẫn này chỉ có bằng tiếng Anh và tiếng Hàn. Không dùng dịch máy.",
+      "languageNotice": "Nội dung hướng dẫn có bằng tiếng Anh và tiếng Hàn. Tiêu đề bên dưới giữ nguyên ngôn ngữ phát hành.",
+      "searchResults": "Hướng dẫn phù hợp"
+    }
   },
   "ar": {
     "eyebrow": "حل المشكلات القائم على الأدلة",
@@ -1817,7 +2259,41 @@
       "useCode": "استخدام رمز اللغة",
       "invalidCode": "أدخل رمز لغة صالحًا، مثل th أو he."
     },
-    "advertisement": "إعلان"
+    "advertisement": "إعلان",
+    "content": {
+      "eyebrow": "أدلة موثّقة",
+      "indexTitle": "حلول أعطال الطابعات والماسحات",
+      "indexIntro": "خطوات فحص مُعدّة من وثائق دعم الشركة المصنّعة. يوضح كل دليل الطُرز المشمولة والمصادر التي جرى التحقق منها ومتى يتوقف المستخدم ويطلب الصيانة.",
+      "guidesLabel": "دليل",
+      "allTopics": "كل الموضوعات",
+      "topics": {
+        "paperJam": "انحشار الورق",
+        "errorCode": "رموز الخطأ",
+        "supplies": "الحبر والمسحوق",
+        "scanner": "المسح الضوئي"
+      },
+      "symptom": "ما تراه",
+      "appliesTo": "ينطبق على",
+      "causes": "الأسباب المحتملة",
+      "checks": "افحص هذا أولاً",
+      "steps": "ما يجب فعله",
+      "rollback": "التراجع والاستعادة",
+      "escalate": "متى تطلب الصيانة",
+      "sources": "المصادر",
+      "retrievedLabel": "تاريخ التحقق",
+      "risk": "الخطورة",
+      "confidence": "درجة الثقة",
+      "riskLow": "منخفضة",
+      "riskMedium": "متوسطة",
+      "riskHigh": "عالية",
+      "confidenceHigh": "عالية",
+      "confidenceMedium": "متوسطة",
+      "related": "أدلة ذات صلة",
+      "backToIndex": "كل أدلة الطابعات والماسحات",
+      "availableNotice": "تُنشر هذه الأدلة بالإنجليزية والكورية فقط، دون ترجمة آلية.",
+      "languageNotice": "نص الأدلة منشور بالإنجليزية والكورية. تظهر العناوين أدناه بلغة نشرها.",
+      "searchResults": "أدلة مطابقة"
+    }
   },
   "ru": {
     "eyebrow": "Устранение неполадок на основе доказательств",
@@ -1947,6 +2423,40 @@
       "useCode": "Использовать код языка",
       "invalidCode": "Введите допустимый код языка, например th или he."
     },
-    "advertisement": "Реклама"
+    "advertisement": "Реклама",
+    "content": {
+      "eyebrow": "Проверенные руководства",
+      "indexTitle": "Решения для принтеров и сканеров",
+      "indexIntro": "Пошаговые проверки, составленные по документам поддержки производителя. В каждом руководстве указаны модели, проверенные источники и момент, когда нужно остановиться и обратиться в сервис.",
+      "guidesLabel": "руководств",
+      "allTopics": "Все темы",
+      "topics": {
+        "paperJam": "Замятие бумаги",
+        "errorCode": "Коды ошибок",
+        "supplies": "Чернила и тонер",
+        "scanner": "Сканирование"
+      },
+      "symptom": "Что видно",
+      "appliesTo": "Применимо к",
+      "causes": "Вероятные причины",
+      "checks": "Сначала проверьте",
+      "steps": "Что делать",
+      "rollback": "Отмена и восстановление",
+      "escalate": "Когда обращаться в сервис",
+      "sources": "Источники",
+      "retrievedLabel": "Проверено",
+      "risk": "Риск",
+      "confidence": "Достоверность",
+      "riskLow": "Низкий",
+      "riskMedium": "Средний",
+      "riskHigh": "Высокий",
+      "confidenceHigh": "Высокая",
+      "confidenceMedium": "Средняя",
+      "related": "Связанные руководства",
+      "backToIndex": "Все руководства по принтерам и сканерам",
+      "availableNotice": "Эти руководства публикуются только на английском и корейском. Машинный перевод не используется.",
+      "languageNotice": "Текст руководств публикуется на английском и корейском. Заголовки ниже даны на языке публикации.",
+      "searchResults": "Подходящие руководства"
+    }
   }
 }

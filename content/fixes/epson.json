@@ -1,0 +1,320 @@
+{
+  "category": "printer-scanner",
+  "brand": "Epson",
+  "fixes": [
+    {
+      "slug": "epson-paper-jam-rear-feed",
+      "topic": "paper-jam",
+      "risk": "low",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Epson",
+          "title": "Paper Jam Problems (L1110 series online manual)",
+          "url": "https://files.support.epson.com/docid/cpd5/cpd56016/source/printers/source/troubleshooting/reference/l1110/problem_paper_jam_l1110.html",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Epson printer reports a paper jam at the rear paper feed",
+        "symptom": "Printing stops with a paper jam message and a sheet is caught at the rear paper feed or inside the front cover. Epson's steps remove the sheet from both places before printing again.",
+        "appliesTo": "Epson L1110 series and similar compact EcoTank models; the linked page is the L1110 online manual. Other Epson models use the same order of steps but with different cover positions.",
+        "before": [
+          "Cancel the print job from the computer first.",
+          "Do not touch the parts marked in the manual as easy to damage.",
+          "Pull paper gently; force can tear it and leave scraps that jam again."
+        ],
+        "causes": [
+          "Paper loaded at an angle or beyond the load limit.",
+          "Curled, damp or too-thick paper.",
+          "A sheet pulled in before the previous one cleared.",
+          "A scrap left inside from an earlier jam."
+        ],
+        "checks": [
+          "Check the rear paper feed slot for a partly visible sheet.",
+          "Open the front cover and look inside for paper.",
+          "Check the paper stack for curl and the load limit mark."
+        ],
+        "steps": [
+          "Cancel the print job from the computer if necessary.",
+          "Gently pull any jammed paper out of the rear paper feed slot.",
+          "Open the front cover and gently remove any jammed paper inside.",
+          "Close the front cover.",
+          "Load paper again following the loading instructions, then print.",
+          "If the error continues after switching the printer off and on, load A4 or Letter paper in the rear feed and press the stop button to eject paper left inside; if it still will not clear, contact Epson support."
+        ],
+        "rollback": "Reloading the paper and closing the cover restores the printer to normal; no setting changes.",
+        "escalate": "If the jam message stays after the manual's clearing steps and a power cycle, contact Epson support. Do not dismantle the printer.",
+        "searchTerms": ["paper jam", "rear paper feed", "front cover", "L1110", "EcoTank"]
+      },
+      "ko": {
+        "title": "엡손 프린터에 후면 급지부 용지 걸림이 표시됩니다",
+        "symptom": "용지 걸림 메시지와 함께 인쇄가 멈추고 후면 급지부나 앞 덮개 안쪽에 용지가 걸립니다. 엡손은 두 곳에서 용지를 제거한 뒤 다시 인쇄하도록 안내합니다.",
+        "appliesTo": "엡손 L1110 시리즈와 비슷한 소형 에코탱크 모델. 연결된 페이지는 L1110 온라인 설명서이며, 다른 모델도 순서는 같고 덮개 위치만 다릅니다.",
+        "before": [
+          "먼저 컴퓨터에서 인쇄 작업을 취소하세요.",
+          "설명서에서 손상되기 쉽다고 표시한 부품은 만지지 마세요.",
+          "용지는 부드럽게 당기세요. 힘을 주면 찢어져 조각이 남고 다시 걸릴 수 있습니다."
+        ],
+        "causes": [
+          "용지를 비뚤게 넣었거나 적재 한도를 넘긴 경우.",
+          "말리거나 습하거나 너무 두꺼운 용지.",
+          "앞장이 빠져나오기 전에 다음 장이 끌려 들어간 경우.",
+          "이전 걸림 때 안쪽에 남은 종이 조각."
+        ],
+        "checks": [
+          "후면 급지구에 일부가 보이는 용지가 있는지 확인하세요.",
+          "앞 덮개를 열고 안쪽에 용지가 있는지 보세요.",
+          "용지 더미의 말림과 적재 한도 표시를 확인하세요."
+        ],
+        "steps": [
+          "필요하면 컴퓨터에서 인쇄 작업을 취소합니다.",
+          "후면 급지구에 걸린 용지를 부드럽게 빼냅니다.",
+          "앞 덮개를 열고 안쪽에 걸린 용지를 부드럽게 제거합니다.",
+          "앞 덮개를 닫습니다.",
+          "용지 적재 안내에 따라 용지를 다시 넣고 인쇄합니다.",
+          "전원을 껐다 켜도 오류가 계속되면 후면 급지부에 A4나 Letter 용지를 넣고 정지 버튼을 눌러 안쪽 용지를 배출합니다. 그래도 해결되지 않으면 엡손 지원에 문의하세요."
+        ],
+        "rollback": "용지를 다시 넣고 덮개를 닫으면 정상 상태로 돌아가며 설정은 바뀌지 않습니다.",
+        "escalate": "설명서의 제거 절차와 전원 재시작 후에도 걸림 메시지가 남으면 엡손 지원에 문의하세요. 프린터를 분해하지 마세요.",
+        "searchTerms": ["용지 걸림", "후면 급지", "앞 덮개", "L1110", "에코탱크"]
+      }
+    },
+    {
+      "slug": "epson-paper-jam-inside",
+      "topic": "paper-jam",
+      "risk": "medium",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Epson",
+          "title": "Paper Jam Problems Inside the Product (ET-2840 / L3560)",
+          "url": "https://files.support.epson.com/docid/cpd6/cpd62647/source/troubleshooting/tasks/et2840_l3560/problem_jam_inside_et2840_l3560.html",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Epson EcoTank reports paper jammed inside the product",
+        "symptom": "The LCD says paper has jammed inside the product and printing stops. On these models the inner cover under the raised control panel has to be opened to reach the sheet.",
+        "appliesTo": "Epson ET-2840 and L3560 series, as covered by the linked page. Models with an inner cover use the same sequence.",
+        "before": [
+          "Never touch the control panel buttons while your hand is inside the product.",
+          "Do not tilt, stand up or turn the printer upside down; ink can leak.",
+          "Do not touch protruding parts inside, and watch your fingers when closing the inner cover."
+        ],
+        "causes": [
+          "A sheet caught between the rear feeder and the print head path.",
+          "Paper that curled or was pulled in at an angle.",
+          "A scrap left from a previous jam.",
+          "Paper thickness or size outside the supported range."
+        ],
+        "checks": [
+          "Cancel the print job and check the LCD for the exact jam location.",
+          "Look into the rear paper feeder first.",
+          "Check the inner cover area for a visible sheet or scrap."
+        ],
+        "steps": [
+          "Cancel the print job if necessary.",
+          "Remove any jammed paper from the rear paper feeder.",
+          "Raise the control panel.",
+          "Open the inner cover and remove any jammed paper inside.",
+          "Close the inner cover and lower the control panel.",
+          "Follow the prompts on the LCD screen to clear the error messages."
+        ],
+        "rollback": "Closing the covers and following the LCD prompts returns the printer to standby; no setting changes.",
+        "escalate": "If paper cannot be removed without force, or the jam returns immediately, contact Epson support rather than dismantling the printer.",
+        "searchTerms": ["paper jam", "inside", "inner cover", "ET-2840", "L3560"]
+      },
+      "ko": {
+        "title": "엡손 에코탱크에 본체 내부 용지 걸림이 표시됩니다",
+        "symptom": "LCD에 본체 내부에 용지가 걸렸다고 표시되고 인쇄가 멈춥니다. 이 모델들은 조작 패널을 올린 뒤 안쪽 덮개를 열어 용지를 꺼냅니다.",
+        "appliesTo": "연결된 페이지가 다루는 엡손 ET-2840, L3560 시리즈. 안쪽 덮개가 있는 모델은 같은 순서를 따릅니다.",
+        "before": [
+          "손이 본체 안에 있을 때 조작 패널 버튼을 절대 누르지 마세요.",
+          "프린터를 기울이거나 세우거나 뒤집지 마세요. 잉크가 샐 수 있습니다.",
+          "안쪽 돌출부를 만지지 말고 안쪽 덮개를 닫을 때 손가락이 끼지 않게 하세요."
+        ],
+        "causes": [
+          "후면 급지부와 프린트 헤드 경로 사이에 용지가 낀 경우.",
+          "용지가 말리거나 비뚤게 끌려 들어간 경우.",
+          "이전 걸림 때 남은 종이 조각.",
+          "지원 범위를 벗어난 용지 두께나 크기."
+        ],
+        "checks": [
+          "인쇄 작업을 취소하고 LCD에서 걸린 위치를 확인하세요.",
+          "먼저 후면 급지부를 들여다보세요.",
+          "안쪽 덮개 부위에 보이는 용지나 조각이 있는지 확인하세요."
+        ],
+        "steps": [
+          "필요하면 인쇄 작업을 취소합니다.",
+          "후면 급지부에 걸린 용지를 제거합니다.",
+          "조작 패널을 올립니다.",
+          "안쪽 덮개를 열고 안에 걸린 용지를 제거합니다.",
+          "안쪽 덮개를 닫고 조작 패널을 내립니다.",
+          "LCD 안내에 따라 오류 메시지를 정리합니다."
+        ],
+        "rollback": "덮개를 닫고 LCD 안내를 따르면 대기 상태로 돌아가며 설정은 바뀌지 않습니다.",
+        "escalate": "힘을 주지 않고는 용지를 뺄 수 없거나 걸림이 곧바로 반복되면 프린터를 분해하지 말고 엡손 지원에 문의하세요.",
+        "searchTerms": ["용지 걸림", "본체 내부", "안쪽 덮개", "ET-2840", "L3560"]
+      }
+    },
+    {
+      "slug": "epson-scan-cannot-communicate",
+      "topic": "scanner",
+      "risk": "low",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Epson Europe",
+          "title": "Epson Scan displays the error \"Cannot communicate with the scanner\" (KA-01403)",
+          "url": "https://www.epson.eu/en_EU/faq/KA-01403",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Epson Scan says it cannot communicate with the scanner",
+        "symptom": "Epson Scan shows Cannot communicate with the scanner, the scanner is connected but not detected, or the connection test in Epson Scan Settings fails.",
+        "appliesTo": "EPSON Scan on Windows and macOS. Epson directs users of Epson Scan 2 to a separate article (KA-01830), so check which software your model uses.",
+        "before": [
+          "Check which scanner you selected in Epson Scan Settings before changing anything.",
+          "Use a USB cable no longer than 1.8 m; longer cables cause communication problems.",
+          "Do not reinstall drivers until the connection test has been tried."
+        ],
+        "causes": [
+          "The wrong scanner or connection type is selected in Epson Scan Settings.",
+          "The Windows Image Acquisition (WIA) service has stopped or is not responding.",
+          "A damaged or over-long USB cable, or a hub that does not supply enough power.",
+          "The scanner and computer are on different networks, or the IP address changed."
+        ],
+        "checks": [
+          "Open Epson Scan Settings and confirm your product appears and is selected.",
+          "Run the Test button and note whether it succeeds.",
+          "For network scanners, confirm the IP address shown matches the printer's network status sheet."
+        ],
+        "steps": [
+          "In Epson Scan Settings, select your product and click Test.",
+          "For USB: if the test fails, restart the Windows Image Acquisition (WIA) service, check that the scanner is powered on, reseat the USB cable at both ends, try another cable, and check Device Manager for an unknown device.",
+          "For network: set Connection Type to Network, click Add, select the scanner's IP address, and click Test; if it is not listed, enter the address manually.",
+          "If the test still fails, uninstall and reinstall EPSON Scan, then configure the connection again.",
+          "If it still fails, contact Epson support."
+        ],
+        "rollback": "Reinstalling Epson Scan and re-adding the scanner restores a working configuration; the original settings can be re-entered in Epson Scan Settings.",
+        "escalate": "If the scanner is not detected after reinstalling the software and testing a known-good cable, contact Epson support.",
+        "searchTerms": ["Cannot communicate with the scanner", "Epson Scan", "WIA", "USB", "network scanner"]
+      },
+      "ko": {
+        "title": "엡손 스캔에 '스캐너와 통신할 수 없습니다'가 표시됩니다",
+        "symptom": "Epson Scan에 스캐너와 통신할 수 없다는 메시지가 나오거나, 스캐너가 연결되어 있는데 인식되지 않거나, Epson Scan 설정의 연결 테스트가 실패합니다.",
+        "appliesTo": "Windows와 macOS의 EPSON Scan. 엡손은 Epson Scan 2 사용자를 별도 문서(KA-01830)로 안내하므로 모델이 어떤 소프트웨어를 쓰는지 먼저 확인하세요.",
+        "before": [
+          "무엇을 바꾸기 전에 Epson Scan 설정에서 어떤 스캐너를 선택했는지 확인하세요.",
+          "USB 케이블은 1.8m 이하를 사용하세요. 긴 케이블은 통신 문제를 일으킵니다.",
+          "연결 테스트를 해 보기 전에 드라이버를 재설치하지 마세요."
+        ],
+        "causes": [
+          "Epson Scan 설정에서 잘못된 스캐너나 연결 방식을 선택한 경우.",
+          "Windows 이미지 인식(WIA) 서비스가 멈췄거나 응답하지 않는 경우.",
+          "손상되었거나 너무 긴 USB 케이블, 전원이 부족한 허브.",
+          "스캐너와 컴퓨터가 다른 네트워크에 있거나 IP 주소가 바뀐 경우."
+        ],
+        "checks": [
+          "Epson Scan 설정을 열어 제품이 보이고 선택되어 있는지 확인하세요.",
+          "테스트 버튼을 눌러 성공하는지 확인하세요.",
+          "네트워크 스캐너는 표시된 IP 주소가 프린터의 네트워크 상태 시트와 같은지 확인하세요."
+        ],
+        "steps": [
+          "Epson Scan 설정에서 제품을 선택하고 테스트를 누릅니다.",
+          "USB 연결: 테스트가 실패하면 Windows 이미지 인식(WIA) 서비스를 다시 시작하고, 스캐너 전원을 확인하고, USB 케이블을 양쪽에서 다시 꽂고, 다른 케이블로 시험하고, 장치 관리자에서 알 수 없는 장치가 있는지 확인합니다.",
+          "네트워크 연결: 연결 방식을 네트워크로 설정하고 추가를 눌러 스캐너 IP 주소를 선택한 뒤 테스트를 누릅니다. 목록에 없으면 주소를 직접 입력합니다.",
+          "그래도 테스트가 실패하면 EPSON Scan을 제거하고 다시 설치한 뒤 연결을 다시 설정합니다.",
+          "계속 실패하면 엡손 지원에 문의합니다."
+        ],
+        "rollback": "Epson Scan을 다시 설치하고 스캐너를 다시 추가하면 동작하는 구성으로 돌아가며, 기존 설정은 Epson Scan 설정에서 다시 입력할 수 있습니다.",
+        "escalate": "소프트웨어를 다시 설치하고 정상 케이블로 시험해도 스캐너가 인식되지 않으면 엡손 지원에 문의하세요.",
+        "searchTerms": ["스캐너 통신", "Epson Scan", "WIA", "USB", "네트워크 스캐너"]
+      }
+    },
+    {
+      "slug": "epson-ink-cartridge-not-recognised",
+      "topic": "supplies",
+      "risk": "low",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Epson Europe",
+          "title": "Epson Ink Cartridge Recognition Troubleshooting (KA-02027)",
+          "url": "https://www.epson.eu/en_EU/faq/KA-02027",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Epson printer does not recognise an ink cartridge",
+        "symptom": "The printer reports that an ink cartridge could not be recognised, or the red ink light stays on after a cartridge change.",
+        "appliesTo": "Epson A4 and A3/A3+ inkjet printers covered by Epson's cartridge recognition article. The steps assume genuine Epson cartridges.",
+        "before": [
+          "Identify which colour cartridge is not recognised before removing anything.",
+          "Do not touch the green chip beyond gentle cleaning.",
+          "Use only genuine Epson cartridges with a product code that matches your model."
+        ],
+        "causes": [
+          "The cartridge is not seated correctly or is in the wrong colour slot.",
+          "Yellow tape or the protective film was not removed, or the film was not pierced.",
+          "Dust or dried ink on the chip or the contacts in the holder.",
+          "A non-genuine or incompatible cartridge."
+        ],
+        "checks": [
+          "Note the product code on the cartridge label and compare it with your printer model.",
+          "Check whether the cartridge sits level with the others.",
+          "Look at the green chip and the gold contacts for ink or debris."
+        ],
+        "steps": [
+          "Identify the unrecognised cartridge.",
+          "Confirm it is a genuine Epson cartridge with a compatible product code.",
+          "Remove any yellow tape, reinstall the cartridge, and press it down until it clicks into place.",
+          "Wipe the green chip with a dry lint-free cloth and check that the film at the bottom has been pierced.",
+          "If the error continues, replace the cartridge with a new genuine one.",
+          "If a new cartridge is still not recognised, contact Epson support."
+        ],
+        "rollback": "Refitting the original cartridge returns the printer to the previous state.",
+        "escalate": "If a new genuine cartridge is not recognised either, the printer's cartridge holder may need service.",
+        "searchTerms": ["ink cartridge", "not recognised", "cannot recognize", "chip", "genuine Epson"]
+      },
+      "ko": {
+        "title": "엡손 프린터가 잉크 카트리지를 인식하지 못합니다",
+        "symptom": "잉크 카트리지를 인식할 수 없다는 메시지가 나오거나, 카트리지를 교체한 뒤에도 빨간 잉크 표시등이 계속 켜져 있습니다.",
+        "appliesTo": "엡손의 카트리지 인식 문서가 다루는 엡손 A4 및 A3/A3+ 잉크젯 프린터. 정품 엡손 카트리지를 전제로 한 절차입니다.",
+        "before": [
+          "무엇을 빼기 전에 어느 색 카트리지가 인식되지 않는지 확인하세요.",
+          "초록색 칩은 부드럽게 닦는 것 외에는 만지지 마세요.",
+          "모델에 맞는 제품 코드가 있는 정품 엡손 카트리지만 사용하세요."
+        ],
+        "causes": [
+          "카트리지가 제대로 장착되지 않았거나 색 슬롯이 바뀐 경우.",
+          "노란 테이프나 보호 필름을 떼지 않았거나 필름이 뚫리지 않은 경우.",
+          "칩이나 홀더 접점의 먼지나 마른 잉크.",
+          "정품이 아니거나 호환되지 않는 카트리지."
+        ],
+        "checks": [
+          "카트리지 라벨의 제품 코드를 프린터 모델과 비교하세요.",
+          "카트리지가 다른 카트리지와 같은 높이에 있는지 확인하세요.",
+          "초록색 칩과 금색 접점에 잉크나 이물질이 있는지 보세요."
+        ],
+        "steps": [
+          "인식되지 않는 카트리지를 특정합니다.",
+          "정품 엡손 카트리지이고 제품 코드가 호환되는지 확인합니다.",
+          "노란 테이프를 제거하고 카트리지를 다시 장착해 딸깍 소리 날 때까지 누릅니다.",
+          "초록색 칩을 마른 보푸라기 없는 천으로 닦고 아래쪽 필름이 뚫렸는지 확인합니다.",
+          "오류가 계속되면 새 정품 카트리지로 교체합니다.",
+          "새 카트리지도 인식되지 않으면 엡손 지원에 문의합니다."
+        ],
+        "rollback": "원래 카트리지를 다시 장착하면 이전 상태로 돌아갑니다.",
+        "escalate": "새 정품 카트리지도 인식되지 않으면 프린터의 카트리지 홀더 점검이 필요할 수 있습니다.",
+        "searchTerms": ["잉크 카트리지", "인식 불가", "칩", "정품 엡손", "카트리지 교체"]
+      }
+    }
+  ]
+}

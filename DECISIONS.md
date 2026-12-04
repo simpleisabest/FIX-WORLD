@@ -23,3 +23,22 @@ Persistence/search, production hosting/edge, authentication provider, job execut
 ## Universal Language Layer™ — 2026-10-08
 
 **D-011 (2026-10-08, owner authorized):** Preserve Core 15 and extend through Universal Language Layer™. Selector-only frontend expansion uses a native dialog and existing React/Next/CSS stack. Local preference does not cause redirects. Default adapters/telemetry are disconnected; memory cache/guards are reference implementations behind replaceable ports. No extra indexed pages, shared DB, paid provider, automatic promotion or production configuration change. Human-reviewed full-locale activation is separate.
+
+## Accepted content and monetization slice — 2026-12-04
+
+- **D-012:** Approved knowledge for the first category is stored as versioned JSON in
+  `content/fixes/` and read at build time. Reason: no database or CMS is justified for 17 records,
+  diffs are reviewable, and the reviewer boundary stays in Git. Consequence: a database or search
+  service is still required before the knowledge base grows past a few hundred records. Rollback is
+  removing the JSON and the two routes.
+- **D-013:** Guide bodies are published in English and Korean only; the other 13 locales serve a
+  localized index and the published-language titles with an explicit notice. Reason: 15-language
+  machine translation of safety instructions would violate the evidence rule. Consequence: those
+  locales have thinner content until a reviewed translation exists.
+- **D-014:** RADAR writes only to `radar/` and CI uploads its queue as an artifact instead of
+  committing. Reason: a bot push to `main` would trigger a production deployment without human
+  approval. Consequence: a reviewer must fetch the artifact and open a content PR.
+- **D-015:** AdSense loads only when both `NEXT_PUBLIC_ADSENSE_ENABLED=true` and a slot id are set;
+  `/ads.txt` is static from the issued publisher id. Reason: fail-closed monetization cannot surprise
+  the owner or break the page. Consequence: enabling ads is a Vercel environment change, not a code
+  change.

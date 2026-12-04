@@ -1,8 +1,21 @@
 import assert from 'node:assert/strict';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { chromium } from 'playwright';
-import { dictionaries, flatten, locales, sourceAudit, validateValues, valueIssue, isIdentifier } from './i18n-policy.mjs';
-import { collectPage, homepageRules, renderedFindings, waitForLocaleRender } from './language-leakage-dom.mjs';
+import { dictionaries, dictionaryMaps, flatten, locales, sourceAudit, validateValues, valueIssue, isIdentifier } from './i18n-policy.mjs';
+import { readFileSync } from 'node:fs';
+import { collectPage, contentArticleRules, contentIndexRules, contentPageFindings, homepageRules, renderedFindings, waitForLocaleRender } from './language-leakage-dom.mjs';
+
+const fixes = ['hp', 'canon', 'brother', 'epson'].flatMap((brand) => JSON.parse(readFileSync(`content/fixes/${brand}.json`, 'utf8')).fixes);
+function contentAllowed(locale) {
+  const published = ['en', 'ko'].includes(locale) ? locale : 'en';
+  const values = [...dictionaryMaps[locale].values()];
+  for (const fix of fixes) {
+    const text = fix[published];
+    values.push(text.title, text.symptom, text.appliesTo, text.rollback, text.escalate, ...text.before, ...text.causes, ...text.checks, ...text.steps);
+    for (const source of fix.sources) values.push(source.title, source.publisher);
+  }
+  return values;
+}
 
 const directory = process.env.QA_ARTIFACT_DIR ?? '/tmp/fw-language-leakage';
 mkdirSync(directory, {recursive:true});
@@ -27,11 +40,15 @@ console.log(`Language leakage static PASS: ${locales.length} locales, ${valueCou
 if (process.env.QA_LEAKAGE_STATIC_ONLY === '1' || process.argv.includes('--static-only')) process.exit(0);
 
 const base = process.env.QA_BASE_URL ?? 'http://127.0.0.1:3017';
+// Scoped local runs are allowed; CI runs the full 15x3 matrix by default.
+const widths = (process.env.QA_WIDTHS ?? '390,768,1440').split(',').map(Number);
+const targetLocales = process.env.QA_LOCALES ? process.env.QA_LOCALES.split(',') : locales;
 const browser = await chromium.launch({headless:true,...(existsSync('/usr/bin/chromium')?{executablePath:'/usr/bin/chromium'}:{}),...(process.env.QA_BROWSER_PROXY?{proxy:{server:process.env.QA_BROWSER_PROXY}}:{})});
 const results = [], failures = [];
+const contentResults = [];
 let snapshots = 0, switches = 0, negativeControls = 0;
 try {
-  for (const locale of locales) for (const width of [390,768,1440]) {
+  for (const locale of targetLocales) for (const width of widths) {
     const page = await browser.newPage({viewport:{width,height:900},locale:'ko-KR',reducedMotion:'reduce'});
     const errors = [];
     page.on('pageerror',error=>errors.push(error.message));
@@ -140,7 +157,32 @@ try {
     writeFileSync(`${directory}/${locale}-${width}-dom.json`,JSON.stringify(evidence,null,2));
     results.push(row);await page.close();console.log(`${row.status} language leakage ${locale} ${width}px: ${row.error??'direct/switch/reload, full UI, interaction, policies, Universal, metadata, scripts and layout'}`);
   }
+// Content routes: 15 locale indexes plus the published English and Korean articles.
+for (const locale of targetLocales) {
+  const page = await browser.newPage({viewport:{width:390,height:900},locale:'ko-KR',reducedMotion:'reduce'});
+  const errors = [];
+  page.on('pageerror',error=>errors.push(error.message));
+  page.on('response',response=>{if(response.status()>=400)errors.push(`${response.status()} ${response.url()}`);});
+  try {
+    const indexResponse = await page.goto(`${base}/${locale}/fixes`,{waitUntil:'networkidle'});
+    assert.equal(indexResponse.status(),200,`${locale} index status`);
+    const indexFindings = contentPageFindings(locale,await collectPage(page,contentIndexRules(locale)),{url:`/${locale}/fixes`,allowed:contentAllowed(locale)});
+    assert.deepEqual(indexFindings,[],`${locale} content index`);
+    contentResults.push({locale,state:'index',status:'PASS'});snapshots++;
+    if (['en','ko'].includes(locale)) {
+      const fix = fixes[0];
+      const articleResponse = await page.goto(`${base}/${locale}/fixes/${fix.slug}`,{waitUntil:'networkidle'});
+      assert.equal(articleResponse.status(),200,`${locale} article status`);
+      const articleFindings = contentPageFindings(locale,await collectPage(page,contentArticleRules(locale,fix)),{url:`/${locale}/fixes/${fix.slug}`,allowed:contentAllowed(locale)});
+      assert.deepEqual(articleFindings,[],`${locale} content article`);
+      contentResults.push({locale,state:'article',status:'PASS'});snapshots++;
+    }
+    assert.deepEqual(errors,[],'runtime/assets');
+  } catch(error) { contentResults.push({locale,status:'FAIL',error:error.message}); failures.push({locale,page:'content',error:error.message}); }
+  await page.close();
+  console.log(`${contentResults.at(-1).status} content ${locale}: ${contentResults.at(-1).error ?? 'locale chrome, article text provenance and language attributes'}`);
+}
 } finally {await browser.close();}
-writeFileSync(`${directory}/language-leakage-results.json`,JSON.stringify({status:failures.length?'FAIL':'PASS',valueCount,sourceFindings,valueFindings,snapshots,switches,negativeControls,results,failures},null,2));
+writeFileSync(`${directory}/language-leakage-results.json`,JSON.stringify({status:failures.length?'FAIL':'PASS',valueCount,sourceFindings,valueFindings,snapshots,switches,negativeControls,results,contentResults,failures},null,2));
 assert.deepEqual(failures,[],'language leakage blocks I18N QA');
 console.log(`Language leakage QA PASS: ${results.length} viewports, ${snapshots} DOM snapshots, ${switches} actual switches, negative-control mutations detected.`);

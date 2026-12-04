@@ -1,0 +1,275 @@
+{
+  "category": "printer-scanner",
+  "brand": "Canon",
+  "fixes": [
+    {
+      "slug": "canon-pixma-5b00-ink-absorber",
+      "topic": "error-code",
+      "risk": "medium",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Canon",
+          "title": "PIXMA TS4000 series support code 5B00",
+          "url": "https://ij.manual.canon/ij/webmanual/SupportCode/SUPC/supc.html?code=5B00&lng=en&model=TS4000+series",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "publisher": "Canon",
+          "title": "Ink absorber full",
+          "url": "https://my.canon/en/support/8201286500",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Canon PIXMA shows 5B00: the ink absorber is full",
+        "symptom": "The printer stops printing and the panel or computer shows 5B00, and on some models the message Contact service center. Canon explains that the ink absorber, which holds ink used during cleaning, is full.",
+        "appliesTo": "Canon PIXMA and MAXIFY inkjet models that display support code 5B00. The code page linked here is the TS4000 series; Canon publishes the same code for other models with model-specific wording.",
+        "before": [
+          "Do not reset or bypass the ink absorber counter: that can lead to ink overflow inside the printer.",
+          "Do not turn the printer on its side or upside down; ink can leak.",
+          "Copy the exact code and model name before contacting the service centre."
+        ],
+        "causes": [
+          "The ink absorber has absorbed its designed capacity of ink from cleaning cycles.",
+          "Repeated deep cleaning has filled the absorber faster.",
+          "The printer's maintenance counter reached its service limit."
+        ],
+        "checks": [
+          "Confirm the code is 5B00 and not 1700 or another absorber-related code.",
+          "Check whether scanning still works: Canon documents that scanning may remain possible after pressing Stop.",
+          "Note the approximate number of cleaning cycles you have run recently."
+        ],
+        "steps": [
+          "To print or copy, stop here: the absorber needs replacement, and Canon states the printer cannot print until it is replaced. Contact Canon or the dealer for repair.",
+          "To scan, press the printer's Stop button when scanning from the operation panel; Canon documents that scanning then becomes available.",
+          "Alternatively, scan from a computer, phone or tablet with the scanning app.",
+          "When transporting the printer for repair, keep it upright and follow Canon's moving precautions."
+        ],
+        "rollback": "There is no user-side reset that safely restores printing. Restoring power leaves the printer in the same state.",
+        "escalate": "Replacement of the ink absorber is a service procedure. Do not open the printer casing or run maintenance-mode counter resets.",
+        "searchTerms": [
+          "5B00",
+          "ink absorber",
+          "잉크 흡수체",
+          "PIXMA",
+          "contact service center"
+        ]
+      },
+      "ko": {
+        "title": "캐논 PIXMA에 5B00이 표시됩니다: 잉크 흡수체가 가득 찼습니다",
+        "symptom": "인쇄가 멈추고 패널이나 컴퓨터에 5B00, 일부 모델에서는 '서비스 센터에 문의' 메시지가 표시됩니다. 캐논은 청소 과정에서 쓰인 잉크를 받는 잉크 흡수체가 가득 찼다고 설명합니다.",
+        "appliesTo": "5B00 지원 코드가 표시되는 캐논 PIXMA 및 MAXIFY 잉크젯 모델. 여기 연결된 코드 페이지는 TS4000 시리즈이며, 캐논은 다른 모델에도 표현만 다를 뿐 같은 코드를 안내합니다.",
+        "before": [
+          "잉크 흡수체 카운터를 초기화하거나 우회하지 마세요. 프린터 안에서 잉크가 넘칠 수 있습니다.",
+          "프린터를 옆으로 눕히거나 뒤집지 마세요. 잉크가 샐 수 있습니다.",
+          "서비스 센터에 문의하기 전에 정확한 코드와 모델명을 적어 두세요."
+        ],
+        "causes": [
+          "청소 주기에서 나온 잉크가 잉크 흡수체의 설계 용량까지 찼습니다.",
+          "강력 청소를 반복해 흡수체가 더 빨리 찼습니다.",
+          "프린터의 유지보수 카운터가 서비스 한도에 도달했습니다."
+        ],
+        "checks": [
+          "코드가 1700 등 다른 흡수체 관련 코드가 아니라 5B00인지 확인하세요.",
+          "스캔이 여전히 되는지 확인하세요. 캐논은 정지 버튼을 누르면 스캔이 가능할 수 있다고 안내합니다.",
+          "최근에 청소를 몇 번 했는지 대략 기억해 두세요."
+        ],
+        "steps": [
+          "인쇄나 복사를 하려면 여기서 멈춥니다. 흡수체 교체가 필요하고, 캐논은 교체 전까지 인쇄할 수 없다고 밝힙니다. 캐논이나 구입처에 수리를 요청하세요.",
+          "스캔을 하려면 조작 패널에서 스캔할 때 정지 버튼을 누릅니다. 그러면 스캔이 가능하다고 캐논이 안내합니다.",
+          "또는 컴퓨터, 스마트폰, 태블릿의 스캔 앱으로 스캔합니다.",
+          "수리를 위해 옮길 때는 세워서 옮기고 캐논의 이동 주의사항을 따르세요."
+        ],
+        "rollback": "사용자가 직접 초기화해서 인쇄를 안전하게 되살리는 방법은 없습니다. 전원을 다시 넣어도 상태는 같습니다.",
+        "escalate": "잉크 흡수체 교체는 서비스 절차입니다. 본체를 열거나 유지보수 모드 카운터 초기화를 하지 마세요.",
+        "searchTerms": [
+          "5B00",
+          "잉크 흡수체",
+          "잉크 흡수체 가득",
+          "PIXMA",
+          "서비스 센터"
+        ]
+      }
+    },
+    {
+      "slug": "canon-pixma-5100-carriage-error",
+      "topic": "error-code",
+      "risk": "low",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Canon",
+          "title": "PIXMA TS4000 series support code 5100",
+          "url": "https://ij.manual.canon/ij/webmanual/SupportCode/SUPC/supc.html?code=5100&lng=en&model=TS4000+series",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Canon PIXMA shows 5100: printer error",
+        "symptom": "The printer reports 5100 and stops. Canon describes it as a printer error where the carriage that holds the cartridges cannot move freely, or a cartridge is not seated.",
+        "appliesTo": "Canon PIXMA inkjet models that document support code 5100, including the TS4000 series linked here. Wording differs slightly by model.",
+        "before": [
+          "Cancel printing and switch the printer off before opening any cover.",
+          "Do not touch the clear film or the white belt inside: scratching them can damage the printer.",
+          "Keep shipping tape and protective material away from the carriage path."
+        ],
+        "causes": [
+          "Jam or obstruction in the path of the FINE cartridge holder.",
+          "Cartridges not pushed down until the locking cover clicks.",
+          "Protective material or tape still in place after moving the printer.",
+          "A carriage or drive fault that remains after the checks."
+        ],
+        "checks": [
+          "Check whether you moved or transported the printer recently.",
+          "Open the cover with the printer off and look for paper or tape in the carriage path.",
+          "Confirm each cartridge is seated and its locking cover is down."
+        ],
+        "steps": [
+          "Press Stop to cancel printing.",
+          "Turn the printer off.",
+          "Open the cover and remove any protective material, tape or jammed paper blocking the cartridge holder.",
+          "Press the FINE cartridges down until the locking cover clicks into place.",
+          "Turn the printer back on and print a test page."
+        ],
+        "rollback": "No setting is changed; if the printer still reports 5100 after the checks, the previous state returns on power-up.",
+        "escalate": "If the error returns after removing obstructions and reseating cartridges, contact a Canon service centre. Do not force the carriage by hand.",
+        "searchTerms": [
+          "5100",
+          "carriage",
+          "print head holder",
+          "FINE cartridge",
+          "TS4000"
+        ]
+      },
+      "ko": {
+        "title": "캐논 PIXMA에 5100이 표시됩니다: 프린터 오류",
+        "symptom": "프린터에 5100이 표시되고 멈춥니다. 캐논은 카트리지를 싣는 캐리지가 자유롭게 움직이지 못하거나 카트리지가 제대로 장착되지 않은 프린터 오류로 설명합니다.",
+        "appliesTo": "5100 지원 코드를 문서화한 캐논 PIXMA 잉크젯 모델. 여기 연결된 TS4000 시리즈를 포함하며 모델에 따라 표현이 조금 다릅니다.",
+        "before": [
+          "덮개를 열기 전에 인쇄를 취소하고 프린터 전원을 끄세요.",
+          "안쪽의 투명 필름과 흰색 벨트를 만지지 마세요. 긁히면 프린터가 손상될 수 있습니다.",
+          "운송 테이프나 보호재가 캐리지 경로에 남아 있지 않게 하세요."
+        ],
+        "causes": [
+          "FINE 카트리지 홀더 경로에 걸림이나 장애물이 있음.",
+          "카트리지가 잠금 덮개가 딸깍 소리 날 때까지 눌러지지 않음.",
+          "프린터를 옮긴 뒤 보호재나 테이프가 남아 있음.",
+          "확인 후에도 남는 캐리지나 구동부 고장."
+        ],
+        "checks": [
+          "최근에 프린터를 옮기거나 운송했는지 확인하세요.",
+          "전원을 끈 상태에서 덮개를 열고 캐리지 경로에 용지나 테이프가 있는지 보세요.",
+          "카트리지가 모두 제자리에 있고 잠금 덮개가 내려가 있는지 확인하세요."
+        ],
+        "steps": [
+          "정지 버튼을 눌러 인쇄를 취소합니다.",
+          "프린터 전원을 끕니다.",
+          "덮개를 열고 카트리지 홀더를 막는 보호재, 테이프, 걸린 용지를 제거합니다.",
+          "FINE 카트리지를 잠금 덮개가 딸깍 소리 날 때까지 눌러 장착합니다.",
+          "프린터 전원을 다시 켜고 시험 인쇄를 합니다."
+        ],
+        "rollback": "설정은 바뀌지 않습니다. 확인 후에도 5100이 나오면 전원을 켤 때 이전 상태로 돌아갑니다.",
+        "escalate": "장애물을 치우고 카트리지를 다시 장착해도 오류가 반복되면 캐논 서비스 센터에 문의하세요. 캐리지를 손으로 억지로 밀지 마세요.",
+        "searchTerms": [
+          "5100",
+          "캐리지",
+          "프린트 헤드 홀더",
+          "FINE 카트리지",
+          "TS4000"
+        ]
+      }
+    },
+    {
+      "slug": "canon-pixma-2801-adf-jam",
+      "topic": "scanner",
+      "risk": "low",
+      "confidence": "high",
+      "retrieved": "2026-12-04",
+      "sources": [
+        {
+          "publisher": "Canon",
+          "title": "PIXMA TR8500 series support code 2801 - document jammed in the ADF",
+          "url": "https://ij.manual.canon/ij/webmanual/ErrorCode/TR8500%20series/EN/ERR/2801.html",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "en": {
+        "title": "Canon PIXMA shows 2801: document jammed in the ADF",
+        "symptom": "Scanning or copying from the automatic document feeder stops and the printer shows 2801. Canon defines it as a document jammed inside the ADF.",
+        "appliesTo": "Canon PIXMA models with an automatic document feeder that document support code 2801, such as the TR8500 series linked here.",
+        "before": [
+          "Do not open the document cover while a document is jammed; the sheet may tear.",
+          "If a fax is being sent or received, or a fax is stored in memory, do not unplug the printer: stored faxes can be deleted.",
+          "Use the platen glass for small or thick originals that the ADF cannot feed."
+        ],
+        "causes": [
+          "A page pulled in at an angle or a stack loaded beyond the ADF limit.",
+          "Small media such as photo or card size that the ADF is not designed to feed.",
+          "Paper dust, staples or a torn corner inside the ADF path.",
+          "High or low humidity making the pages stick together."
+        ],
+        "checks": [
+          "Check the panel for a remaining-document message after pressing Stop.",
+          "Note whether the jam is at the feed side or the output side of the ADF.",
+          "Check the number of pages loaded against the ADF capacity."
+        ],
+        "steps": [
+          "If printing is in progress, press Stop.",
+          "Turn the printer off.",
+          "If a multi-page document is loaded, remove the pages other than the jammed one and open the document feeder cover.",
+          "Pull the jammed document out of the ADF.",
+          "Close the document feeder cover, turn the printer on, and rescan from the first page."
+        ],
+        "rollback": "Closing the cover and powering on returns the printer to normal; no setting changes.",
+        "escalate": "If the document will not come out, tears inside, or the jam returns, contact a Canon service centre.",
+        "searchTerms": [
+          "2801",
+          "ADF",
+          "document jam",
+          "자동 문서 공급기",
+          "TR8500"
+        ]
+      },
+      "ko": {
+        "title": "캐논 PIXMA에 2801이 표시됩니다: 자동 문서 공급기(ADF)에 원고가 걸렸습니다",
+        "symptom": "자동 문서 공급기로 스캔하거나 복사하다가 멈추고 2801이 표시됩니다. 캐논은 ADF 안에 원고가 걸린 상태로 설명합니다.",
+        "appliesTo": "2801 지원 코드를 문서화한 자동 문서 공급기 장착 캐논 PIXMA 모델. 여기 연결된 TR8500 시리즈를 포함합니다.",
+        "before": [
+          "원고가 걸린 상태에서 문서 덮개를 열지 마세요. 원고가 찢어질 수 있습니다.",
+          "팩스 송수신 중이거나 메모리에 팩스가 저장되어 있으면 전원 코드를 빼지 마세요. 저장된 팩스가 지워질 수 있습니다.",
+          "ADF가 공급하지 못하는 작은 원고나 두꺼운 원고는 원고대 유리를 사용하세요."
+        ],
+        "causes": [
+          "원고가 비뚤게 들어갔거나 ADF 적재 한도를 넘겨 쌓은 경우.",
+          "사진 크기나 카드 크기처럼 ADF가 공급하도록 설계되지 않은 작은 원고.",
+          "ADF 경로 안의 종이 가루, 스테이플러 심, 찢어진 모서리.",
+          "습도가 높거나 낮아 원고가 서로 달라붙는 경우."
+        ],
+        "checks": [
+          "정지 버튼을 누른 뒤 패널에 남은 원고 안내가 있는지 확인하세요.",
+          "걸림이 공급 쪽인지 배출 쪽인지 확인하세요.",
+          "넣은 원고 매수가 ADF 적재량을 넘지 않는지 확인하세요."
+        ],
+        "steps": [
+          "인쇄 중이면 정지 버튼을 누릅니다.",
+          "프린터 전원을 끕니다.",
+          "여러 장을 넣었다면 걸린 장을 제외한 원고를 빼고 문서 공급기 덮개를 엽니다.",
+          "걸린 원고를 ADF에서 빼냅니다.",
+          "문서 공급기 덮개를 닫고 전원을 켠 뒤 첫 장부터 다시 스캔합니다."
+        ],
+        "rollback": "덮개를 닫고 전원을 켜면 정상 상태로 돌아가며 설정은 바뀌지 않습니다.",
+        "escalate": "원고가 빠지지 않거나 안쪽에서 찢어졌거나 걸림이 반복되면 캐논 서비스 센터에 문의하세요.",
+        "searchTerms": [
+          "2801",
+          "ADF",
+          "원고 걸림",
+          "자동 문서 공급기",
+          "TR8500"
+        ]
+      }
+    }
+  ]
+}

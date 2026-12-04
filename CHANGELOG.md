@@ -4,6 +4,33 @@ All notable changes will be documented here. The project has not released a vers
 
 ## Unreleased
 
+## Printer & scanner knowledge slice — 2026-12-04
+
+### Added
+
+- `content/fixes/{hp,canon,brother,epson}.json`: 17 guides built from 18 official manufacturer
+  documents, each with scope, risk, confidence, retrieval date, sources and English/Korean text.
+- `/[locale]/fixes` (15 locales) and `/[locale]/fixes/[slug]` (en/ko) with topic filters, related
+  guides, source lists and BEFORE YOU FIX™ safety sections.
+- Homepage search now matches approved guides locally; the Printers & Office card opens the section.
+- `radar/` discovery pipeline (allowlist, robots check, hash, dedupe, reviewer queue, killswitch,
+  budget, retry/backoff) and `radar/workflows/radar-collect.yml` (artifact only, no push; copy into `.github/workflows/` to activate).
+- AdSense: `lib/ad-config.ts`, `app/ads.txt`, `components/ad-slot.tsx`, `components/adsense-script.tsx`,
+  `.env.example` — fail-closed, disabled by default.
+- `reports/docs-code-consistency.md` mapping each documentation claim to code and a real check.
+
+### Changed
+
+- `lib/translations.json`: new `content` namespace in all 15 locales.
+- `scripts/language-leakage-qa.mjs` / `language-leakage-dom.mjs`: content-route scenarios, content
+  provenance checks, `QA_WIDTHS`/`QA_LOCALES` for scoped runs; new pages registered in `coveredPages`.
+
+### Verified
+
+- typecheck, biome lint, production build (70 static pages), static i18n gate (15 locales, 1,980 values),
+  HTTP checks for new routes, `/ads.txt`, `/sitemap.xml`, and one real RADAR run.
+- Browser suites were not run here: Chromium cannot start without libnspr4/libnss3 in this container.
+
 ### Added
 
 - Initial FIX WORLD repository foundation and product, architecture, security, quality, operations, growth, and governance documentation.

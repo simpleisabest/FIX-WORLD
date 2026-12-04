@@ -1,8 +1,41 @@
+"use client";
+
+import { useEffect } from "react";
 import { adConfig } from "@/lib/ad-config";
 
-// Reserved after the main content, outside the search/CTA interaction region.
-// No advertising provider, script, request, or placeholder is enabled.
+declare global {
+  interface Window {
+    adsbygoogle?: unknown[];
+  }
+}
+
+// One placement today: after the article body, outside the search/answer region.
+// Fail-closed: nothing renders or loads unless an operator enabled ads and set a slot.
 export function AdSlot({ placement, label }: { placement: "after-content"; label: string }) {
-  if (!adConfig.adsEnabled) return null;
-  return <aside data-ad-slot={placement} aria-label={label} />;
+  const slot = adConfig.slots[placement];
+
+  useEffect(() => {
+    if (!adConfig.adsEnabled || !slot) return;
+    try {
+      window.adsbygoogle ??= [];
+      window.adsbygoogle.push({});
+    } catch {
+      // A blocked or duplicate push must never break the page.
+    }
+  }, [slot]);
+
+  if (!adConfig.adsEnabled || !slot) return null;
+
+  return (
+    <aside className="ad-slot" aria-label={label} data-ad-slot={placement}>
+      <ins
+        className="adsbygoogle"
+        style={{ display: "block" }}
+        data-ad-client={adConfig.client}
+        data-ad-slot={slot}
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      />
+    </aside>
+  );
 }
