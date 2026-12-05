@@ -75,7 +75,7 @@ try {
       const alternates = Object.fromEntries(data.alternates);
       for (const target of locales) assert.equal(alternates[target], `https://fixworld.app/${target}`, `hreflang ${target}`);
       assert.equal(alternates["x-default"], "https://fixworld.app/en"); assert.equal(data.og, ogLocales[locale]);
-      assert.ok(data.robots.includes("noindex")); assert.equal(data.footerBackground, "rgb(255, 255, 255)");
+      assert.ok(data.robots.includes("index") && data.robots.includes("follow") && !data.robots.includes("noindex")); assert.equal(data.footerBackground, "rgb(255, 255, 255)");
       assert.equal(data.brokenAnchors, 0); assert.equal(data.duplicateIds, 0); assert.equal(data.overflow, false, "horizontal overflow"); assert.ok(data.cls <= .01, `CLS ${data.cls}`);
       assert.equal(await page.locator('h1').innerText(), t.title);
       assert.equal(await page.locator('.hero__question').innerText(), t.question);

@@ -4,6 +4,7 @@ import Link from "next/link";
 import "../globals.css";
 import "./blog.css";
 import { blogChrome, blogIndexingEnabled } from "@/lib/content/blog";
+import { OperatorLegal } from "@/components/operator-legal";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://fixworld.app"),
@@ -45,6 +46,7 @@ export default function BlogLayout({ children }: Readonly<{ children: React.Reac
             <div className="container">
               <p>{blogChrome.siteName}</p>
               <p className="blog-footer__note">{blogChrome.disclosure}</p>
+              <OperatorLegal locale="ko" className="blog-footer__operator" />
             </div>
           </footer>
         </div>

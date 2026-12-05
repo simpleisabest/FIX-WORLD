@@ -94,6 +94,9 @@ export function renderedFindings(locale, snapshot) {
     record(scriptIssue(locale,item.actual ?? '') ?? (locale !== 'en' && normalize(item.actual ?? '') === normalize(dictionaryMaps.en.get(item.key) ?? '') ? 'FALLBACK_LEAK' : 'WRONG_TRANSLATION_VALUE'),item.actual,item.selector,item.key);
   }
   for (const item of snapshot.text) {
+    // Operator identity (lib/operator.json) is legal disclosure, not translatable UI copy:
+    // the Korean form on /ko and the English form elsewhere are both fixed by the representative.
+    if (item.locator === 'p.footer__operator-line') continue;
     let text = normalize(item.text);
     if (item.code && catalogue.some(language => language.code === text)) continue;
     const native = catalogue.find(language => language.code === item.lang && language.nativeName === text);
@@ -179,6 +182,9 @@ export function contentPageFindings(locale, snapshot, { url, allowed = [] }) {
     if (normalize(item.actual ?? '') !== normalize(item.expected ?? '')) record(scriptIssue(locale, item.actual ?? '') ?? 'WRONG_TRANSLATION_VALUE', item.actual, item.selector, item.key);
   }
   for (const item of snapshot.text) {
+    // Operator identity (lib/operator.json) is legal disclosure, not translatable UI copy:
+    // the Korean form on /ko and the English form elsewhere are both fixed by the representative.
+    if (item.locator === 'p.footer__operator-line') continue;
     let text = normalize(item.text);
     const native = catalogue.find((language) => language.code === item.lang && language.nativeName === text);
     if (native && (item.option || item.summary && item.lang === locale)) continue;

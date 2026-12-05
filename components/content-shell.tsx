@@ -3,6 +3,7 @@ import { brandConfig } from "@/lib/brand-config";
 import type { Messages } from "@/lib/messages";
 import { Brand } from "./brand";
 import { LanguageSelector } from "./language-selector";
+import { OperatorLegal } from "./operator-legal";
 
 export function ContentHeader({ locale, t }: { locale: Locale; t: Messages }) {
   return (
@@ -17,7 +18,7 @@ export function ContentHeader({ locale, t }: { locale: Locale; t: Messages }) {
   );
 }
 
-export function ContentFooter({ t }: { t: Messages }) {
+export function ContentFooter({ t, locale }: { t: Messages; locale: string }) {
   return (
     <footer className="footer">
       <div className="container footer__top">
@@ -43,6 +44,7 @@ export function ContentFooter({ t }: { t: Messages }) {
         </nav>
       </div>
       <div className="container footer__bottom">
+        <OperatorLegal locale={locale} />
         <p className="footer__legal">© {new Date().getFullYear()} {t.copyright}</p>
       </div>
     </footer>
