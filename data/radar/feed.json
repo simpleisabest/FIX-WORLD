@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T18:44:44.349Z",
+  "generatedAt": "2026-12-05T19:34:30.461Z",
   "timezone": "UTC",
   "policy": {
     "retentionDays": 180,
@@ -15,7 +15,7 @@
       "robotsResult": "Disallows /api/ and /embed/ for every crawler. The public incident history feed is allowed.",
       "termsNote": "Statuspage publishes this feed for subscription. We store the incident headline, state, timestamp and link only, never update text.",
       "status": "ok",
-      "checkedAt": "2026-12-05T18:44:44.352Z",
+      "checkedAt": "2026-12-05T19:34:30.462Z",
       "itemCount": 12
     },
     {
@@ -26,7 +26,7 @@
       "robotsResult": "Disallows /api/ and /embed/ for every crawler. The public incident history feed is allowed.",
       "termsNote": "Published for subscription; headline, state, timestamp and link only.",
       "status": "ok",
-      "checkedAt": "2026-12-05T18:44:45.505Z",
+      "checkedAt": "2026-12-05T19:34:31.798Z",
       "itemCount": 12
     },
     {
@@ -37,7 +37,7 @@
       "robotsResult": "Disallows /api/ and /embed/ for every crawler. The public incident history feed is allowed.",
       "termsNote": "Statuspage publishes this feed for subscription. Headline, state, timestamp and link only.",
       "status": "ok",
-      "checkedAt": "2026-12-05T18:44:46.589Z",
+      "checkedAt": "2026-12-05T19:34:33.123Z",
       "itemCount": 12
     },
     {
@@ -48,7 +48,7 @@
       "robotsResult": "Allows every path for every crawler.",
       "termsNote": "Published for subscription; headline, state, timestamp and link only.",
       "status": "ok",
-      "checkedAt": "2026-12-05T18:44:47.687Z",
+      "checkedAt": "2026-12-05T19:34:34.336Z",
       "itemCount": 0
     },
     {
@@ -59,7 +59,7 @@
       "robotsResult": "No robots.txt is published (404), so no path is restricted; the health feed is documented for subscription.",
       "termsNote": "The feed carries the service headline, region code, timestamp and permalink. Update prose is not stored.",
       "status": "ok",
-      "checkedAt": "2026-12-05T18:44:48.816Z",
+      "checkedAt": "2026-12-05T19:34:35.600Z",
       "itemCount": 2
     },
     {
@@ -70,7 +70,7 @@
       "robotsResult": "The default group lists a few shop and region paths; the system status data path is not restricted.",
       "termsNote": "The status data file is the public source behind Apple's status page. We keep the short official message, state, timestamp and service name.",
       "status": "ok",
-      "checkedAt": "2026-12-05T18:44:49.856Z",
+      "checkedAt": "2026-12-05T19:34:36.921Z",
       "itemCount": 1
     },
     {
@@ -81,7 +81,7 @@
       "robotsResult": "Allows the /security section for every crawler.",
       "termsNote": "Canonical security notices published with a sitemap. We keep the notice number, package name, date and link.",
       "status": "ok",
-      "checkedAt": "2026-12-05T18:44:50.941Z",
+      "checkedAt": "2026-12-05T19:34:38.162Z",
       "itemCount": 10
     },
     {
@@ -92,7 +92,7 @@
       "robotsResult": "Allows every path except /search and /share-widget.",
       "termsNote": "Official release announcement feed. Only stable-channel post titles, dates and links are kept.",
       "status": "ok",
-      "checkedAt": "2026-12-05T18:44:52.553Z",
+      "checkedAt": "2026-12-05T19:34:39.907Z",
       "itemCount": 4
     },
     {
@@ -103,7 +103,7 @@
       "robotsResult": "No robots.txt is published for the API host (404); the REST API is documented for programmatic reads.",
       "termsNote": "Official release list from the source repository API (documented terms). We keep tag, release name, date and link.",
       "status": "ok",
-      "checkedAt": "2026-12-05T18:44:54.186Z",
+      "checkedAt": "2026-12-05T19:34:41.391Z",
       "itemCount": 1
     },
     {
@@ -114,7 +114,7 @@
       "robotsResult": "The robots file restricts /core/, /profiles/ and a few README paths; the feeds directory is not restricted.",
       "termsNote": "U.S. government work published for public reuse. We keep CVE id, vendor, product, name, date added and a NVD link.",
       "status": "ok",
-      "checkedAt": "2026-12-05T18:44:55.292Z",
+      "checkedAt": "2026-12-05T19:34:42.900Z",
       "itemCount": 12
     }
   ],
