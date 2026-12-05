@@ -208,9 +208,14 @@ try {
   const sitemapResponse = await page.request.get(`${baseUrl}/sitemap.xml`); assert.equal(sitemapResponse.status(),200);
   const xml = await sitemapResponse.text();
   const entries = await page.evaluate((text) => [...new DOMParser().parseFromString(text, 'application/xml').getElementsByTagName('url')].map((url) => ({ loc: url.getElementsByTagName('loc')[0].textContent, languages: [...url.getElementsByTagNameNS('http://www.w3.org/1999/xhtml','link')].map((link) => [link.getAttribute('hreflang'),link.getAttribute('href')]) })), xml);
-  assert.equal(entries.length,15);
+  // 15 locale entries keep their 16 reciprocal alternates; the Korean guide section
+  // adds its own URLs without hreflang and is covered by scripts/blog-qa.mjs.
+  const localeEntries = entries.filter((item) => !item.loc.includes('/blog'));
+  const blogEntries = entries.filter((item) => item.loc.includes('/blog'));
+  assert.equal(localeEntries.length,15);
+  assert.equal(blogEntries.length,5);
   for (const locale of locales) {
-    const entry = entries.find((item) => item.loc === `https://fixworld.app/${locale}`); assert.ok(entry); assert.equal(entry.languages.length,16);
+    const entry = localeEntries.find((item) => item.loc === `https://fixworld.app/${locale}`); assert.ok(entry); assert.equal(entry.languages.length,16);
     const languages = Object.fromEntries(entry.languages); for (const target of locales) assert.equal(languages[target],`https://fixworld.app/${target}`); assert.equal(languages['x-default'],'https://fixworld.app/en');
   }
   console.log('PASS: 15 actual language-switch navigations, Sitemap reciprocal alternates, root default, unknown 404, Chinese redirects');

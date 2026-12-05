@@ -48,6 +48,6 @@ try {
     await page.close();console.log(`PASS Universal ${locale} ${width}px: picker/search, unavailable state, preference, detection, RTL, noindex boundary, keyboard, accessibility, no transport`);
   }
   const page=await browser.newPage();assert.equal((await page.goto(`${base}/th`)).status(),404);
-  const sitemap=await (await page.request.get(`${base}/sitemap.xml`)).text();assert.equal((sitemap.match(/<loc>/g)??[]).length,15);assert.ok(!sitemap.includes('/th<'));
+  const sitemap=await (await page.request.get(`${base}/sitemap.xml`)).text();const locs=(sitemap.match(/<loc>/g)??[]).length;const blogLocs=sitemap.split('<loc>').slice(1).filter((entry)=>entry.startsWith('https://fixworld.app/blog')).length;assert.equal(locs,20);assert.equal(blogLocs,5);assert.ok(!sitemap.includes('/th<'));
 }finally{await browser.close();}
 console.log('Universal browser QA PASS: 45 modal states, no extra indexed routes, Core 15 retained.');
