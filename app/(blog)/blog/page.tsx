@@ -1,0 +1,62 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { blogChrome, blogIndexJsonLd, postPath, sortedPosts } from "@/lib/content/blog";
+import { JsonLd } from "@/components/json-ld";
+
+export const metadata: Metadata = {
+  title: { absolute: blogChrome.titleDefault },
+  description: blogChrome.indexLead,
+  alternates: { canonical: "/blog" },
+  openGraph: { type: "website", url: "/blog", title: blogChrome.titleDefault, description: blogChrome.indexLead, siteName: blogChrome.siteName, locale: "ko_KR" },
+};
+
+function readableDate(date: string) {
+  return date.replaceAll("-", ".");
+}
+
+export default function BlogIndexPage() {
+  const posts = sortedPosts();
+  return (
+    <>
+      <JsonLd data={blogIndexJsonLd()} />
+      <div className="container blog-index">
+        <header className="blog-hero">
+          <p className="eyebrow">{blogChrome.indexEyebrow}</p>
+          <h1>{blogChrome.indexTitle}</h1>
+          <p>{blogChrome.indexLead}</p>
+          <div className="blog-meta">
+            <span>
+              {posts.length}
+              {blogChrome.indexCountLabel}
+            </span>
+            <span>{blogChrome.indexUpdatedLabel} 2026.12.05</span>
+          </div>
+        </header>
+
+        <ul className="blog-grid">
+          {posts.map((post) => (
+            <li key={post.slug} className="blog-card">
+              <span className="blog-card__cat">{post.category}</span>
+              <h2>
+                <Link href={postPath(post.slug)}>{post.title}</Link>
+              </h2>
+              <p>{post.description}</p>
+              <div className="blog-card__meta">
+                <span>{readableDate(post.publishedAt)}</span>
+                <span>
+                  {post.readingMinutes}
+                  {blogChrome.minutesLabel} {blogChrome.readLabel}
+                </span>
+              </div>
+              <Link className="blog-card__more" href={postPath(post.slug)}>
+                {blogChrome.readMore}
+              </Link>
+            </li>
+          ))}
+        </ul>
+
+        <p className="blog-notice">{blogChrome.disclosure}</p>
+      </div>
+    </>
+  );
+}

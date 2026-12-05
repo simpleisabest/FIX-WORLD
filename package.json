@@ -22,6 +22,7 @@
     "qa:universal": "node scripts/universal-browser-qa.mjs",
     "qa:customer-copy": "node scripts/customer-copy-qa.mjs",
     "qa:language-leakage": "node scripts/language-leakage-qa.mjs",
+    "qa:blog": "node scripts/blog-qa.mjs",
     "prebuild": "node scripts/language-leakage-qa.mjs --static-only"
   },
   "dependencies": {
