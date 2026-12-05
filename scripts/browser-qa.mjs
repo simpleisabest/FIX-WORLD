@@ -38,8 +38,10 @@ mkdirSync(artifactDir, { recursive: true });
 const samples = { en:'Windows update error', ko:'LG 세탁기 OE 오류', ja:'プリンター エラー', es:'error de conexión', pt:'erro de conexão', de:'Verbindungsfehler', fr:'erreur de connexion', 'zh-CN':'打印机连接错误', 'zh-TW':'印表機連線錯誤', hi:'कनेक्शन त्रुटि', id:'kesalahan koneksi', it:'errore di connessione', vi:'lỗi kết nối', ar:'خطأ في الاتصال', ru:'ошибка подключения' };
 const ogLocales = { en:"en_US", ko:"ko_KR", ja:"ja_JP", es:"es_ES", pt:"pt_BR", de:"de_DE", fr:"fr_FR", "zh-CN":"zh_CN", "zh-TW":"zh_TW", hi:"hi_IN", id:"id_ID", it:"it_IT", vi:"vi_VN", ar:"ar_AR", ru:"ru_RU" };
 const viewports = [{ name: "mobile", width: 390, height: 812 }, { name: "tablet", width: 768, height: 1000 }, { name: "desktop", width: 1440, height: 1000 }];
+// Scoped local runs are allowed; CI runs the full 15x3 matrix by default.
+const runLocales = process.env.QA_LOCALES ? process.env.QA_LOCALES.split(',') : locales;
 try {
-  for (const locale of locales) for (const viewport of viewports) {
+  for (const locale of runLocales) for (const viewport of viewports) {
     const name = `${viewport.name}-${locale}`;
     const t = dictionaries[locale];
     const page = await browser.newPage({ reducedMotion: 'reduce', viewport: { width: viewport.width, height: viewport.height } });
@@ -166,11 +168,25 @@ try {
       const contentIssues = await page.evaluate(() => {
         const body = document.body.innerText;
         const clipping = [...document.querySelectorAll('button,.desktop-nav,.category-card,.footer-navigation,.search-box,.language-link')].filter((item) => item.clientWidth > 0 && item.scrollWidth > item.clientWidth + 2).map((item) => item.className);
-        return { leakage: /undefined|null|\[object Object\]|hero\.title|search\.placeholder|footer\.contact|\uFFFD|\u25A1/.test(body), clipping, ads: document.querySelectorAll('[data-ad-slot],ins.adsbygoogle,iframe[src*="doubleclick"]').length };
+        // The AdSense loader always runs for publisher verification, and Google injects a
+        // hidden noablate <ins> plus two hidden iframes even when no unit is enabled. The
+        // policy is that no ad *surface* and no authored unit may reach the page, so count
+        // what is visible (or carries our data-ad-client/data-ad-slot) rather than the
+        // loader's zero-size scaffolding.
+        const adSelector = '[data-ad-slot],ins.adsbygoogle,iframe[src*="doubleclick"]';
+        const adNodes = [...document.querySelectorAll(adSelector)];
+        const visibleAds = adNodes.filter((node) => {
+          const rect = node.getBoundingClientRect();
+          const style = getComputedStyle(node);
+          return rect.width > 0 && rect.height > 0 && style.display !== 'none' && style.visibility !== 'hidden';
+        }).length;
+        const authoredAds = document.querySelectorAll('[data-ad-slot],ins.adsbygoogle[data-ad-client]').length;
+        return { leakage: /undefined|null|\[object Object\]|hero\.title|search\.placeholder|footer\.contact|\uFFFD|\u25A1/.test(body), clipping, ads: visibleAds, adNodes: adNodes.length, authoredAds };
       });
       assert.equal(contentIssues.leakage, false, 'encoding/key leakage');
       assert.deepEqual(contentIssues.clipping, [], 'component text/button clipping');
-      assert.equal(contentIssues.ads, 0, 'disabled advertisements expose nothing');
+      assert.equal(contentIssues.ads, 0, 'no visible advertisement surface');
+      assert.equal(contentIssues.authoredAds, 0, 'no ad unit rendered while units are disabled');
       const session = await page.context().newCDPSession(page);
       await session.send('DOM.enable'); await session.send('CSS.enable');
       const { root } = await session.send('DOM.getDocument');

@@ -16,6 +16,11 @@ All notable changes will be documented here. The project has not released a vers
 
 - `app/[locale]/layout.tsx`, `app/(root)/layout.tsx`, `app/(blog)/layout.tsx`: publisher meta on
   all three root layouts; the blog and root layouts now also load the AdSense script.
+- `scripts/browser-qa.mjs`, `scripts/universal-browser-qa.mjs`, `scripts/customer-copy-qa.mjs`, `scripts/qa-report.mjs`:
+  ad gates now separate the always-on AdSense loader from ad units — no *visible* ad surface and
+  no authored unit may render, AdSense publisher endpoints (googlesyndication, doubleclick,
+  adtrafficquality, recaptcha) are allowed in the no-transport checks, and `QA_LOCALES` scopes
+  browser/universal runs locally.
 - `MONETIZATION.md`, `DECISIONS.md`, `ARCHITECTURE.md`, `FEATURES.md`, `README.md`, `ROADMAP.md`,
   `TODO.md`, `.env.example` updated to the “publisher always on, units fail-closed” state.
 

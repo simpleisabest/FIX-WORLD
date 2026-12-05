@@ -46,11 +46,21 @@ const directory = process.env.QA_ARTIFACT_DIR ?? '/tmp/fix-world-customer-copy-q
 mkdirSync(directory, { recursive: true });
 const browser = await chromium.launch({ headless: true, ...(existsSync('/usr/bin/chromium') ? { executablePath: '/usr/bin/chromium' } : {}), ...(process.env.QA_BROWSER_PROXY ? { proxy: { server: process.env.QA_BROWSER_PROXY } } : {}) });
 const results = [];
+// AdSense publisher endpoints are expected now that the loader is always served (D-015);
+// their GET and beacon POST traffic is not user input leaving the page. Any other
+// non-GET request, or a URL carrying the typed probe, still fails.
+const adsenseUrl = /^https:\/\/([a-z0-9-]+\.)*(googlesyndication\.com|doubleclick\.net|adtrafficquality\.google)\//i;
+const adsenseRecaptcha = /^https:\/\/www\.google\.com\/recaptcha\//i;
 try {
   for (const [locale, t] of Object.entries(dictionaries)) {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
     const requests = [];
-    page.on('request', request => { if (request.method() !== 'GET' || request.url().includes('E42')) requests.push(request.url()); });
+    page.on('request', request => {
+      const url = request.url();
+      if (request.url().includes('E42')) return requests.push(url);
+      if (adsenseUrl.test(url) || adsenseRecaptcha.test(url)) return;
+      if (request.method() !== 'GET') requests.push(url);
+    });
     const response = await page.goto(`${base}/${locale}`, { waitUntil: 'networkidle' });
     assert.equal(response.status(), 200);
     assert.equal(await page.locator('.search-helper').innerText(), t.searchHelper);
