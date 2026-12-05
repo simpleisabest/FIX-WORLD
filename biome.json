@@ -1,7 +1,15 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
   "files": {
-    "includes": ["**", "!!node_modules", "!!.next", "!!coverage", "!!dist", "!!build"]
+    "includes": [
+      "**",
+      "!!node_modules",
+      "!!.next",
+      "!!coverage",
+      "!!dist",
+      "!!build",
+      "!!packages/global-i18n-70"
+    ]
   },
   "linter": {
     "enabled": true,

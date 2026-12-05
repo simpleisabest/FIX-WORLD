@@ -1,12 +1,14 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
-const out=mkdtempSync(`${tmpdir()}/fw-universal-domain-`);
-execFileSync(process.execPath,['node_modules/typescript/bin/tsc','lib/universal/languages.ts','lib/universal/translation.ts','lib/universal/radar.ts','--outDir',out,'--target','es2022','--module','commonjs','--skipLibCheck','--resolveJsonModule','--esModuleInterop'],{stdio:'inherit'});
+// Shared engine: scripts/universal-domain.tsconfig.json compiles the universal layer to CommonJS
+// and resolves `global-i18n-70/locales` to packages/global-i18n-70/src/locales.ts, the same file
+// the app imports. Output stays inside node_modules/.cache so Node can resolve the engine package.
+const out=new URL('../node_modules/.cache/fw-universal-domain',import.meta.url).pathname;
+execFileSync(process.execPath,['node_modules/typescript/bin/tsc','-p','scripts/universal-domain.tsconfig.json','--outDir',out],{stdio:'inherit'});
 const require=createRequire(import.meta.url);
-const lang=require(`${out}/universal/languages.js`); const domain=require(`${out}/universal/translation.js`); const radar=require(`${out}/universal/radar.js`);
+const lang=require(`${out}/lib/universal/languages.js`); const domain=require(`${out}/lib/universal/translation.js`); const radar=require(`${out}/lib/universal/radar.js`);
 mkdirSync('/tmp/fw-universal-qa',{recursive:true});writeFileSync('/tmp/fw-universal-qa/font-catalogue.json',JSON.stringify(Object.fromEntries(lang.languageCatalog.map(item=>[item.code,{nativeName:item.nativeName}]))));
 assert.equal(lang.normalizeLanguage('<script>'),null); assert.equal(lang.normalizeLanguage('../../en'),null);
 assert.equal(lang.coreLanguage('ko-KR'),'ko');assert.equal(lang.coreLanguage('zh-Hant'),'zh-TW');
@@ -16,6 +18,9 @@ assert.equal(lang.detectLanguage({currentLocale:'ko',acceptLanguage:'th'}).sugge
 for(const code of ['he','fa','ur','az-Arab'])assert.equal(lang.languageDirection(code),'rtl');
 assert.equal(lang.languageDirection('ur-Latn'),'ltr');
 for(const query of ['Thai','ไทย','th'])assert.ok(lang.searchLanguages(query).some(item=>item.code==='th'));
+assert.equal(lang.languageCatalog.length,70,'shared 70-language registry drives the picker');
+assert.deepEqual(lang.languageCatalog.filter(item=>item.core).map(item=>item.code).sort(),['ar','de','en','es','fr','hi','id','it','ja','ko','pt','ru','vi','zh-CN','zh-TW'],'core 15 unchanged');
+assert.deepEqual(lang.languageCatalog.filter(item=>item.direction==='rtl').map(item=>item.code).sort(),['ar','fa','he','ur'],'4 RTL languages from the engine');
 assert.equal(lang.saveLanguagePreference({setItem(){throw new Error('denied');}},'th'),false);
 const text='FIX WORLD™ P0420 HTTP 404 ERR_CONNECTION_RESET 0x80070005 HTTP/2 Model X100 https://example.com';
 const content={canonicalId:'error:p0420',sourceVersion:'1',sourceHash:await domain.hashSource(text),sourceLanguage:'en',text,risk:'GREEN',identifiers:['Model X100']};
@@ -45,4 +50,4 @@ assert.equal((await new domain.TranslationService(new domain.MemoryTranslationCa
 assert.deepEqual(radar.languagePromotionProposals([]),[]);
 const proposals=radar.languagePromotionProposals([{language:'th',requests:100,uniqueUsers:50,qualityPassed:true,maintenanceReviewed:true,safetyReviewed:true,seoOpportunityReviewed:true}]);assert.equal(proposals[0].humanApprovalRequired,true);assert.equal(proposals[0].stage,'PROPOSAL_ONLY');
 assert.deepEqual(radar.languageSearchContext('th',['P0420'],'canonical:p0420').identifiers,['P0420']);
-console.log('Universal domain QA PASS: normalization/detection/preference, RTL, cache TTL/invalidation/dedup, zero default provider calls, safety/provenance/identifiers, kill switch/rate/budget, proposal-only RADAR and canonical identity.');
+console.log('Universal domain QA PASS: 70-language registry/core split, normalization/detection/preference, RTL, cache TTL/invalidation/dedup, zero default provider calls, safety/provenance/identifiers, kill switch/rate/budget, proposal-only RADAR and canonical identity.');

@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "commonjs",
+    "moduleResolution": "node10",
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "baseUrl": "..",
+    "rootDir": "..",
+    "outDir": "../node_modules/.cache/fw-universal-domain",
+    "paths": {
+      "global-i18n-70/locales": ["packages/global-i18n-70/src/locales.ts"]
+    }
+  },
+  "files": [
+    "../lib/universal/languages.ts",
+    "../lib/universal/translation.ts",
+    "../lib/universal/radar.ts"
+  ]
+}

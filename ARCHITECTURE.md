@@ -46,3 +46,24 @@ The frontend uses Next.js 16.4.0 App Router, React 19.3.0, TypeScript 5.9.3, and
 - Ads: `lib/ad-config.ts` (publisher identity + fail-closed unit flags) +
   `components/adsense-script.tsx` (loader on every page) + `components/ad-slot.tsx` (one placement
   after the article body, gated by the unit flags).
+
+## Shared 70-language engine — 2026-12-05
+
+- `packages/global-i18n-70` (a `file:` dependency, TypeScript sources through `transpilePackages`)
+  owns the 70-language registry: code, native/English name, direction, hreflang, region, tier.
+- `lib/universal/registry.ts` is the only adapter: it maps that registry into the picker entry shape
+  and marks the 15 codes that `lib/i18n.ts` implements. `lib/i18n.ts` stays the owner of routes,
+  dictionaries, metadata, alternates and the Sitemap.
+- No duplicate language list exists in the repository, and `qa:language-registry` fails if the two
+  ever disagree. The engine never renders a page in this site; it supplies data and normalization.
+
+## First-party revisit pixel — 2026-12-05
+
+- `lib/pixel/core.ts` (contract), `client.ts` (browser, `window.__pixel`), `server.ts` (collector)
+  and `components/pixel/pixel-tracker.tsx` (one mount per root layout).
+- One endpoint: `POST /api/pixel/event` on the same origin, JSON only, 2 KB cap, in-memory ring
+  buffer. No database, queue, cookie set or third-party transport is added; Meta/GA4 scripts load
+  only when their public id exists and consent allows them.
+- Page views on client navigation are detected with Next's `usePathname`, not by patching history,
+  because the App Router owns `history.pushState`.
+

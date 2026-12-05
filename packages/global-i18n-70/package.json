@@ -1,0 +1,32 @@
+{
+  "name": "global-i18n-70",
+  "version": "1.0.0",
+  "private": true,
+  "description": "70개 언어 공통 i18n 엔진 — 정적 사전·영문 폴백·hreflang·언어 선택기 (Google Play 70개 언어 기준)",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./locales": "./src/locales.ts",
+    "./engine": "./src/engine.ts",
+    "./seo": "./src/seo.ts",
+    "./picker": "./src/UniversalLanguagePicker.tsx",
+    "./dictionaries/*": "./src/dictionaries/*"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

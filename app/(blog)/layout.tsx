@@ -6,6 +6,7 @@ import "./blog.css";
 import { blogChrome, blogIndexingEnabled } from "@/lib/content/blog";
 import { OperatorLegal } from "@/components/operator-legal";
 import { AdsenseScript } from "@/components/adsense-script";
+import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { adsenseAccountMeta } from "@/lib/ad-config";
 
 export const metadata: Metadata = {
@@ -53,6 +54,7 @@ export default function BlogLayout({ children }: Readonly<{ children: React.Reac
           </footer>
         </div>
         <AdsenseScript />
+        <PixelTracker />
       </body>
     </html>
   );

@@ -45,3 +45,21 @@ Persistence/search, production hosting/edge, authentication provider, job execut
   tag and loader on every page; keeping units fail-closed means enabling an ad is still a Vercel
   environment change, not a code change. Consequence: the default HTML now includes one external
   loader script (no ad element, no reserved space).
+
+- **D-016 (2026-12-05):** The 70-language layer is the shared engine in
+  `packages/global-i18n-70` (Google Play 70-language basis, 4 RTL, tier order), wired in as a
+  `file:` dependency with `transpilePackages`. Reason: the same registry must serve every global
+  site instead of a hand-maintained list per site. Consequence: the picker's 70 rows, names,
+  directions and search order come from one file; `qa:language-registry` and `qa:universal-domain`
+  fail if the site's list and the engine disagree. Only the Core 15 still own routes, dictionaries,
+  hreflang and Sitemap entries, so the other 55 stay discoverable request targets with the existing
+  "translation not available yet" notice. Rollback is removing the dependency and the 55 rows.
+- **D-017 (2026-12-05):** Adopt the family-wide revisit pixel (`lib/pixel`, `POST /api/pixel/event`,
+  `window.__pixel`) in the same contract as the other owner sites: `page_view`, `cta_click`, `lead`,
+  `revisit`; Meta/GA4 slots only when `NEXT_PUBLIC_META_PIXEL_ID` / `NEXT_PUBLIC_GA_ID` are set;
+  `fbq('consent','revoke')` and GA4 Consent Mode `denied` before consent; no name/phone/email/IP
+  accepted, stored or sent; a fail-closed collector whose rate limit is its own. Reason: one
+  measurable revisit signal without a paid provider or a PII store. Consequence: each of the three
+  root layouts mounts one client component, QA allows exactly the first-party pixel POST and nothing
+  else non-GET, and `qa:pixel` covers the contract, the collector and the rendered behaviour.
+

@@ -9,7 +9,12 @@ for (const [locale, dictionary] of Object.entries(dictionaries)) {
   const html = await response.text();
   assert.ok(html.includes(dictionary.seoDescription), `${locale}: current dictionary metadata`);
   for (const [other, messages] of Object.entries(dictionaries)) if (other !== locale) assert.ok(!html.includes(messages.seoDescription), `${locale}: other dictionary leaked: ${other}`);
-  const scripts = [...new Set([...html.matchAll(/<script[^>]+src="([^"]+)"/g)].map((match) => match[1]))];
+  // Only our own bundle counts against the client-JS budget. The AdSense publisher loader is a
+  // third-party script that the page must carry (D-015); it is asserted by scripts/browser-qa.mjs
+  // and its bytes are never part of what this repository ships to the browser.
+  const httpOrigin = new URL(base).origin;
+  const scripts = [...new Set([...html.matchAll(/<script[^>]+src="([^"]+)"/g)].map((match) => match[1]))]
+    .filter((source) => new URL(source, base).origin === httpOrigin);
   let bytes = 0, compressed = 0;
   for (const path of scripts) {
     const asset = await fetch(new URL(path, base)); assert.equal(asset.status, 200);
@@ -22,4 +27,4 @@ for (const [locale, dictionary] of Object.entries(dictionaries)) {
 }
 mkdirSync('/tmp/fix-world-auto-qa', { recursive: true });
 writeFileSync('/tmp/fix-world-auto-qa/performance.json', JSON.stringify(records, null, 2));
-console.log('Performance QA PASS: only selected dictionary payload; no translation dictionaries in client JS; no external fonts; sizes:', records[0]);
+console.log('Performance QA PASS: only selected dictionary payload; no translation dictionaries in own client JS; no external fonts; own-bundle sizes:', records[0]);
