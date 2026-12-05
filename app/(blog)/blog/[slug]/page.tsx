@@ -15,6 +15,8 @@ import {
   type BlogBlock,
 } from "@/lib/content/blog";
 import { JsonLd } from "@/components/json-ld";
+import { PartnerCta } from "@/components/partner-cta";
+import { getMessages } from "@/lib/messages";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -197,6 +199,8 @@ export default async function BlogPostPage({ params }: PageProps) {
               ))}
             </div>
           </section>
+
+          <PartnerCta t={getMessages("ko").partners} id="paid-services-post" />
 
           {related.length > 0 ? (
             <section className="blog-related" aria-labelledby="blog-related-title">

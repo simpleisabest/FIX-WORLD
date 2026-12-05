@@ -3,6 +3,7 @@ import type { Locale } from "@/lib/i18n";
 import type { Messages } from "@/lib/messages";
 import { brandOf, contentLocales, fixText, fixes, hasContent, riskLabelKey, topicLabelKey, topics, type Topic } from "@/lib/content";
 import { ContentFooter, ContentHeader } from "./content-shell";
+import { PartnerCta } from "./partner-cta";
 
 function isTopic(value: string | undefined): value is Topic {
   return topics.includes(value as Topic);
@@ -72,6 +73,7 @@ export function FixesIndex({ locale, t, topic }: { locale: Locale; t: Messages; 
             </ul>
           </div>
         </section>
+        <PartnerCta t={t.partners} />
       </main>
       <ContentFooter t={t} locale={locale} />
     </div>

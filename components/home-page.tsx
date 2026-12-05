@@ -35,6 +35,7 @@ import type { ImplementedLocale } from "@/lib/i18n";
 import type { Messages } from "@/lib/messages";
 import type { SearchEntry } from "@/lib/content";
 import { AdSlot } from "./ad-slot";
+import { PartnerCta } from "./partner-cta";
 import { brandConfig } from "@/lib/brand-config";
 import { OperatorLegal } from "./operator-legal";
 
@@ -194,6 +195,10 @@ export function HomePage({ locale, messages: t, searchEntries, guidesLocale, cat
             <div><p className="section-kicker">{t.successEyebrow}</p><h2>{t.successTitle}</h2><p className="section-description">{t.successBody}</p></div>
             <div className="success-empty"><AlertTriangle className="success-empty__icon" aria-hidden="true" /><span>{t.successBadge}</span></div>
           </div>
+        </section>
+
+        <section className="section partner-section">
+          <PartnerCta t={t.partners} />
         </section>
       </main>
 

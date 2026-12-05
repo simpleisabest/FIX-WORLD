@@ -13,6 +13,7 @@ import {
   type Fix,
 } from "@/lib/content";
 import { ContentFooter, ContentHeader } from "./content-shell";
+import { PartnerCta } from "./partner-cta";
 
 export function FixArticle({ fix, locale, t }: { fix: Fix; locale: Locale; t: Messages }) {
   const readable = hasContent(locale);
@@ -122,6 +123,7 @@ export function FixArticle({ fix, locale, t }: { fix: Fix; locale: Locale; t: Me
                 </ul>
               </section>
             ) : null}
+            <PartnerCta t={t.partners} />
           </div>
         </article>
       </main>

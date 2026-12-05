@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { blogChrome, blogIndexJsonLd, postPath, sortedPosts } from "@/lib/content/blog";
 import { JsonLd } from "@/components/json-ld";
+import { PartnerCta } from "@/components/partner-cta";
+import { getMessages } from "@/lib/messages";
 
 export const metadata: Metadata = {
   title: { absolute: blogChrome.titleDefault },
@@ -56,6 +58,7 @@ export default function BlogIndexPage() {
         </ul>
 
         <p className="blog-notice">{blogChrome.disclosure}</p>
+        <PartnerCta t={getMessages("ko").partners} id="paid-services-blog" />
       </div>
     </>
   );
