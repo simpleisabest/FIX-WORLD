@@ -1,0 +1,39 @@
+name: fix-world-radar
+
+on:
+  schedule:
+    - cron: "0 3,15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fix-world-radar
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Unit tests for parsers, robots rules and feed merging
+        run: node --test scripts/radar-collect.test.mjs
+      - name: Collect official feeds
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/radar-collect.mjs
+      - name: Commit the refreshed feed
+        run: |
+          if git diff --quiet -- data/radar/feed.json; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/radar/feed.json
+          git commit -m "chore(radar): refresh official status feed"
+          git push
