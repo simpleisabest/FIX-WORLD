@@ -22,7 +22,7 @@ and no empty reserved space.
 2. 승인 후 광고 단위를 만들어 `data-ad-slot` 값을 받는다.
 3. Vercel 환경 변수에 `NEXT_PUBLIC_ADSENSE_ENABLED=true`, `NEXT_PUBLIC_ADSENSE_SLOT_AFTER_CONTENT=<slot>`을 넣고 재배포한다.
 4. `/ads.txt`가 200으로 게시자 ID를 반환하는지, 페이지에 광고가 본문 아래 한 곳만 있는지 확인한다.
-5. 색인 개방 전에는 광고 수익화가 검색 노출을 앞서지 않도록 한다(현재 전 페이지 `noindex`).
+5. 색인 개방(2026-12-05 대표 지시 #9554) 이후 모든 공개 페이지는 `index, follow`이며, 광고 수익화는 색인 노출과 별개로 광고주 승인·설정에 따라 켜고 끈다.
 
 Policy constraints that still apply: ads cannot be placed above the answer, inside the
 diagnosis or safety region, or disguised as warnings; no ad may sit between a user and an

@@ -45,7 +45,7 @@ try {
     const footer=page.locator('.footer .language-selector > summary');await footer.click();await page.locator('.footer .language-more').click();
     assert.equal(await page.locator('.footer dialog').isVisible(),true);await page.keyboard.press('Escape');
     assert.deepEqual(errors,[],'hydration and runtime errors');
-    await page.close();console.log(`PASS Universal ${locale} ${width}px: picker/search, unavailable state, preference, detection, RTL, noindex boundary, keyboard, accessibility, no transport`);
+    await page.close();console.log(`PASS Universal ${locale} ${width}px: picker/search, unavailable state, preference, detection, RTL, indexing policy, keyboard, accessibility, no transport`);
   }
   const page=await browser.newPage();assert.equal((await page.goto(`${base}/th`)).status(),404);
   const sitemap=await (await page.request.get(`${base}/sitemap.xml`)).text();const locs=(sitemap.match(/<loc>/g)??[]).length;const blogLocs=sitemap.split('<loc>').slice(1).filter((entry)=>entry.startsWith('https://fixworld.app/blog')).length;assert.equal(locs,20);assert.equal(blogLocs,5);assert.ok(!sitemap.includes('/th<'));

@@ -10,7 +10,8 @@ export const metadata: Metadata = {
   title: "FIX WORLD™",
   description: getMessages(defaultLocale).seoDescription,
   other: { google: "notranslate" },
-  robots: { index: false, follow: false },
+  // Root entry redirects to the default locale; indexing follows the locale pages.
+  robots: { index: true, follow: true },
 };
 
 export default function RedirectLayout({ children }: Readonly<{ children: React.ReactNode }>) {

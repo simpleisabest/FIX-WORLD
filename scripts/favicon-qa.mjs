@@ -54,7 +54,7 @@ try {
       assert.equal(metadata.manifest, `${base}/manifest.webmanifest`);
       assert.ok(metadata.title.includes("FIX WORLD"));
       assert.ok(metadata.canonical.endsWith(`/${locale}`));
-      assert.ok(metadata.robots.includes("noindex"));
+      assert.ok(metadata.robots.includes("index") && !metadata.robots.includes("noindex"));
       const manifestResponse = await page.request.get(`${url}${metadata.manifest}`);
       assert.equal(manifestResponse.status(), 200);
       const manifest = await manifestResponse.json();

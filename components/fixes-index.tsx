@@ -70,7 +70,7 @@ export function FixesIndex({ locale, t, topic }: { locale: Locale; t: Messages; 
           </div>
         </section>
       </main>
-      <ContentFooter t={t} />
+      <ContentFooter t={t} locale={locale} />
     </div>
   );
 }

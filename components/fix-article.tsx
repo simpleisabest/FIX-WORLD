@@ -125,7 +125,7 @@ export function FixArticle({ fix, locale, t }: { fix: Fix; locale: Locale; t: Me
           </div>
         </article>
       </main>
-      <ContentFooter t={t} />
+      <ContentFooter t={t} locale={locale} />
     </div>
   );
 }

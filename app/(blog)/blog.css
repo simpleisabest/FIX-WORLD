@@ -95,6 +95,8 @@ main { flex: 1; }
 .blog-footer { border-top: 1px solid var(--line); background: var(--surface-soft); padding-block: 28px; }
 .blog-footer p { margin: 0; color: var(--navy-900); font-weight: 800; font-size: 0.9rem; }
 .blog-footer p.blog-footer__note { margin-top: 8px; color: var(--muted); font-weight: 400; font-size: 0.82rem; line-height: 1.65; }
+.blog-footer__operator { margin-top: 12px; display: grid; gap: 4px; }
+.blog-footer .blog-footer__operator p { margin: 0; color: var(--muted); font-weight: 400; font-size: 0.78rem; line-height: 1.6; overflow-wrap: anywhere; }
 
 @media (max-width: 640px) {
   .blog-facts div { grid-template-columns: 1fr; gap: 2px; }

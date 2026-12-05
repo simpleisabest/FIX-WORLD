@@ -37,3 +37,20 @@ serve the first approved category, Printers & Office. Both routes inherit the pr
 - No structured data is emitted while pages are `noindex`. FAQ/HowTo markup without visible
   matching content is a policy risk we do not take.
 - Dates come from each record's `retrieved` value (real check date), never from render time.
+
+## Indexing opened — 2026-12-05 (owner instruction #9554)
+
+Every published page is now meant to be found: all 15 locale roots, `/[locale]/fixes` and
+`/[locale]/fixes/[slug]` serve `index, follow` with `googleBot` `max-image-preview:large` and
+`max-snippet:-1`. The guide section under `/blog` keeps the `index, follow` policy it received
+on 2026-12-05.
+
+- `app/robots.ts` serves `/robots.txt` with `Allow: /` and the Sitemap URL; the host directive
+  names `https://fixworld.app`.
+- Every locale page emits JSON-LD: an `Organization` (BIZAITO, postal address, business
+  registration `496-11-03655`, e-commerce registration `2026-Seoul-Gangseo-3402`) and a
+  `WebSite` with the page's `inLanguage`. Guide pages keep Article/HowTo/FAQPage markup.
+- `sitemap.xml` still lists the 15 locale roots, `/blog` and every guide post. Listing
+  `/[locale]/fixes` URLs is a separate change and is not done here.
+- The browser QA scripts assert the index/follow policy instead of the retired preview noindex.
+

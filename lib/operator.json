@@ -1,0 +1,49 @@
+{
+  "notice": "Business identity supplied by the representative (2026-12-05). It is legal identity, not translatable UI copy: Korean pages show the registered Korean form, every other locale shows the English form. Change values here only, and keep both language blocks in step.",
+  "ko": {
+    "lines": [
+      "운영사: 비자이토(BIZAITO) | 대표: 유광호 | 사업자등록번호: 496-11-03655 | 통신판매업 신고번호: 제2026-서울강서-3402호",
+      "주소: 서울특별시 강서구 금낭화로23길 25, 604-403 | 문의: simpleisabest@gmail.com"
+    ]
+  },
+  "en": {
+    "lines": [
+      "Operated by BIZAITO (Rep. Kwangho Yoo) · Business Reg. No. 496-11-03655 · E-Commerce Reg. No. 2026-Seoul-Gangseo-3402",
+      "25 Geumnanghwaro 23-gil, Gangseo-gu, Seoul (604-403) · simpleisabest@gmail.com"
+    ]
+  },
+  "organization": {
+    "@type": "Organization",
+    "@id": "https://fixworld.app/#organization",
+    "name": "BIZAITO",
+    "alternateName": "비자이토",
+    "url": "https://fixworld.app",
+    "email": "simpleisabest@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "25, Geumnanghwa-ro 23-gil",
+      "addressLocality": "Gangseo-gu, Seoul",
+      "postalCode": "604-403",
+      "addressCountry": "KR"
+    },
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "name": "Business registration number",
+        "value": "496-11-03655"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "E-commerce registration number",
+        "value": "2026-Seoul-Gangseo-3402"
+      }
+    ]
+  },
+  "website": {
+    "@type": "WebSite",
+    "@id": "https://fixworld.app/#website",
+    "url": "https://fixworld.app",
+    "name": "FIX WORLD™",
+    "publisher": { "@id": "https://fixworld.app/#organization" }
+  }
+}
