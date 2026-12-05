@@ -31,4 +31,5 @@ Availability is phase- and evidence-gated. Inclusion here is not an implementati
   confidence labels, and related guides.
 - Homepage search that matches those guides locally, and a category card that opens the section.
 - 24/7 RADAR discovery pipeline with an allowlist, killswitch and reviewer queue (no publishing).
-- AdSense wiring that stays invisible until an operator enables it.
+- AdSense publisher identity (`google-adsense-account` meta + loader) on every page; ad units stay
+  invisible until an operator enables them.

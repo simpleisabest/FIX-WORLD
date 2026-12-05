@@ -6,8 +6,8 @@
 | # | 문서가 말하는 것 | 코드 위치 | 검증 방법 | 결과 |
 |---|---|---|---|---|
 | 1 | 15개 Core 로케일이 하나의 레지스트리에서 생성된다 | `lib/i18n.ts`, `app/[locale]/page.tsx`, `app/sitemap.ts` | `npm run build` 라우트 목록, `/sitemap.xml` `<loc>` 개수 | PASS — 15개 로케일, sitemap 15개 |
-| 2 | 미리보기 정책상 모든 페이지는 `noindex, nofollow` | `app/[locale]/layout.tsx`, `app/(root)/layout.tsx` | 렌더 HTML의 robots meta | PASS — 신규 `/fixes` 포함 전 페이지 noindex |
-| 3 | 광고는 기본 비활성이며, 운영자가 켜고 슬롯을 넣어야만 로드된다 | `lib/ad-config.ts`, `components/ad-slot.tsx`, `components/adsense-script.tsx` | env 미설정 상태의 HTML에 `adsbygoogle` 부재 | PASS — 광고 요소·스크립트 0건 |
+| 2 | 2026-12-05 색인 개방 이후 모든 공개 페이지는 `index, follow` | `app/[locale]/layout.tsx`, `app/(root)/layout.tsx`, `app/robots.ts` | 렌더 HTML의 robots meta | PASS — 2026-12-05 PR #3에서 전 페이지 index/follow |
+| 3 | 게시자 태그·로더는 전 페이지에 실리며, 광고 단위는 운영자가 켜고 숫자 슬롯을 넣어야만 렌더된다 (2026-12-05 개정) | `lib/ad-config.ts`, `components/ad-slot.tsx`, `components/adsense-script.tsx` | env 미설정 상태의 HTML에서 `google-adsense-account`·`adsbygoogle.js` 확인, `ins.adsbygoogle` 부재 확인 | PASS — 메타·로더 존재, 광고 요소 0건 |
 | 4 | ads.txt는 실제 발급된 게시자 ID를 그대로 제공한다 | `app/ads.txt/route.ts` | `GET /ads.txt` | PASS — `google.com, pub-6775676862232694, DIRECT, f08c47fec0942fa0` |
 | 5 | 프린터·스캐너 카테고리에 검증된 가이드가 있다 | `content/fixes/{hp,canon,brother,epson}.json`, `lib/content.ts` | 빌드 산출물의 `/fixes`·`/fixes/[slug]` | PASS — 17개 가이드 × en/ko = 34개 문서, 인덱스 15개 |
 | 6 | 가이드의 출처는 공식 제조사 문서이고, 확인일이 기록된다 | 각 레코드의 `sources[]`, `retrieved` | 17개 URL 상태 확인 + 본문 판독 | PASS — 17개 모두 판독 완료(HP/Brother는 자동 요청 차단, 리더로 확인) |

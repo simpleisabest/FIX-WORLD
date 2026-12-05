@@ -1,8 +1,14 @@
 // AdSense wiring for FIX WORLD™.
 //
-// Fail-closed by design (see AGENTS.md rule 10 and MONETIZATION.md):
-// nothing loads unless an operator explicitly enables it *and* supplies a slot id.
-// Approval is a human decision made in AdSense; this file cannot grant it.
+// Publisher identity is always served: every page carries the
+// `google-adsense-account` meta tag and the AdSense loader script, which is what
+// site ownership verification and AdSense's own crawler require (owner brief
+// 2026-12-05, publisher `pub-6775676862232694`).
+//
+// Ad *units* stay fail-closed (see AGENTS.md rule 10 and MONETIZATION.md):
+// a placement renders only when an operator enables it *and* supplies a real
+// numeric slot id. Approval is a human decision made in AdSense; this file
+// cannot grant it.
 
 export const ADSENSE_PUBLISHER_ID = "pub-6775676862232694";
 export const ADSENSE_CLIENT_ID = `ca-${ADSENSE_PUBLISHER_ID}`;
@@ -15,8 +21,13 @@ const afterContentSlot = process.env.NEXT_PUBLIC_ADSENSE_SLOT_AFTER_CONTENT?.tri
 
 const operatorEnabled = process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true";
 
-/** Ads render only when an operator enables them and a slot id is present. */
+/** Ad units render only when an operator enables them and a slot id is present. */
 export const adsEnabled = operatorEnabled && afterContentSlot.length > 0;
+
+/** Metadata `other` entries that identify the publisher on every page. */
+export const adsenseAccountMeta = {
+  "google-adsense-account": ADSENSE_CLIENT_ID,
+} as const;
 
 export const adConfig = {
   adsEnabled,

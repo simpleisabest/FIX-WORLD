@@ -28,5 +28,5 @@ Next Universal milestones: trusted official translations and source/safety prove
 
 First category (Printers & Office) shipped as read-only, evidence-backed guides in English and
 Korean, with local search, topic browsing, related documents, a discovery-only RADAR and
-fail-closed AdSense wiring. Still no accounts, community writing, telemetry, AI fallback or
-indexing.
+AdSense publisher verification (ad units fail-closed). Still no accounts, community writing,
+telemetry or AI fallback.
