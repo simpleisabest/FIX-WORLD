@@ -39,7 +39,8 @@ step. The homepage search matches these guides locally without sending input any
 
 `radar/` is a discovery-only pipeline (allowlist, robots check, sitemap hash, dedupe, reviewer
 queue, killswitch, budget) that never writes content and never deploys. `MONETIZATION.md` shows
-the AdSense wiring, which stays off until an operator sets the environment values.
+the AdSense wiring: the publisher meta tag and loader are on every page, while ad units stay off
+until an operator sets the environment values.
 
 ## Frontend MVP
 

@@ -4,6 +4,8 @@ import { chromium } from 'playwright';
 import { dictionaries, dictionaryMaps, flatten, locales, sourceAudit, validateValues, valueIssue, isIdentifier } from './i18n-policy.mjs';
 import { readFileSync } from 'node:fs';
 import { collectPage, contentArticleRules, contentIndexRules, contentPageFindings, homepageRules, renderedFindings, waitForLocaleRender } from './language-leakage-dom.mjs';
+import { isAdsenseUrl as isAdsense, isAdsenseConsoleNoise as adsenseNoise, stubAdsense } from './adsense-qa.mjs';
+
 
 const fixes = ['hp', 'canon', 'brother', 'epson'].flatMap((brand) => JSON.parse(readFileSync(`content/fixes/${brand}.json`, 'utf8')).fixes);
 function contentAllowed(locale) {
@@ -49,11 +51,11 @@ const contentResults = [];
 let snapshots = 0, switches = 0, negativeControls = 0;
 try {
   for (const locale of targetLocales) for (const width of widths) {
-    const page = await browser.newPage({viewport:{width,height:900},locale:'ko-KR',reducedMotion:'reduce'});
+    const page = await browser.newPage({viewport:{width,height:900},locale:'ko-KR',reducedMotion:'reduce'});await stubAdsense(page);
     const errors = [];
     page.on('pageerror',error=>errors.push(error.message));
-    page.on('console',message=>{if(message.type()==='error')errors.push(message.text());});
-    page.on('response',response=>{if(response.status()>=400)errors.push(`${response.status()} ${response.url()}`);});
+    page.on('console',message=>{if(message.type()!=='error')return;if(isAdsense(message.location()?.url??'')||adsenseNoise.test(message.text()))return;errors.push(message.text());});
+    page.on('response',response=>{if(response.status()>=400&&!isAdsense(response.url()))errors.push(`${response.status()} ${response.url()}`);});
     const row = {locale,width};
     const rules = homepageRules(locale), t = dictionaries[locale];
     const evidence = [];
@@ -159,10 +161,10 @@ try {
   }
 // Content routes: 15 locale indexes plus the published English and Korean articles.
 for (const locale of targetLocales) {
-  const page = await browser.newPage({viewport:{width:390,height:900},locale:'ko-KR',reducedMotion:'reduce'});
+  const page = await browser.newPage({viewport:{width:390,height:900},locale:'ko-KR',reducedMotion:'reduce'});await stubAdsense(page);
   const errors = [];
   page.on('pageerror',error=>errors.push(error.message));
-  page.on('response',response=>{if(response.status()>=400)errors.push(`${response.status()} ${response.url()}`);});
+  page.on('response',response=>{if(response.status()>=400&&!isAdsense(response.url()))errors.push(`${response.status()} ${response.url()}`);});
   try {
     const indexResponse = await page.goto(`${base}/${locale}/fixes`,{waitUntil:'networkidle'});
     assert.equal(indexResponse.status(),200,`${locale} index status`);

@@ -21,6 +21,6 @@ Feature implementation, paid services, and production deployment are intentional
 - [ ] Decide whether `/[locale]/fixes` stays server-rendered or moves to static topic routes.
 - [ ] Add a second approved RADAR source once a vendor grants a permitted feed (HP/Canon/Epson/Samsung currently 403).
 - [ ] Define the reviewer workflow that turns `radar/queue` items into content PRs.
-- [ ] AdSense: add the site, verify, create the slot, set Vercel env, re-check `/ads.txt`.
+- [ ] AdSense: add the site, verify with the published `/ads.txt` and `google-adsense-account` tag, create the slot, set Vercel env.
 - [ ] Indexing decision: policy pages, content coverage for 15 locales, then sitemap/hreflang update.
 - [ ] Replace JSON records with a database/search layer when the catalogue passes a few hundred records.

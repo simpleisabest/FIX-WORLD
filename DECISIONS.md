@@ -38,7 +38,10 @@ Persistence/search, production hosting/edge, authentication provider, job execut
 - **D-014:** RADAR writes only to `radar/` and CI uploads its queue as an artifact instead of
   committing. Reason: a bot push to `main` would trigger a production deployment without human
   approval. Consequence: a reviewer must fetch the artifact and open a content PR.
-- **D-015:** AdSense loads only when both `NEXT_PUBLIC_ADSENSE_ENABLED=true` and a slot id are set;
-  `/ads.txt` is static from the issued publisher id. Reason: fail-closed monetization cannot surprise
-  the owner or break the page. Consequence: enabling ads is a Vercel environment change, not a code
-  change.
+- **D-015 (revised 2026-12-05):** Publisher identity is always served — every page carries the
+  `google-adsense-account` meta tag and the `adsbygoogle.js` loader for the issued id — while ad
+  *units* load only when both `NEXT_PUBLIC_ADSENSE_ENABLED=true` and a numeric slot id are set;
+  `/ads.txt` is static from the issued publisher id. Reason: AdSense site verification requires the
+  tag and loader on every page; keeping units fail-closed means enabling an ad is still a Vercel
+  environment change, not a code change. Consequence: the default HTML now includes one external
+  loader script (no ad element, no reserved space).

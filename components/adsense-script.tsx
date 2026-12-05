@@ -1,11 +1,10 @@
-"use client";
+import { ADSENSE_SCRIPT_SRC } from "@/lib/ad-config";
 
-import Script from "next/script";
-import { ADSENSE_SCRIPT_SRC, adsEnabled } from "@/lib/ad-config";
-
-// Loads the AdSense library only when an operator enabled ads and supplied a
-// slot id. With the default environment this component renders nothing.
+// Always loaded: AdSense needs the publisher loader on every page for site
+// verification and auto ads. Ad units remain gated by lib/ad-config.ts, so this
+// script on its own never reserves space or shows an ad.
+// Rendered as a plain async script (the AdSense snippet form) so the tag is part
+// of the server HTML, not only injected after hydration.
 export function AdsenseScript() {
-  if (!adsEnabled) return null;
-  return <Script async crossOrigin="anonymous" src={ADSENSE_SCRIPT_SRC} strategy="afterInteractive" />;
+  return <script async crossOrigin="anonymous" src={ADSENSE_SCRIPT_SRC} />;
 }

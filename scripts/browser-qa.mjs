@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { chromium } from "playwright";
 import axe from "axe-core";
+import { isAdsenseUrl as isAdsense, isAdsenseConsoleNoise as adsenseNoise, stubAdsense } from "./adsense-qa.mjs";
 
 const dictionaries = JSON.parse(readFileSync(new URL("../lib/translations.json", import.meta.url), "utf8"));
 const locales = ["en", "ko", "ja", "es", "pt", "de", "fr", "zh-CN", "zh-TW", "hi", "id", "it", "vi", "ar", "ru"];
@@ -38,17 +39,33 @@ mkdirSync(artifactDir, { recursive: true });
 const samples = { en:'Windows update error', ko:'LG 세탁기 OE 오류', ja:'プリンター エラー', es:'error de conexión', pt:'erro de conexão', de:'Verbindungsfehler', fr:'erreur de connexion', 'zh-CN':'打印机连接错误', 'zh-TW':'印表機連線錯誤', hi:'कनेक्शन त्रुटि', id:'kesalahan koneksi', it:'errore di connessione', vi:'lỗi kết nối', ar:'خطأ في الاتصال', ru:'ошибка подключения' };
 const ogLocales = { en:"en_US", ko:"ko_KR", ja:"ja_JP", es:"es_ES", pt:"pt_BR", de:"de_DE", fr:"fr_FR", "zh-CN":"zh_CN", "zh-TW":"zh_TW", hi:"hi_IN", id:"id_ID", it:"it_IT", vi:"vi_VN", ar:"ar_AR", ru:"ru_RU" };
 const viewports = [{ name: "mobile", width: 390, height: 812 }, { name: "tablet", width: 768, height: 1000 }, { name: "desktop", width: 1440, height: 1000 }];
+// Scoped local runs are allowed; CI runs the full 15x3 matrix by default.
+const runLocales = process.env.QA_LOCALES ? process.env.QA_LOCALES.split(',') : locales;
 try {
-  for (const locale of locales) for (const viewport of viewports) {
+  for (const locale of runLocales) for (const viewport of viewports) {
     const name = `${viewport.name}-${locale}`;
     const t = dictionaries[locale];
     const page = await browser.newPage({ reducedMotion: 'reduce', viewport: { width: viewport.width, height: viewport.height } });
+    await stubAdsense(page);
     const errors = [];
     const leaked = [];
-    page.on('console', (message) => { if (message.type() === 'error') errors.push(message.text()); });
-    page.on('response', (response) => { if (response.status() >= 400) errors.push(`${response.status()} ${response.url()}`); });
+    // The AdSense loader always runs (D-015). Its publisher endpoints, its beacon POST and its
+    // own report-only CSP notices are third-party noise: a blocked or failed ad must never be
+    // read as a page error or as user input leaving the page. Any other request, any non-GET
+    // to another origin, and any page-origin console/page error still fails.
+    page.on('console', (message) => {
+      if (message.type() !== 'error') return;
+      if (isAdsense(message.location()?.url ?? '') || adsenseNoise.test(message.text())) return;
+      errors.push(message.text());
+    });
+    page.on('response', (response) => { if (response.status() >= 400 && !isAdsense(response.url())) errors.push(`${response.status()} ${response.url()}`); });
     page.on("pageerror", (error) => errors.push(error.message));
-    page.on("request", (request) => { if (request.method() !== "GET" || request.url().includes("qa-private-input")) leaked.push(request.url()); });
+    page.on("request", (request) => {
+      const url = request.url();
+      if (url.includes("qa-private-input")) return leaked.push(url);
+      if (isAdsense(url)) return;
+      if (request.method() !== "GET") leaked.push(url);
+    });
     await page.addInitScript(() => {
       window.frontendCLS = 0;
       new PerformanceObserver((list) => { for (const entry of list.getEntries()) if (!entry.hadRecentInput) window.frontendCLS += entry.value; }).observe({ type: "layout-shift", buffered: true });
@@ -67,6 +84,8 @@ try {
         footerBackground: getComputedStyle(document.querySelector('.footer')).backgroundColor,
         brokenAnchors: [...document.querySelectorAll('a[href^="#"]')].filter((a) => !document.getElementById(a.getAttribute('href').slice(1))).length,
         duplicateIds: [...document.querySelectorAll('[id]')].map((e) => e.id).filter((id,i,all) => all.indexOf(id) !== i).length,
+        adsAccount: document.querySelector('meta[name="google-adsense-account"]')?.content ?? null,
+        adsScript: [...document.querySelectorAll('script[src*="adsbygoogle.js"]')].map((script) => script.src),
       }));
       assert.equal(data.lang, locale); assert.equal(data.dir, locale === "ar" ? "rtl" : "ltr");
       assert.equal(data.title, `${t.question} | FIX WORLD™`); assert.equal(data.description, t.seoDescription);
@@ -76,6 +95,10 @@ try {
       for (const target of locales) assert.equal(alternates[target], `https://fixworld.app/${target}`, `hreflang ${target}`);
       assert.equal(alternates["x-default"], "https://fixworld.app/en"); assert.equal(data.og, ogLocales[locale]);
       assert.ok(data.robots.includes("index") && data.robots.includes("follow") && !data.robots.includes("noindex")); assert.equal(data.footerBackground, "rgb(255, 255, 255)");
+      // Publisher wiring is on every page now that the loader is always served (D-015).
+      // AdSense requests are answered locally by stubAdsense, so the tag is what is asserted.
+      assert.equal(data.adsAccount, "ca-pub-6775676862232694", "google-adsense-account meta");
+      assert.deepEqual(data.adsScript, ["https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6775676862232694"], "adsbygoogle loader tag");
       assert.equal(data.brokenAnchors, 0); assert.equal(data.duplicateIds, 0); assert.equal(data.overflow, false, "horizontal overflow"); assert.ok(data.cls <= .01, `CLS ${data.cls}`);
       assert.equal(await page.locator('h1').innerText(), t.title);
       assert.equal(await page.locator('.hero__question').innerText(), t.question);
@@ -166,11 +189,25 @@ try {
       const contentIssues = await page.evaluate(() => {
         const body = document.body.innerText;
         const clipping = [...document.querySelectorAll('button,.desktop-nav,.category-card,.footer-navigation,.search-box,.language-link')].filter((item) => item.clientWidth > 0 && item.scrollWidth > item.clientWidth + 2).map((item) => item.className);
-        return { leakage: /undefined|null|\[object Object\]|hero\.title|search\.placeholder|footer\.contact|\uFFFD|\u25A1/.test(body), clipping, ads: document.querySelectorAll('[data-ad-slot],ins.adsbygoogle,iframe[src*="doubleclick"]').length };
+        // The AdSense loader always runs for publisher verification, and Google injects a
+        // hidden noablate <ins> plus two hidden iframes even when no unit is enabled. The
+        // policy is that no ad *surface* and no authored unit may reach the page, so count
+        // what is visible (or carries our data-ad-client/data-ad-slot) rather than the
+        // loader's zero-size scaffolding.
+        const adSelector = '[data-ad-slot],ins.adsbygoogle,iframe[src*="doubleclick"]';
+        const adNodes = [...document.querySelectorAll(adSelector)];
+        const visibleAds = adNodes.filter((node) => {
+          const rect = node.getBoundingClientRect();
+          const style = getComputedStyle(node);
+          return rect.width > 0 && rect.height > 0 && style.display !== 'none' && style.visibility !== 'hidden';
+        }).length;
+        const authoredAds = document.querySelectorAll('[data-ad-slot],ins.adsbygoogle[data-ad-client]').length;
+        return { leakage: /undefined|null|\[object Object\]|hero\.title|search\.placeholder|footer\.contact|\uFFFD|\u25A1/.test(body), clipping, ads: visibleAds, adNodes: adNodes.length, authoredAds };
       });
       assert.equal(contentIssues.leakage, false, 'encoding/key leakage');
       assert.deepEqual(contentIssues.clipping, [], 'component text/button clipping');
-      assert.equal(contentIssues.ads, 0, 'disabled advertisements expose nothing');
+      assert.equal(contentIssues.ads, 0, 'no visible advertisement surface');
+      assert.equal(contentIssues.authoredAds, 0, 'no ad unit rendered while units are disabled');
       const session = await page.context().newCDPSession(page);
       await session.send('DOM.enable'); await session.send('CSS.enable');
       const { root } = await session.send('DOM.getDocument');

@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { chromium } from 'playwright';
 import { developerTerminology } from './i18n-policy.mjs';
 import { collectPage, homepageRules, renderedFindings } from './language-leakage-dom.mjs';
+import { isAdsenseUrl, stubAdsense } from './adsense-qa.mjs';
 
 const dictionaries = JSON.parse(readFileSync('lib/translations.json', 'utf8'));
 // Scan content, not framework attributes, code identifiers, internal docs, or user input.
@@ -46,11 +47,20 @@ const directory = process.env.QA_ARTIFACT_DIR ?? '/tmp/fix-world-customer-copy-q
 mkdirSync(directory, { recursive: true });
 const browser = await chromium.launch({ headless: true, ...(existsSync('/usr/bin/chromium') ? { executablePath: '/usr/bin/chromium' } : {}), ...(process.env.QA_BROWSER_PROXY ? { proxy: { server: process.env.QA_BROWSER_PROXY } } : {}) });
 const results = [];
+// AdSense publisher endpoints are expected now that the loader is always served (D-015);
+// their GET and beacon POST traffic is not user input leaving the page. Any other
+// non-GET request, or a URL carrying the typed probe, still fails.
 try {
   for (const [locale, t] of Object.entries(dictionaries)) {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
+    await stubAdsense(page);
     const requests = [];
-    page.on('request', request => { if (request.method() !== 'GET' || request.url().includes('E42')) requests.push(request.url()); });
+    page.on('request', request => {
+      const url = request.url();
+      if (request.url().includes('E42')) return requests.push(url);
+      if (isAdsenseUrl(url)) return;
+      if (request.method() !== 'GET') requests.push(url);
+    });
     const response = await page.goto(`${base}/${locale}`, { waitUntil: 'networkidle' });
     assert.equal(response.status(), 200);
     assert.equal(await page.locator('.search-helper').innerText(), t.searchHelper);

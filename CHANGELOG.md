@@ -4,6 +4,26 @@ All notable changes will be documented here. The project has not released a vers
 
 ## Unreleased
 
+### Added
+
+- `lib/ad-config.ts` `adsenseAccountMeta` and unconditional loader in
+  `components/adsense-script.tsx`: every page (all 15 locales, `/blog`, `/`) now emits
+  `<meta name="google-adsense-account" content="ca-pub-6775676862232694">` and loads
+  `adsbygoogle.js?client=ca-pub-6775676862232694` (`async`, `crossOrigin="anonymous"`) for
+  AdSense site verification (owner brief 2026-12-05). Ad units stay fail-closed (D-015 revised).
+
+### Changed
+
+- `app/[locale]/layout.tsx`, `app/(root)/layout.tsx`, `app/(blog)/layout.tsx`: publisher meta on
+  all three root layouts; the blog and root layouts now also load the AdSense script.
+- `scripts/browser-qa.mjs`, `scripts/universal-browser-qa.mjs`, `scripts/customer-copy-qa.mjs`, `scripts/qa-report.mjs`:
+  ad gates now separate the always-on AdSense loader from ad units — no *visible* ad surface and
+  no authored unit may render, AdSense publisher endpoints (googlesyndication, doubleclick,
+  adtrafficquality, recaptcha) are allowed in the no-transport checks, and `QA_LOCALES` scopes
+  browser/universal runs locally.
+- `MONETIZATION.md`, `DECISIONS.md`, `ARCHITECTURE.md`, `FEATURES.md`, `README.md`, `ROADMAP.md`,
+  `TODO.md`, `.env.example` updated to the “publisher always on, units fail-closed” state.
+
 ## Printer & scanner knowledge slice — 2026-12-04
 
 ### Added

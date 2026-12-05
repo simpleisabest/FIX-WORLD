@@ -43,5 +43,6 @@ The frontend uses Next.js 16.4.0 App Router, React 19.3.0, TypeScript 5.9.3, and
   device; there is no API call and no logging.
 - `radar/collect.mjs` is an isolated ingestion process. It writes only to `radar/`, can be
   disabled by file or environment, and its output is a review queue, not published data.
-- Ads: `lib/ad-config.ts` (fail-closed flags) + `components/adsense-script.tsx` (conditional
-  loader) + `components/ad-slot.tsx` (one placement after the article body).
+- Ads: `lib/ad-config.ts` (publisher identity + fail-closed unit flags) +
+  `components/adsense-script.tsx` (loader on every page) + `components/ad-slot.tsx` (one placement
+  after the article body, gated by the unit flags).

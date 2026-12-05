@@ -2,15 +2,21 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { chromium } from 'playwright';
 import axe from 'axe-core';
+import { isAdsenseUrl, isAdsenseConsoleNoise, stubAdsense } from './adsense-qa.mjs';
 const dictionaries=JSON.parse(readFileSync('lib/translations.json','utf8'));
 const base=process.env.QA_BASE_URL??'http://127.0.0.1:3012';
 const directory=process.env.QA_ARTIFACT_DIR??'/tmp/fw-universal-qa';mkdirSync(directory,{recursive:true});
 const browser=await chromium.launch({headless:true,...(existsSync('/usr/bin/chromium')?{executablePath:'/usr/bin/chromium'}:{}),...(process.env.QA_BROWSER_PROXY?{proxy:{server:process.env.QA_BROWSER_PROXY}}:{})});
+// AdSense publisher endpoints are expected now that the loader is always served (D-015);
+// they are the only external hosts this site may contact. Any other third party, or a
+// non-GET request to our own origin, still fails the "no translation/analytics transport" gate.
+const localesToRun=process.env.QA_LOCALES?process.env.QA_LOCALES.split(','):Object.keys(dictionaries);
 try {
-  for(const [locale,t] of Object.entries(dictionaries)) for(const width of [390,768,1440]) {
-    const page=await browser.newPage({viewport:{width,height:900},locale:'th-TH',reducedMotion:'reduce'});
-    const errors=[];page.on('pageerror',error=>errors.push(error.message));page.on('console',message=>{if(message.type()==='error')errors.push(message.text());});
-    const leaks=[];page.on('request',r=>{if(r.method()!=='GET'||(!r.url().startsWith(base)&&!r.url().startsWith('data:')))leaks.push(r.url());});
+  for(const locale of localesToRun) for(const width of [390,768,1440]) {
+    const t=dictionaries[locale];
+    const page=await browser.newPage({viewport:{width,height:900},locale:'th-TH',reducedMotion:'reduce'});await stubAdsense(page);
+    const errors=[];page.on('pageerror',error=>errors.push(error.message));page.on('console',message=>{if(message.type()!=='error')return;if(isAdsenseUrl(message.location()?.url??'')||isAdsenseConsoleNoise(message.text()))return;errors.push(message.text());});
+    const leaks=[];page.on('request',r=>{const url=r.url();if(url.startsWith(base)){if(r.method()!=='GET')leaks.push(url);return;}if(url.startsWith('data:'))return;if(isAdsenseUrl(url))return;leaks.push(url);});
     await page.goto(`${base}/${locale}`,{waitUntil:'networkidle'});
     assert.ok(page.url().endsWith(`/${locale}`),'no automatic browser language redirect');
     const summary=page.locator('.header .language-selector > summary');await summary.click();

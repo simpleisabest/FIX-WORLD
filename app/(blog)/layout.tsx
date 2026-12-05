@@ -5,6 +5,8 @@ import "../globals.css";
 import "./blog.css";
 import { blogChrome, blogIndexingEnabled } from "@/lib/content/blog";
 import { OperatorLegal } from "@/components/operator-legal";
+import { AdsenseScript } from "@/components/adsense-script";
+import { adsenseAccountMeta } from "@/lib/ad-config";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://fixworld.app"),
@@ -12,7 +14,7 @@ export const metadata: Metadata = {
   description: blogChrome.indexLead,
   applicationName: blogChrome.siteName,
   formatDetection: { email: false, address: false, telephone: false },
-  other: { google: "notranslate" },
+  other: { google: "notranslate", ...adsenseAccountMeta },
   // The guide section is published for search and answer-engine inflow (owner brief, 2026-12-05).
   // The rest of FIX WORLD keeps its existing preview noindex policy; see lib/content/blog.ts.
   robots: blogIndexingEnabled
@@ -50,6 +52,7 @@ export default function BlogLayout({ children }: Readonly<{ children: React.Reac
             </div>
           </footer>
         </div>
+        <AdsenseScript />
       </body>
     </html>
   );
