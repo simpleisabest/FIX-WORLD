@@ -350,3 +350,35 @@ button { color: inherit; }
 }
 
 [dir="rtl"] .partner-cta__link span[aria-hidden="true"] { display: inline-block; transform: scaleX(-1); }
+/* BIZAITO family card grid — a quiet information block sitting above every footer. */
+.family { padding-block: clamp(40px, 6vw, 68px) clamp(36px, 5vw, 56px); background: linear-gradient(180deg, var(--surface-soft), var(--surface)); border-top: 1px solid var(--line); }
+.family__head { display: grid; gap: 8px; max-width: 720px; margin-bottom: clamp(20px, 3vw, 30px); }
+.family__eyebrow { margin: 0; color: var(--blue-700); font-size: .72rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+.family__head h2 { margin: 0; color: var(--navy-950); font-size: clamp(1.35rem, 2.6vw, 1.95rem); line-height: 1.25; letter-spacing: -.02em; }
+.family__body { margin: 0; color: var(--muted); font-size: .93rem; line-height: 1.65; }
+.family__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.family-card { position: relative; display: grid; grid-template-columns: 44px minmax(0, 1fr); grid-template-rows: min-content min-content min-content min-content; align-content: start; gap: 3px 12px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+.family-card:hover { border-color: #aec9e6; box-shadow: 0 14px 30px rgba(7, 38, 76, .1); transform: translateY(-2px); }
+.family-card--current { border-color: var(--blue-700); box-shadow: inset 0 0 0 1px var(--blue-700); }
+.family-card__badge { grid-column: 1; grid-row: 1 / span 2; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; color: var(--blue-700); background: var(--surface-soft); border: 1px solid var(--line); }
+.family-card__icon { width: 22px; height: 22px; }
+.family-card[data-accent="1"] .family-card__badge { color: #0f7b6c; background: #e6f7f3; }
+.family-card[data-accent="2"] .family-card__badge { color: #8a4bd1; background: #f4ecfe; }
+.family-card[data-accent="3"] .family-card__badge { color: var(--orange-500); background: var(--orange-100); }
+.family-card[data-accent="4"] .family-card__badge { color: var(--navy-800); background: #e8eef7; }
+.family-card[data-accent="5"] .family-card__badge { color: #0d7fa8; background: #e5f6fb; }
+.family-card[data-accent="6"] .family-card__badge { color: #6b5bd2; background: #ecebfd; }
+.family-card[data-accent="7"] .family-card__badge { color: #a86b00; background: #fdf3dd; }
+.family-card[data-accent="8"] .family-card__badge { color: #b03b6a; background: #fdebf2; }
+.family-card__name { grid-column: 2; grid-row: 1; align-self: end; margin: 0; color: var(--navy-950); font-size: .95rem; font-weight: 800; letter-spacing: .01em; overflow-wrap: anywhere; }
+.family-card__tag { grid-column: 2; grid-row: 2; align-self: start; margin: 0; color: var(--blue-700); font-size: .7rem; font-weight: 700; letter-spacing: .04em; }
+.family-card__desc { grid-column: 1 / -1; grid-row: 3; margin: 10px 0 0; color: var(--muted); font-size: .82rem; line-height: 1.55; }
+.family-card__link { grid-column: 1 / -1; grid-row: 4; align-self: end; min-height: 44px; margin-top: 10px; display: inline-flex; align-items: center; gap: 6px; color: var(--blue-700); font-size: .82rem; font-weight: 800; }
+.family-card__link span { font-size: .95rem; }
+.family-card__link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.family-card__state { grid-column: 1 / -1; grid-row: 4; align-self: end; margin-top: 10px; min-height: 26px; display: inline-flex; align-items: center; padding-inline: 10px; justify-self: start; border-radius: 999px; background: var(--blue-700); color: #fff; font-size: .72rem; font-weight: 800; }
+.family__inquiry { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 18px 0 0; color: var(--muted); font-size: .78rem; }
+.family-inquiry-link { min-height: 34px; display: inline-flex; align-items: center; padding-inline: 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--blue-700); font-size: .76rem; font-weight: 700; text-decoration: none; }
+.family-inquiry-link:hover, .family-inquiry-link:focus-visible { border-color: var(--blue-700); text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 560px) { .family__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 960px) { .family__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } .family-card { padding: 18px; } }

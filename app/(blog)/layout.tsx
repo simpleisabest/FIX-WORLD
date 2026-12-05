@@ -5,6 +5,8 @@ import "../globals.css";
 import "./blog.css";
 import { blogChrome, blogIndexingEnabled } from "@/lib/content/blog";
 import { OperatorLegal } from "@/components/operator-legal";
+import { FamilyGrid } from "@/components/family-grid";
+import { getMessages } from "@/lib/messages";
 import { AdsenseScript } from "@/components/adsense-script";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { adsenseAccountMeta } from "@/lib/ad-config";
@@ -47,6 +49,7 @@ export default function BlogLayout({ children }: Readonly<{ children: React.Reac
           <main id="top" tabIndex={-1}>
             {children}
           </main>
+          <FamilyGrid t={getMessages("ko")} current="fix-world" />
           <footer className="blog-footer">
             <div className="container">
               <p>{blogChrome.siteName}</p>

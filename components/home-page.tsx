@@ -38,6 +38,7 @@ import { AdSlot } from "./ad-slot";
 import { PartnerCta } from "./partner-cta";
 import { brandConfig } from "@/lib/brand-config";
 import { OperatorLegal } from "./operator-legal";
+import { FamilyGrid } from "@/components/family-grid";
 
 
 const quickIcons = [Camera, Monitor, FileSearch, ClipboardPaste, Headphones, PackageSearch];
@@ -203,6 +204,7 @@ export function HomePage({ locale, messages: t, searchEntries, guidesLocale, cat
       </main>
 
       <AdSlot placement="after-content" label={t.advertisement} />
+      <FamilyGrid t={t} current="fix-world" />
       <footer className="footer" id="community">
         <div className="container footer__top">
           <div><Brand compact /><p className="footer__intro">{t.footerIntro}</p><p className="footer__contact">{t.contactLabel}: <a className="footer__contact-link" href={`mailto:${brandConfig.contactEmail}`} aria-label={`${t.contactLabel}: ${brandConfig.contactEmail}`}><bdi dir="ltr">{brandConfig.contactEmail}</bdi></a></p></div>

@@ -2,6 +2,7 @@ import type { Locale } from "@/lib/i18n";
 import { brandConfig } from "@/lib/brand-config";
 import type { Messages } from "@/lib/messages";
 import { Brand } from "./brand";
+import { FamilyGrid } from "./family-grid";
 import { LanguageSelector } from "./language-selector";
 import { OperatorLegal } from "./operator-legal";
 
@@ -20,6 +21,8 @@ export function ContentHeader({ locale, t }: { locale: Locale; t: Messages }) {
 
 export function ContentFooter({ t, locale }: { t: Messages; locale: string }) {
   return (
+    <>
+    <FamilyGrid t={t} current="fix-world" />
     <footer className="footer">
       <div className="container footer__top">
         <div>
@@ -48,5 +51,6 @@ export function ContentFooter({ t, locale }: { t: Messages; locale: string }) {
         <p className="footer__legal">© {new Date().getFullYear()} {t.copyright}</p>
       </div>
     </footer>
+    </>
   );
 }
