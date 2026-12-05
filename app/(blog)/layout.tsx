@@ -1,0 +1,54 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import "../globals.css";
+import "./blog.css";
+import { blogChrome, blogIndexingEnabled } from "@/lib/content/blog";
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://fixworld.app"),
+  title: { default: blogChrome.titleDefault, template: blogChrome.titleTemplate },
+  description: blogChrome.indexLead,
+  applicationName: blogChrome.siteName,
+  formatDetection: { email: false, address: false, telephone: false },
+  other: { google: "notranslate" },
+  // The guide section is published for search and answer-engine inflow (owner brief, 2026-12-05).
+  // The rest of FIX WORLD keeps its existing preview noindex policy; see lib/content/blog.ts.
+  robots: blogIndexingEnabled
+    ? { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } }
+    : { index: false, follow: false },
+};
+
+export default function BlogLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="ko">
+      <body>
+        <div className="blog-shell">
+          <header className="blog-header">
+            <div className="container blog-header__inner">
+              <Link className="brand brand--compact" href={blogChrome.brandHref} aria-label={blogChrome.brandLabel}>
+                <Image src="/brand/fix-world-logo-web.webp" alt={blogChrome.siteName} width={1440} height={480} unoptimized />
+              </Link>
+              <nav className="blog-nav" aria-label={blogChrome.navLabel}>
+                {blogChrome.nav.map((item) => (
+                  <Link key={item.href} href={item.href}>
+                    {item.label}
+                  </Link>
+                ))}
+              </nav>
+            </div>
+          </header>
+          <main id="top" tabIndex={-1}>
+            {children}
+          </main>
+          <footer className="blog-footer">
+            <div className="container">
+              <p>{blogChrome.siteName}</p>
+              <p className="blog-footer__note">{blogChrome.disclosure}</p>
+            </div>
+          </footer>
+        </div>
+      </body>
+    </html>
+  );
+}
