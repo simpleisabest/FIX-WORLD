@@ -4,13 +4,8 @@ import { chromium } from 'playwright';
 import { dictionaries, dictionaryMaps, flatten, locales, sourceAudit, validateValues, valueIssue, isIdentifier } from './i18n-policy.mjs';
 import { readFileSync } from 'node:fs';
 import { collectPage, contentArticleRules, contentIndexRules, contentPageFindings, homepageRules, renderedFindings, waitForLocaleRender } from './language-leakage-dom.mjs';
+import { isAdsenseUrl as isAdsense, isAdsenseConsoleNoise as adsenseNoise } from './adsense-qa.mjs';
 
-// The AdSense loader always runs (D-015). Its publisher endpoints, beacon traffic and its
-// own report-only CSP notices are third-party noise, not page runtime errors.
-const adsenseUrl = /^https?:\/\/([a-z0-9-]+\.)*(googlesyndication\.com|doubleclick\.net|adtrafficquality\.google)\//i;
-const adsenseFrame = /^https?:\/\/www\.google\.com\/recaptcha\//i;
-const adsenseNoise = /report-only Content Security Policy|Framing 'https?:\/\/www\.google\.com\/'/;
-const isAdsense = (url) => adsenseUrl.test(url) || adsenseFrame.test(url);
 
 const fixes = ['hp', 'canon', 'brother', 'epson'].flatMap((brand) => JSON.parse(readFileSync(`content/fixes/${brand}.json`, 'utf8')).fixes);
 function contentAllowed(locale) {

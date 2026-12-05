@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { chromium } from "playwright";
 import axe from "axe-core";
+import { isAdsenseUrl as isAdsense, isAdsenseConsoleNoise as adsenseNoise } from "./adsense-qa.mjs";
 
 const dictionaries = JSON.parse(readFileSync(new URL("../lib/translations.json", import.meta.url), "utf8"));
 const locales = ["en", "ko", "ja", "es", "pt", "de", "fr", "zh-CN", "zh-TW", "hi", "id", "it", "vi", "ar", "ru"];
@@ -51,10 +52,6 @@ try {
     // own report-only CSP notices are third-party noise: a blocked or failed ad must never be
     // read as a page error or as user input leaving the page. Any other request, any non-GET
     // to another origin, and any page-origin console/page error still fails.
-    const adsenseUrl = /^https:\/\/([a-z0-9-]+\.)*(googlesyndication\.com|doubleclick\.net|adtrafficquality\.google)\//i;
-    const adsenseFrame = /^https:\/\/www\.google\.com\/recaptcha\//i;
-    const adsenseNoise = /report-only Content Security Policy|Framing 'https:\/\/www\.google\.com\/'/;
-    const isAdsense = (url) => adsenseUrl.test(url) || adsenseFrame.test(url);
     page.on('console', (message) => {
       if (message.type() !== 'error') return;
       if (isAdsense(message.location()?.url ?? '') || adsenseNoise.test(message.text())) return;
