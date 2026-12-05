@@ -183,6 +183,17 @@
         "printer": "Printers and printing",
         "security": "Security advisories"
       }
+    },
+    "partners": {
+      "eyebrow": "PAID SERVICES FROM THE SAME TEAM",
+      "title": "When a free tool is not enough",
+      "body": "These three paid services are run by the same operator as this site. Check what each one covers and what it costs before you sign up.",
+      "bizaitoTagline": "AI shop, e-books and ready-to-use automation",
+      "bizaitoCta": "Open the BIZAITO store",
+      "dbtalkTagline": "Compliant sales funnels and customer database automation for seven industries",
+      "dbtalkCta": "Explore dbtalk",
+      "backlinkTagline": "Global SEO backlinks and lasting search visibility",
+      "backlinkCta": "Explore BACKLINK-SIGNAL"
     }
   },
   "ko": {
@@ -369,6 +380,17 @@
         "printer": "프린터·인쇄",
         "security": "보안 공지"
       }
+    },
+    "partners": {
+      "eyebrow": "같은 팀이 운영하는 유료 서비스",
+      "title": "무료 도구로는 부족할 때",
+      "body": "세 서비스 모두 이 사이트와 같은 운영자가 직접 운영합니다. 가입 전에 각 사이트에서 제공 범위와 가격을 먼저 확인하세요.",
+      "bizaitoTagline": "AI 쇼핑몰·전자책·바로 쓰는 자동화",
+      "bizaitoCta": "BIZAITO 스토어 보기",
+      "dbtalkTagline": "7대 업종 합법 퍼널·고객 DB 자동화",
+      "dbtalkCta": "dbtalk 살펴보기",
+      "backlinkTagline": "글로벌 SEO 백링크·지속 노출 자산",
+      "backlinkCta": "BACKLINK-SIGNAL 살펴보기"
     }
   },
   "ja": {
@@ -555,6 +577,17 @@
         "printer": "プリンターと印刷",
         "security": "セキュリティ情報"
       }
+    },
+    "partners": {
+      "eyebrow": "同じチームが運営する有料サービス",
+      "title": "無料ツールだけでは足りないとき",
+      "body": "3つとも、このサイトと同じ運営者が直接運営しています。登録前に各サイトで提供内容と料金をご確認ください。",
+      "bizaitoTagline": "AIショップ・電子書籍・すぐ使える自動化",
+      "bizaitoCta": "BIZAITOストアを見る",
+      "dbtalkTagline": "7業種の適法なファネルと顧客データ自動化",
+      "dbtalkCta": "dbtalkを見る",
+      "backlinkTagline": "グローバルSEOの被リンクと持続的な検索露出",
+      "backlinkCta": "BACKLINK-SIGNALを見る"
     }
   },
   "es": {
@@ -741,6 +774,17 @@
         "printer": "Impresoras e impresión",
         "security": "Avisos de seguridad"
       }
+    },
+    "partners": {
+      "eyebrow": "SERVICIOS DE PAGO DEL MISMO EQUIPO",
+      "title": "Cuando una herramienta gratuita no basta",
+      "body": "Los tres servicios los gestiona el mismo operador que este sitio. Consulta qué incluye cada uno y cuánto cuesta antes de registrarte.",
+      "bizaitoTagline": "Tienda de IA, libros electrónicos y automatización lista para usar",
+      "bizaitoCta": "Abrir la tienda BIZAITO",
+      "dbtalkTagline": "Embudos legales y automatización de la base de clientes para siete sectores",
+      "dbtalkCta": "Ver dbtalk",
+      "backlinkTagline": "Enlaces entrantes SEO globales y visibilidad sostenida",
+      "backlinkCta": "Ver BACKLINK-SIGNAL"
     }
   },
   "pt": {
@@ -927,6 +971,17 @@
         "printer": "Impressoras e impressão",
         "security": "Avisos de segurança"
       }
+    },
+    "partners": {
+      "eyebrow": "SERVIÇOS PAGOS DA MESMA EQUIPE",
+      "title": "Quando a ferramenta gratuita não basta",
+      "body": "Os três serviços são operados pela mesma pessoa que mantém este site. Veja o que cada um inclui e quanto custa antes de se cadastrar.",
+      "bizaitoTagline": "Loja de IA, e-books e automação pronta para usar",
+      "bizaitoCta": "Abrir a loja BIZAITO",
+      "dbtalkTagline": "Funis legais e automação da base de clientes para sete setores",
+      "dbtalkCta": "Conhecer o dbtalk",
+      "backlinkTagline": "Backlinks de SEO global e visibilidade duradoura",
+      "backlinkCta": "Conhecer o BACKLINK-SIGNAL"
     }
   },
   "de": {
@@ -1113,6 +1168,17 @@
         "printer": "Drucker und Drucken",
         "security": "Sicherheitshinweise"
       }
+    },
+    "partners": {
+      "eyebrow": "KOSTENPFLICHTIGE DIENSTE AUS DEM GLEICHEN TEAM",
+      "title": "Wenn ein kostenloses Werkzeug nicht reicht",
+      "body": "Alle drei Dienste betreibt derselbe Anbieter wie diese Website. Prüfe vor der Anmeldung, was jeweils enthalten ist und was es kostet.",
+      "bizaitoTagline": "KI-Laden, E-Books und sofort nutzbare Automatisierung",
+      "bizaitoCta": "BIZAITO-Laden öffnen",
+      "dbtalkTagline": "Rechtskonforme Funnels und Kunden-Datenbank-Automatisierung für sieben Branchen",
+      "dbtalkCta": "dbtalk ansehen",
+      "backlinkTagline": "Globale SEO-Backlinks und dauerhafte Sichtbarkeit",
+      "backlinkCta": "BACKLINK-SIGNAL ansehen"
     }
   },
   "fr": {
@@ -1299,6 +1365,17 @@
         "printer": "Imprimantes et impression",
         "security": "Avis de sécurité"
       }
+    },
+    "partners": {
+      "eyebrow": "SERVICES PAYANTS DE LA MÊME ÉQUIPE",
+      "title": "Quand un outil gratuit ne suffit pas",
+      "body": "Les trois services sont gérés par le même éditeur que ce site. Vérifiez ce que chacun comprend et son prix avant de vous inscrire.",
+      "bizaitoTagline": "Boutique IA, e-books et automatisations prêtes à l'emploi",
+      "bizaitoCta": "Ouvrir la boutique BIZAITO",
+      "dbtalkTagline": "Tunnels de vente conformes et automatisation de la base clients pour sept secteurs",
+      "dbtalkCta": "Découvrir dbtalk",
+      "backlinkTagline": "Backlinks SEO internationaux et visibilité durable",
+      "backlinkCta": "Découvrir BACKLINK-SIGNAL"
     }
   },
   "zh-CN": {
@@ -1485,6 +1562,17 @@
         "printer": "打印机与打印",
         "security": "安全公告"
       }
+    },
+    "partners": {
+      "eyebrow": "同一团队运营的付费服务",
+      "title": "免费工具不够用时",
+      "body": "三项服务都由本站的同一位运营者直接运营。注册前请先在各网站确认服务范围和价格。",
+      "bizaitoTagline": "AI 商店、电子书与即用型自动化",
+      "bizaitoCta": "打开 BIZAITO 商店",
+      "dbtalkTagline": "七大行业合规漏斗与客户数据自动化",
+      "dbtalkCta": "了解 dbtalk",
+      "backlinkTagline": "全球 SEO 外链与持续曝光资产",
+      "backlinkCta": "了解 BACKLINK-SIGNAL"
     }
   },
   "zh-TW": {
@@ -1671,6 +1759,17 @@
         "printer": "印表機與列印",
         "security": "安全性公告"
       }
+    },
+    "partners": {
+      "eyebrow": "同一團隊經營的付費服務",
+      "title": "免費工具不夠用時",
+      "body": "三項服務都由本站的同一位經營者直接經營。註冊前請先在各網站確認服務範圍與價格。",
+      "bizaitoTagline": "AI 商店、電子書與即用型自動化",
+      "bizaitoCta": "開啟 BIZAITO 商店",
+      "dbtalkTagline": "七大產業合規漏斗與客戶資料自動化",
+      "dbtalkCta": "認識 dbtalk",
+      "backlinkTagline": "全球 SEO 反向連結與持續曝光資產",
+      "backlinkCta": "認識 BACKLINK-SIGNAL"
     }
   },
   "hi": {
@@ -1857,6 +1956,17 @@
         "printer": "प्रिंटर और प्रिंटिंग",
         "security": "सुरक्षा चेतावनियाँ"
       }
+    },
+    "partners": {
+      "eyebrow": "उसी टीम की सशुल्क सेवाएँ",
+      "title": "जब मुफ़्त टूल काफ़ी न हो",
+      "body": "तीनों सेवाएँ इस साइट के उसी संचालक द्वारा चलाई जाती हैं। साइन अप करने से पहले देखें कि हर सेवा में क्या मिलता है और उसका शुल्क क्या है।",
+      "bizaitoTagline": "AI दुकान, ई-पुस्तकें और तुरंत काम आने वाला ऑटोमेशन",
+      "bizaitoCta": "BIZAITO स्टोर खोलें",
+      "dbtalkTagline": "सात उद्योगों के लिए नियम-संगत फ़नल और ग्राहक डेटा ऑटोमेशन",
+      "dbtalkCta": "dbtalk देखें",
+      "backlinkTagline": "वैश्विक SEO बैकलिंक और टिकाऊ सर्च दृश्यता",
+      "backlinkCta": "BACKLINK-SIGNAL देखें"
     }
   },
   "id": {
@@ -2043,6 +2153,17 @@
         "printer": "Printer dan pencetakan",
         "security": "Pemberitahuan keamanan"
       }
+    },
+    "partners": {
+      "eyebrow": "LAYANAN BERBAYAR DARI TIM YANG SAMA",
+      "title": "Saat alat gratis tidak cukup",
+      "body": "Ketiga layanan dijalankan oleh operator yang sama dengan situs ini. Periksa isi dan harga masing-masing sebelum mendaftar.",
+      "bizaitoTagline": "Toko AI, e-book, dan otomasi siap pakai",
+      "bizaitoCta": "Buka toko BIZAITO",
+      "dbtalkTagline": "Funnel yang patuh aturan dan otomasi basis data pelanggan untuk tujuh industri",
+      "dbtalkCta": "Lihat dbtalk",
+      "backlinkTagline": "Backlink SEO global dan visibilitas pencarian jangka panjang",
+      "backlinkCta": "Lihat BACKLINK-SIGNAL"
     }
   },
   "it": {
@@ -2229,6 +2350,17 @@
         "printer": "Stampanti e stampa",
         "security": "Avvisi di sicurezza"
       }
+    },
+    "partners": {
+      "eyebrow": "SERVIZI A PAGAMENTO DELLO STESSO TEAM",
+      "title": "Quando uno strumento gratuito non basta",
+      "body": "I tre servizi sono gestiti dallo stesso operatore di questo sito. Controlla cosa include ciascuno e quanto costa prima di iscriverti.",
+      "bizaitoTagline": "Negozio AI, e-book e automazioni pronte all'uso",
+      "bizaitoCta": "Apri il negozio BIZAITO",
+      "dbtalkTagline": "Funnel conformi e automazione della base clienti per sette settori",
+      "dbtalkCta": "Scopri dbtalk",
+      "backlinkTagline": "Backlink SEO globali e visibilità duratura",
+      "backlinkCta": "Scopri BACKLINK-SIGNAL"
     }
   },
   "vi": {
@@ -2415,6 +2547,17 @@
         "printer": "Máy in và in ấn",
         "security": "Khuyến cáo bảo mật"
       }
+    },
+    "partners": {
+      "eyebrow": "DỊCH VỤ TRẢ PHÍ CỦA CÙNG ĐỘI NGŨ",
+      "title": "Khi công cụ miễn phí chưa đủ",
+      "body": "Cả ba dịch vụ đều do cùng đơn vị vận hành với trang này. Hãy xem mỗi dịch vụ gồm những gì và giá bao nhiêu trước khi đăng ký.",
+      "bizaitoTagline": "Cửa hàng AI, sách điện tử và tự động hóa dùng ngay",
+      "bizaitoCta": "Mở cửa hàng BIZAITO",
+      "dbtalkTagline": "Phễu bán hàng hợp pháp và tự động hóa dữ liệu khách hàng cho bảy ngành",
+      "dbtalkCta": "Xem dbtalk",
+      "backlinkTagline": "Backlink SEO toàn cầu và hiển thị bền vững",
+      "backlinkCta": "Xem BACKLINK-SIGNAL"
     }
   },
   "ar": {
@@ -2601,6 +2744,17 @@
         "printer": "الطابعات والطباعة",
         "security": "تنبيهات الأمان"
       }
+    },
+    "partners": {
+      "eyebrow": "خدمات مدفوعة من الفريق نفسه",
+      "title": "حين لا تكفي الأداة المجانية",
+      "body": "الخدمات الثلاث يديرها المشغّل نفسه الذي يدير هذا الموقع. تحقّق من محتوى كل خدمة وسعرها قبل التسجيل.",
+      "bizaitoTagline": "متجر للذكاء الاصطناعي وكتب إلكترونية وأتمتة جاهزة",
+      "bizaitoCta": "افتح متجر BIZAITO",
+      "dbtalkTagline": "مسارات بيع متوافقة مع الأنظمة وأتمتة قاعدة العملاء لسبعة قطاعات",
+      "dbtalkCta": "استكشف dbtalk",
+      "backlinkTagline": "روابط خلفية عالمية للسيو وظهور بحثي مستدام",
+      "backlinkCta": "استكشف BACKLINK-SIGNAL"
     }
   },
   "ru": {
@@ -2787,6 +2941,17 @@
         "printer": "Принтеры и печать",
         "security": "Уведомления безопасности"
       }
+    },
+    "partners": {
+      "eyebrow": "ПЛАТНЫЕ СЕРВИСЫ ТОЙ ЖЕ КОМАНДЫ",
+      "title": "Когда бесплатного инструмента не хватает",
+      "body": "Все три сервиса ведёт тот же оператор, что и этот сайт. Перед регистрацией проверьте, что входит в каждый сервис и сколько он стоит.",
+      "bizaitoTagline": "Магазин ИИ, электронные книги и готовая автоматизация",
+      "bizaitoCta": "Открыть магазин BIZAITO",
+      "dbtalkTagline": "Легальные воронки и автоматизация клиентской базы для семи отраслей",
+      "dbtalkCta": "Посмотреть dbtalk",
+      "backlinkTagline": "Глобальные SEO-бэклинки и устойчивая видимость в поиске",
+      "backlinkCta": "Посмотреть BACKLINK-SIGNAL"
     }
   }
 }

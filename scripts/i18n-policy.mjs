@@ -45,7 +45,10 @@ const permittedScripts = {
   hi: ['Devanagari'], id: [], it: [], vi: [], ar: ['Arabic'], ru: ['Cyrillic'],
 };
 // Exact brands/standards/code patterns, never arbitrary UI sentences or containers.
-export const identifiers = ['FIX WORLD', 'FIX WORLD™', 'BEFORE YOU FIX™', 'MACHINE PASSPORT™', '24/7 RADAR', 'HTTP', 'HTTPS', 'DNS', 'TLS', 'SMTP', 'USB', 'Wi-Fi', 'Bluetooth', 'API', 'URL', 'Error Code', 'Model Number', 'Protocol'];
+// The three paid services shown in the operator CTA are brand names, so they are
+// identical in every locale and must not read as English leakage.
+export const identifiers = ['FIX WORLD', 'FIX WORLD™', 'BEFORE YOU FIX™', 'MACHINE PASSPORT™', '24/7 RADAR', 'BIZAITO', 'dbtalk', 'BACKLINK-SIGNAL', 'HTTP', 'HTTPS', 'DNS', 'TLS', 'SMTP', 'USB', 'Wi-Fi', 'Bluetooth', 'API', 'URL', 'Error Code', 'Model Number', 'Protocol'];
+
 export function isIdentifier(value) {
   return identifiers.includes(value) || value === contactEmail || /^(?:[A-Z]\d{4}|ERR_[A-Z_\d]+|HTTP\/\d(?:\.\d)?|https?:\/\/[^\s]+|[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})+)$/.test(value);
 }

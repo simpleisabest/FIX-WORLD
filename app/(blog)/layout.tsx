@@ -8,6 +8,7 @@ import { OperatorLegal } from "@/components/operator-legal";
 import { AdsenseScript } from "@/components/adsense-script";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { adsenseAccountMeta } from "@/lib/ad-config";
+import { GOOGLE_SITE_VERIFICATION } from "@/lib/brand-metadata";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://fixworld.app"),
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
   applicationName: blogChrome.siteName,
   formatDetection: { email: false, address: false, telephone: false },
   other: { google: "notranslate", ...adsenseAccountMeta },
+  verification: { google: GOOGLE_SITE_VERIFICATION },
   // The guide section is published for search and answer-engine inflow (owner brief, 2026-12-05).
   // The rest of FIX WORLD keeps its existing preview noindex policy; see lib/content/blog.ts.
   robots: blogIndexingEnabled

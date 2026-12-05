@@ -3,7 +3,11 @@ import type { Metadata } from "next";
 // Content fingerprint changes the static URL when the approved source changes.
 const iconBase = "/brand/favicon-b29cae7bc17a";
 
-export const brandMetadata: Pick<Metadata, "icons" | "manifest"> = {
+// Search Console ownership token issued for fixworld.app. One token covers the
+// whole property, so it is served from every layout that renders <head>.
+export const GOOGLE_SITE_VERIFICATION = "zbncMKizlw8qpzA_Y7dSGXr01WsHIHtzrh2qY7YMnkE";
+
+export const brandMetadata: Pick<Metadata, "icons" | "manifest" | "verification"> = {
   icons: {
     icon: [16, 32, 48].map((size) => ({
       url: `${iconBase}/favicon-${size}x${size}.png`,
@@ -13,4 +17,5 @@ export const brandMetadata: Pick<Metadata, "icons" | "manifest"> = {
     apple: { url: `${iconBase}/apple-touch-icon.png`, sizes: "180x180", type: "image/png" },
   },
   manifest: `${iconBase}/manifest.webmanifest`,
+  verification: { google: GOOGLE_SITE_VERIFICATION },
 };
