@@ -161,6 +161,28 @@
       "availableNotice": "These guides are published in English and Korean only. No machine translation is used.",
       "languageNotice": "Guide text is published in English and Korean. Titles below stay in their published language.",
       "searchResults": "Matching guides"
+    },
+    "radar": {
+      "title": "Live service radar",
+      "intro": "Every few hours we check official status pages, release channels and security catalogs for faults, patches and known exploits that affect printers, computers, phones, browsers and the services they depend on.",
+      "notice": "Every entry links to the publisher's own page. We store only the headline, state, time and link, never the article text.",
+      "updated": "Feed updated",
+      "source": "Official page",
+      "guide": "Open the fix guides",
+      "empty": "No approved source has published an incident or advisory in the recent window. The collector keeps checking on schedule.",
+      "status": {
+        "ongoing": "In progress",
+        "scheduled": "Scheduled",
+        "resolved": "Resolved"
+      },
+      "categories": {
+        "cloud": "Cloud and platforms",
+        "network": "Network and delivery",
+        "os": "Operating systems",
+        "browser": "Browsers",
+        "printer": "Printers and printing",
+        "security": "Security advisories"
+      }
     }
   },
   "ko": {
@@ -325,6 +347,28 @@
       "availableNotice": "이 가이드는 영어와 한국어로만 제공하며 기계 번역을 쓰지 않습니다.",
       "languageNotice": "가이드 본문은 영어와 한국어로 제공됩니다. 아래 제목은 발행 언어 그대로 표시합니다.",
       "searchResults": "일치하는 가이드"
+    },
+    "radar": {
+      "title": "실시간 서비스 레이더",
+      "intro": "몇 시간마다 공식 상태 페이지와 릴리스 채널, 보안 공지를 확인해 프린터, 컴퓨터, 휴대폰, 브라우저와 그 기반 서비스에 영향을 주는 장애, 패치, 알려진 취약점을 모읍니다.",
+      "notice": "각 항목은 게시한 기관의 원문 페이지로 연결됩니다. 제목, 상태, 시각, 링크만 저장하고 기사 본문은 저장하지 않습니다.",
+      "updated": "피드 갱신",
+      "source": "공식 페이지",
+      "guide": "해결 가이드 열기",
+      "empty": "최근 기간에 승인된 출처가 게시한 장애나 보안 공지가 없습니다. 수집기는 예정된 주기로 계속 확인합니다.",
+      "status": {
+        "ongoing": "진행 중",
+        "scheduled": "예정",
+        "resolved": "복구됨"
+      },
+      "categories": {
+        "cloud": "클라우드·플랫폼",
+        "network": "네트워크·전송",
+        "os": "운영체제",
+        "browser": "브라우저",
+        "printer": "프린터·인쇄",
+        "security": "보안 공지"
+      }
     }
   },
   "ja": {
@@ -489,6 +533,28 @@
       "availableNotice": "このガイドは英語と韓国語のみで提供しています。機械翻訳は使用していません。",
       "languageNotice": "ガイド本文は英語と韓国語で提供しています。以下のタイトルは公開時の言語のまま表示しています。",
       "searchResults": "該当するガイド"
+    },
+    "radar": {
+      "title": "サービス障害レーダー",
+      "intro": "数時間ごとに公式のステータスページ、リリース情報、セキュリティ告知を確認し、プリンター、パソコン、スマートフォン、ブラウザーとその基盤サービスに影響する障害、修正、既知の脆弱性をまとめます。",
+      "notice": "各項目は発表元の公式ページにリンクしています。見出し、状態、時刻、リンクのみを保存し、記事本文は保存しません。",
+      "updated": "フィード更新",
+      "source": "公式ページ",
+      "guide": "修理ガイドを開く",
+      "empty": "最近の期間に承認済みの情報源が公表した障害や注意喚起はありません。収集は決まった間隔で続きます。",
+      "status": {
+        "ongoing": "対応中",
+        "scheduled": "予定",
+        "resolved": "解決済み"
+      },
+      "categories": {
+        "cloud": "クラウドと基盤",
+        "network": "ネットワークと配信",
+        "os": "オペレーティングシステム",
+        "browser": "ブラウザー",
+        "printer": "プリンターと印刷",
+        "security": "セキュリティ情報"
+      }
     }
   },
   "es": {
@@ -653,6 +719,28 @@
       "availableNotice": "Estas guías se publican solo en inglés y coreano. No se utiliza traducción automática.",
       "languageNotice": "El texto de las guías se publica en inglés y coreano. Los títulos siguientes se muestran en su idioma de publicación.",
       "searchResults": "Guías coincidentes"
+    },
+    "radar": {
+      "title": "Radar de servicios en vivo",
+      "intro": "Cada pocas horas revisamos páginas de estado oficiales, canales de versiones y catálogos de seguridad para reunir fallos, parches y vulnerabilidades conocidas que afectan a impresoras, ordenadores, teléfonos, navegadores y los servicios de los que dependen.",
+      "notice": "Cada entrada enlaza a la página del propio editor. Solo guardamos el titular, el estado, la hora y el enlace, nunca el texto del artículo.",
+      "updated": "Boletín actualizado",
+      "source": "Página oficial",
+      "guide": "Abrir las guías de reparación",
+      "empty": "Ninguna fuente aprobada ha publicado un incidente o aviso en el periodo reciente. El recolector sigue revisando según el calendario.",
+      "status": {
+        "ongoing": "En curso",
+        "scheduled": "Programado",
+        "resolved": "Resuelto"
+      },
+      "categories": {
+        "cloud": "Nube y plataformas",
+        "network": "Red y entrega",
+        "os": "Sistemas operativos",
+        "browser": "Navegadores",
+        "printer": "Impresoras e impresión",
+        "security": "Avisos de seguridad"
+      }
     }
   },
   "pt": {
@@ -817,6 +905,28 @@
       "availableNotice": "Estes guias são publicados apenas em inglês e coreano. Não usamos tradução automática.",
       "languageNotice": "O texto dos guias é publicado em inglês e coreano. Os títulos abaixo aparecem no idioma de publicação.",
       "searchResults": "Guias correspondentes"
+    },
+    "radar": {
+      "title": "Radar de serviços ao vivo",
+      "intro": "A cada poucas horas verificamos páginas de status oficiais, canais de lançamento e catálogos de segurança para reunir falhas, correções e vulnerabilidades conhecidas que afetam impressoras, computadores, celulares, navegadores e os serviços dos quais dependem.",
+      "notice": "Cada item leva à página do próprio publicador. Guardamos apenas o título, o estado, o horário e o link, nunca o texto da matéria.",
+      "updated": "Feed atualizado",
+      "source": "Página oficial do editor",
+      "guide": "Abrir os guias de conserto",
+      "empty": "Nenhuma fonte aprovada publicou incidente ou aviso no período recente. O coletor continua verificando no horário previsto.",
+      "status": {
+        "ongoing": "Em andamento",
+        "scheduled": "Agendado",
+        "resolved": "Resolvido"
+      },
+      "categories": {
+        "cloud": "Nuvem e plataformas",
+        "network": "Rede e entrega",
+        "os": "Sistemas operacionais",
+        "browser": "Navegadores web",
+        "printer": "Impressoras e impressão",
+        "security": "Avisos de segurança"
+      }
     }
   },
   "de": {
@@ -981,6 +1091,28 @@
       "availableNotice": "Diese Anleitungen erscheinen nur auf Englisch und Koreanisch. Maschinelle Übersetzung wird nicht verwendet.",
       "languageNotice": "Der Anleitungstext erscheint auf Englisch und Koreanisch. Die Titel unten stehen in ihrer Veröffentlichungssprache.",
       "searchResults": "Passende Anleitungen"
+    },
+    "radar": {
+      "title": "Live-Radar für Dienste",
+      "intro": "Alle paar Stunden prüfen wir offizielle Statusseiten, Release-Kanäle und Sicherheitskataloge auf Störungen, Patches und bekannte Schwachstellen, die Drucker, Computer, Telefone, Browser und die dahinterliegenden Dienste betreffen.",
+      "notice": "Jeder Eintrag verweist auf die Seite des Herausgebers. Gespeichert werden nur Überschrift, Zustand, Zeit und Link, niemals der Artikeltext.",
+      "updated": "Feed aktualisiert",
+      "source": "Offizielle Seite",
+      "guide": "Reparaturanleitungen öffnen",
+      "empty": "Im letzten Zeitraum hat keine zugelassene Quelle eine Störung oder Warnung veröffentlicht. Der Sammler prüft weiter nach Zeitplan.",
+      "status": {
+        "ongoing": "Läuft",
+        "scheduled": "Geplant",
+        "resolved": "Behoben"
+      },
+      "categories": {
+        "cloud": "Cloud und Plattformen",
+        "network": "Netz und Auslieferung",
+        "os": "Betriebssysteme",
+        "browser": "Webbrowser",
+        "printer": "Drucker und Drucken",
+        "security": "Sicherheitshinweise"
+      }
     }
   },
   "fr": {
@@ -1145,6 +1277,28 @@
       "availableNotice": "Ces guides sont publiés uniquement en anglais et en coréen. Aucune traduction automatique n'est utilisée.",
       "languageNotice": "Le texte des guides est publié en anglais et en coréen. Les titres ci-dessous restent dans leur langue de publication.",
       "searchResults": "Guides correspondants"
+    },
+    "radar": {
+      "title": "Radar des services en direct",
+      "intro": "Toutes les quelques heures, nous consultons les pages d'état officielles, les canaux de version et les catalogues de sécurité pour réunir pannes, correctifs et vulnérabilités connues touchant les imprimantes, les ordinateurs, les téléphones, les navigateurs et les services dont ils dépendent.",
+      "notice": "Chaque entrée renvoie à la page de l'éditeur. Nous ne conservons que le titre, l'état, l'heure et le lien, jamais le texte de l'article.",
+      "updated": "Fil mis à jour",
+      "source": "Page officielle",
+      "guide": "Ouvrir les guides de réparation",
+      "empty": "Aucune source approuvée n'a publié d'incident ou d'avis sur la période récente. Le collecteur continue de vérifier selon le calendrier.",
+      "status": {
+        "ongoing": "En cours",
+        "scheduled": "Prévu",
+        "resolved": "Résolu"
+      },
+      "categories": {
+        "cloud": "Cloud et plateformes",
+        "network": "Réseau et diffusion",
+        "os": "Systèmes d'exploitation",
+        "browser": "Navigateurs",
+        "printer": "Imprimantes et impression",
+        "security": "Avis de sécurité"
+      }
     }
   },
   "zh-CN": {
@@ -1309,6 +1463,28 @@
       "availableNotice": "这些指南目前仅提供英文和韩文,不使用机器翻译。",
       "languageNotice": "指南正文以英文和韩文发布。下方标题保留发布语言。",
       "searchResults": "匹配的指南"
+    },
+    "radar": {
+      "title": "实时服务雷达",
+      "intro": "每隔几小时，我们会检查官方状态页、发布渠道和安全公告，汇集影响打印机、电脑、手机、浏览器及其依赖服务的故障、补丁和已知漏洞。",
+      "notice": "每条记录都链接到发布者自己的页面。我们只保存标题、状态、时间和链接，不保存文章正文。",
+      "updated": "信息源已更新",
+      "source": "官方页面",
+      "guide": "打开维修指南",
+      "empty": "最近一段时间内没有已批准的来源发布故障或安全公告。采集器会按计划继续检查。",
+      "status": {
+        "ongoing": "处理中",
+        "scheduled": "已计划",
+        "resolved": "已恢复"
+      },
+      "categories": {
+        "cloud": "云与平台",
+        "network": "网络与分发",
+        "os": "操作系统",
+        "browser": "浏览器",
+        "printer": "打印机与打印",
+        "security": "安全公告"
+      }
     }
   },
   "zh-TW": {
@@ -1473,6 +1649,28 @@
       "availableNotice": "這些指南目前僅提供英文與韓文,不使用機器翻譯。",
       "languageNotice": "指南正文以英文與韓文發布。下方標題保留發布語言。",
       "searchResults": "相符的指南"
+    },
+    "radar": {
+      "title": "即時服務雷達",
+      "intro": "每隔幾小時，我們會檢查官方狀態頁、發行管道與安全公告，彙整影響印表機、電腦、手機、瀏覽器及其依賴服務的故障、修補程式與已知漏洞。",
+      "notice": "每筆紀錄都連到發布者自己的頁面。我們只保存標題、狀態、時間與連結，不保存文章正文。",
+      "updated": "來源已更新",
+      "source": "官方頁面",
+      "guide": "開啟維修指南",
+      "empty": "最近期間沒有已核准的來源發布故障或安全公告。收集器會依排程繼續檢查。",
+      "status": {
+        "ongoing": "處理中",
+        "scheduled": "已排定",
+        "resolved": "已恢復"
+      },
+      "categories": {
+        "cloud": "雲端與平台",
+        "network": "網路與傳遞",
+        "os": "作業系統",
+        "browser": "瀏覽器",
+        "printer": "印表機與列印",
+        "security": "安全性公告"
+      }
     }
   },
   "hi": {
@@ -1637,6 +1835,28 @@
       "availableNotice": "ये गाइड केवल अंग्रेज़ी और कोरियाई में प्रकाशित हैं। मशीन अनुवाद का उपयोग नहीं होता।",
       "languageNotice": "गाइड का पाठ अंग्रेज़ी और कोरियाई में प्रकाशित है। नीचे के शीर्षक अपनी प्रकाशन भाषा में हैं।",
       "searchResults": "मेल खाती गाइड"
+    },
+    "radar": {
+      "title": "सेवा स्थिति रडार",
+      "intro": "हर कुछ घंटों में हम आधिकारिक स्टेटस पेज, रिलीज़ चैनल और सुरक्षा सूची देखकर प्रिंटर, कंप्यूटर, फ़ोन, ब्राउज़र और उन पर निर्भर सेवाओं को प्रभावित करने वाली खराबी, पैच और ज्ञात कमज़ोरियाँ इकट्ठा करते हैं।",
+      "notice": "हर प्रविष्टि प्रकाशक के अपने पेज से जुड़ी है। हम केवल शीर्षक, स्थिति, समय और लिंक रखते हैं, लेख का पाठ कभी नहीं।",
+      "updated": "फ़ीड अपडेट हुआ",
+      "source": "आधिकारिक पेज",
+      "guide": "मरम्मत गाइड खोलें",
+      "empty": "हाल की अवधि में किसी स्वीकृत स्रोत ने कोई खराबी या चेतावनी जारी नहीं की। संग्रहकर्ता तय समय पर जाँच जारी रखता है।",
+      "status": {
+        "ongoing": "चल रहा है",
+        "scheduled": "निर्धारित",
+        "resolved": "हल हो गया"
+      },
+      "categories": {
+        "cloud": "क्लाउड और प्लेटफ़ॉर्म",
+        "network": "नेटवर्क और डिलीवरी",
+        "os": "ऑपरेटिंग सिस्टम",
+        "browser": "ब्राउज़र",
+        "printer": "प्रिंटर और प्रिंटिंग",
+        "security": "सुरक्षा चेतावनियाँ"
+      }
     }
   },
   "id": {
@@ -1801,6 +2021,28 @@
       "availableNotice": "Panduan ini hanya tersedia dalam bahasa Inggris dan Korea. Tidak ada terjemahan mesin.",
       "languageNotice": "Teks panduan tersedia dalam bahasa Inggris dan Korea. Judul di bawah tetap dalam bahasa terbitnya.",
       "searchResults": "Panduan yang cocok"
+    },
+    "radar": {
+      "title": "Radar layanan langsung",
+      "intro": "Setiap beberapa jam kami memeriksa halaman status resmi, kanal rilis, dan katalog keamanan untuk mengumpulkan gangguan, tambalan, dan kerentanan yang diketahui memengaruhi printer, komputer, ponsel, peramban, serta layanan yang menopangnya.",
+      "notice": "Setiap entri menautkan ke halaman penerbit sendiri. Kami hanya menyimpan judul, status, waktu, dan tautan, bukan teks artikel.",
+      "updated": "Umpan diperbarui",
+      "source": "Halaman resmi",
+      "guide": "Buka panduan perbaikan",
+      "empty": "Tidak ada gangguan atau pemberitahuan dari sumber yang disetujui pada periode terakhir. Pengumpul tetap memeriksa sesuai jadwal.",
+      "status": {
+        "ongoing": "Sedang berlangsung",
+        "scheduled": "Dijadwalkan",
+        "resolved": "Selesai"
+      },
+      "categories": {
+        "cloud": "Awan dan platform",
+        "network": "Jaringan dan pengiriman",
+        "os": "Sistem operasi",
+        "browser": "Peramban",
+        "printer": "Printer dan pencetakan",
+        "security": "Pemberitahuan keamanan"
+      }
     }
   },
   "it": {
@@ -1965,6 +2207,28 @@
       "availableNotice": "Queste guide sono pubblicate solo in inglese e coreano. Non viene usata la traduzione automatica.",
       "languageNotice": "Il testo delle guide è pubblicato in inglese e coreano. I titoli sotto restano nella lingua di pubblicazione.",
       "searchResults": "Guide corrispondenti"
+    },
+    "radar": {
+      "title": "Radar dei servizi in tempo reale",
+      "intro": "Ogni poche ore controlliamo le pagine di stato ufficiali, i canali di rilascio e i cataloghi di sicurezza per raccogliere guasti, correzioni e vulnerabilità note che riguardano stampanti, computer, telefoni, browser e i servizi da cui dipendono.",
+      "notice": "Ogni voce rimanda alla pagina dell'editore. Conserviamo solo titolo, stato, orario e collegamento, mai il testo dell'articolo.",
+      "updated": "Feed aggiornato",
+      "source": "Pagina ufficiale",
+      "guide": "Apri le guide di riparazione",
+      "empty": "Nessuna fonte approvata ha pubblicato guasti o avvisi nel periodo recente. Il raccoglitore continua a controllare secondo il calendario.",
+      "status": {
+        "ongoing": "In corso",
+        "scheduled": "Programmato",
+        "resolved": "Risolto"
+      },
+      "categories": {
+        "cloud": "Cloud e piattaforme",
+        "network": "Rete e distribuzione",
+        "os": "Sistemi operativi",
+        "browser": "Browser web",
+        "printer": "Stampanti e stampa",
+        "security": "Avvisi di sicurezza"
+      }
     }
   },
   "vi": {
@@ -2129,6 +2393,28 @@
       "availableNotice": "Các hướng dẫn này chỉ có bằng tiếng Anh và tiếng Hàn. Không dùng dịch máy.",
       "languageNotice": "Nội dung hướng dẫn có bằng tiếng Anh và tiếng Hàn. Tiêu đề bên dưới giữ nguyên ngôn ngữ phát hành.",
       "searchResults": "Hướng dẫn phù hợp"
+    },
+    "radar": {
+      "title": "Ra-đa dịch vụ trực tiếp",
+      "intro": "Cứ vài giờ, chúng tôi kiểm tra các trang trạng thái chính thức, kênh phát hành và danh mục bảo mật để tập hợp sự cố, bản vá và lỗ hổng đã biết ảnh hưởng đến máy in, máy tính, điện thoại, trình duyệt và các dịch vụ mà chúng phụ thuộc.",
+      "notice": "Mỗi mục liên kết tới trang của chính nhà phát hành. Chúng tôi chỉ lưu tiêu đề, trạng thái, thời điểm và liên kết, không lưu nội dung bài viết.",
+      "updated": "Nguồn tin đã cập nhật",
+      "source": "Trang chính thức",
+      "guide": "Mở hướng dẫn sửa chữa",
+      "empty": "Không có nguồn đã được chấp thuận nào công bố sự cố hay khuyến cáo trong giai đoạn gần đây. Bộ thu thập vẫn kiểm tra theo lịch.",
+      "status": {
+        "ongoing": "Đang xử lý",
+        "scheduled": "Đã lên lịch",
+        "resolved": "Đã khắc phục"
+      },
+      "categories": {
+        "cloud": "Đám mây và nền tảng",
+        "network": "Mạng và phân phối",
+        "os": "Hệ điều hành",
+        "browser": "Trình duyệt",
+        "printer": "Máy in và in ấn",
+        "security": "Khuyến cáo bảo mật"
+      }
     }
   },
   "ar": {
@@ -2293,6 +2579,28 @@
       "availableNotice": "تُنشر هذه الأدلة بالإنجليزية والكورية فقط، دون ترجمة آلية.",
       "languageNotice": "نص الأدلة منشور بالإنجليزية والكورية. تظهر العناوين أدناه بلغة نشرها.",
       "searchResults": "أدلة مطابقة"
+    },
+    "radar": {
+      "title": "رادار الخدمات المباشر",
+      "intro": "كل بضع ساعات نراجع صفحات الحالة الرسمية وقنوات الإصدار وفهارس الأمان لجمع الأعطال والتحديثات والثغرات المعروفة التي تؤثر في الطابعات والحواسيب والهواتف والمتصفحات والخدمات التي تعتمد عليها.",
+      "notice": "كل بند يرتبط بصفحة الناشر نفسه. نحفظ العنوان والحالة والوقت والرابط فقط، ولا نحفظ نص المقال.",
+      "updated": "تم تحديث التغذية",
+      "source": "الصفحة الرسمية",
+      "guide": "افتح أدلة الإصلاح",
+      "empty": "لم تنشر أي جهة معتمدة عطلاً أو تنبيهاً في الفترة الأخيرة. يواصل الجامع الفحص وفق الجدول.",
+      "status": {
+        "ongoing": "قيد المعالجة",
+        "scheduled": "مجدول",
+        "resolved": "تم الحل"
+      },
+      "categories": {
+        "cloud": "السحابة والمنصات",
+        "network": "الشبكة والتوصيل",
+        "os": "أنظمة التشغيل",
+        "browser": "المتصفحات",
+        "printer": "الطابعات والطباعة",
+        "security": "تنبيهات الأمان"
+      }
     }
   },
   "ru": {
@@ -2457,6 +2765,28 @@
       "availableNotice": "Эти руководства публикуются только на английском и корейском. Машинный перевод не используется.",
       "languageNotice": "Текст руководств публикуется на английском и корейском. Заголовки ниже даны на языке публикации.",
       "searchResults": "Подходящие руководства"
+    },
+    "radar": {
+      "title": "Радар сервисов в реальном времени",
+      "intro": "Каждые несколько часов мы проверяем официальные страницы состояния, каналы выпуска и каталоги безопасности, собирая сбои, исправления и известные уязвимости, затрагивающие принтеры, компьютеры, телефоны, браузеры и сервисы, от которых они зависят.",
+      "notice": "Каждая запись ведёт на страницу самого издателя. Мы храним только заголовок, состояние, время и ссылку и никогда не сохраняем текст статьи.",
+      "updated": "Лента обновлена",
+      "source": "Официальная страница",
+      "guide": "Открыть руководства по ремонту",
+      "empty": "За последний период ни один одобренный источник не опубликовал сбой или предупреждение. Сборщик продолжает проверки по расписанию.",
+      "status": {
+        "ongoing": "В работе",
+        "scheduled": "Запланировано",
+        "resolved": "Устранено"
+      },
+      "categories": {
+        "cloud": "Облако и платформы",
+        "network": "Сеть и доставка",
+        "os": "Операционные системы",
+        "browser": "Браузеры",
+        "printer": "Принтеры и печать",
+        "security": "Уведомления безопасности"
+      }
     }
   }
 }

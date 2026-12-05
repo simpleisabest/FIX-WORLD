@@ -19,7 +19,8 @@ Feature implementation, paid services, and production deployment are intentional
 
 - [ ] Human review of the 17 printer/scanner guides (Korean wording, model scope) before indexing.
 - [ ] Decide whether `/[locale]/fixes` stays server-rendered or moves to static topic routes.
-- [ ] Add a second approved RADAR source once a vendor grants a permitted feed (HP/Canon/Epson/Samsung currently 403).
+- [ ] Add a second approved RADAR source once a vendor grants a permitted feed (HP/Canon/Epson/Samsung currently 403). The live radar already covers CUPS releases for printing.
+- [ ] Wire radar entries to specific fix guides once guide coverage passes printers (today the radar links to the guide index).
 - [ ] Define the reviewer workflow that turns `radar/queue` items into content PRs.
 - [ ] AdSense: add the site, verify with the published `/ads.txt` and `google-adsense-account` tag, create the slot, set Vercel env.
 - [ ] Indexing decision: policy pages, content coverage for 15 locales, then sitemap/hreflang update.

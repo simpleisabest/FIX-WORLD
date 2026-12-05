@@ -3,12 +3,22 @@ import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { chromium } from 'playwright';
 import { dictionaries, dictionaryMaps, flatten, locales, sourceAudit, validateValues, valueIssue, isIdentifier } from './i18n-policy.mjs';
 import { readFileSync } from 'node:fs';
-import { collectPage, contentArticleRules, contentIndexRules, contentPageFindings, homepageRules, renderedFindings, waitForLocaleRender } from './language-leakage-dom.mjs';
+import { collectPage, contentArticleRules, contentIndexRules, contentPageFindings, homepageRules, radarPageRules, renderedFindings, waitForLocaleRender } from './language-leakage-dom.mjs';
 import { isAdsenseUrl as isAdsense, isAdsenseConsoleNoise as adsenseNoise, stubAdsense } from './adsense-qa.mjs';
 import { isPixelRateLimited } from './first-party-pixel.mjs';
 
 
 const fixes = ['hp', 'canon', 'brother', 'epson'].flatMap((brand) => JSON.parse(readFileSync(`content/fixes/${brand}.json`, 'utf8')).fixes);
+// The radar page repeats source-attributed feed data, so the approved values are
+// exactly the committed feed JSON plus the locale dictionary.
+const radarFeed = JSON.parse(readFileSync('data/radar/feed.json', 'utf8'));
+const radarOrder = ['cloud', 'network', 'os', 'browser', 'printer', 'security'];
+const radarCategories = radarOrder.filter((category) => radarFeed.items.some((item) => item.category === category));
+function radarAllowed(locale) {
+  const values = [...dictionaryMaps[locale].values()];
+  for (const item of radarFeed.items) for (const field of [item.title, item.publisher, item.region, item.identifier]) if (field) values.push(field);
+  return values;
+}
 function contentAllowed(locale) {
   const published = ['en', 'ko'].includes(locale) ? locale : 'en';
   const values = [...dictionaryMaps[locale].values()];
@@ -172,6 +182,11 @@ for (const locale of targetLocales) {
     const indexFindings = contentPageFindings(locale,await collectPage(page,contentIndexRules(locale)),{url:`/${locale}/fixes`,allowed:contentAllowed(locale)});
     assert.deepEqual(indexFindings,[],`${locale} content index`);
     contentResults.push({locale,state:'index',status:'PASS'});snapshots++;
+    const radarResponse = await page.goto(`${base}/${locale}/radar`,{waitUntil:'networkidle'});
+    assert.equal(radarResponse.status(),200,`${locale} radar status`);
+    const radarFindings = contentPageFindings(locale,await collectPage(page,radarPageRules(locale,radarCategories)),{url:`/${locale}/radar`,allowed:radarAllowed(locale)});
+    assert.deepEqual(radarFindings,[],`${locale} radar feed`);
+    contentResults.push({locale,state:'radar',status:'PASS'});snapshots++;
     if (['en','ko'].includes(locale)) {
       const fix = fixes[0];
       const articleResponse = await page.goto(`${base}/${locale}/fixes/${fix.slug}`,{waitUntil:'networkidle'});
