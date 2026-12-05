@@ -27,3 +27,8 @@ temp/
 node_modules/
 .venv/
 venv/
+
+# Cloudflare Workers (OpenNext)
+.open-next/
+.wrangler/
+.dev.vars*

@@ -27,22 +27,28 @@
     "qa:language-registry": "node scripts/language-registry-qa.mjs",
     "qa:pixel": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/pixel-qa.mjs",
     "radar:collect": "node scripts/radar-collect.mjs",
-    "radar:test": "node --test scripts/radar-collect.test.mjs"
+    "radar:test": "node --test scripts/radar-collect.test.mjs",
+    "cf:build": "opennextjs-cloudflare build",
+    "cf:preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "cf:deploy": "opennextjs-cloudflare deploy",
+    "cf:upload": "opennextjs-cloudflare upload"
   },
   "dependencies": {
     "global-i18n-70": "file:packages/global-i18n-70",
     "lucide-react": "1.52.0",
-    "next": "16.4.0",
+    "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@opennextjs/cloudflare": "^1.20.20",
     "@types/node": "26.6.4",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
-    "@biomejs/biome": "2.5.15",
     "axe-core": "4.14.0",
     "playwright": "1.63.0",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "wrangler": "^4.148.0"
   }
 }
