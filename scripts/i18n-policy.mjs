@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import ts from 'typescript';
+import { LOCALES } from '../packages/global-i18n-70/src/locales.ts';
 
 export const dictionaries = JSON.parse(readFileSync('lib/translations.json', 'utf8'));
 export function flatten(value, path = '') {
@@ -25,7 +26,9 @@ export const localeInfo = Object.fromEntries(registry.properties.map(property =>
 export const locales = Object.keys(localeInfo);
 const brand = objectConstant('lib/brand-config.ts', 'brandConfig');
 export const contactEmail = brand.properties.find(property => property.name.text === 'contactEmail').initializer.text;
-export const catalogue = JSON.parse(readFileSync('lib/universal/catalogue.json', 'utf8'));
+// The 70-language list comes from the shared engine itself (Node 24 strips the types),
+// so a hand-edited copy cannot drift from packages/global-i18n-70.
+export const catalogue = LOCALES.map(({ code, nativeName, englishName, dir }) => ({ code, nativeName, englishName, direction: dir }));
 export const approvedShared = JSON.parse(readFileSync('scripts/i18n-shared-values.json', 'utf8'));
 export const normalize = value => value.replace(/\s+/gu, ' ').trim();
 export const developerTerminology = /\b(?:frontend|front[- ]end|backend|back[- ]end|MVP|preview|production|placeholder|mock|translation provider|evidence pipeline)\b|미리보기|프런트엔드|프론트엔드|백엔드|플레이스홀더|프로덕션|プレビュー|フロントエンド|バックエンド|vista previa|prévia|Vorschau|aperçu|预览|預覽|前端|后端|後端|पूर्वावलोकन|फ्रंटएंड|pratinjau|anteprima|bản xem trước|معاينة|الواجهة الأمامية|предпросмотр|предварительный просмотр|фронтенд|бэкенд/iu;

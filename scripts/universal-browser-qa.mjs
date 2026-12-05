@@ -3,6 +3,7 @@ import { readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { chromium } from 'playwright';
 import axe from 'axe-core';
 import { isAdsenseUrl, isAdsenseConsoleNoise, stubAdsense } from './adsense-qa.mjs';
+import { isFirstPartyPixelPost } from './first-party-pixel.mjs';
 const dictionaries=JSON.parse(readFileSync('lib/translations.json','utf8'));
 const base=process.env.QA_BASE_URL??'http://127.0.0.1:3012';
 const directory=process.env.QA_ARTIFACT_DIR??'/tmp/fw-universal-qa';mkdirSync(directory,{recursive:true});
@@ -16,13 +17,21 @@ try {
     const t=dictionaries[locale];
     const page=await browser.newPage({viewport:{width,height:900},locale:'th-TH',reducedMotion:'reduce'});await stubAdsense(page);
     const errors=[];page.on('pageerror',error=>errors.push(error.message));page.on('console',message=>{if(message.type()!=='error')return;if(isAdsenseUrl(message.location()?.url??'')||isAdsenseConsoleNoise(message.text()))return;errors.push(message.text());});
-    const leaks=[];page.on('request',r=>{const url=r.url();if(url.startsWith(base)){if(r.method()!=='GET')leaks.push(url);return;}if(url.startsWith('data:'))return;if(isAdsenseUrl(url))return;leaks.push(url);});
+    const leaks=[];page.on('request',r=>{const url=r.url();if(url.startsWith(base)){if(r.method()!=='GET'&&!isFirstPartyPixelPost(url,r.method()))leaks.push(url);return;}if(url.startsWith('data:'))return;if(isAdsenseUrl(url))return;leaks.push(url);});
     await page.goto(`${base}/${locale}`,{waitUntil:'networkidle'});
     assert.ok(page.url().endsWith(`/${locale}`),'no automatic browser language redirect');
     const summary=page.locator('.header .language-selector > summary');await summary.click();
     await page.locator('.header .language-more').click();
     const dialog=page.locator('.header dialog');assert.equal(await dialog.isVisible(),true);
     assert.ok((await dialog.innerText()).includes(t.universal.suggestion));
+    // The 70-language shared registry (packages/global-i18n-70) drives this list: 15 core
+    // locales stay real routes, the other 55 stay discoverable request targets.
+    const rows='.universal-picker__options a, .universal-picker__options button';
+    assert.equal(await dialog.locator(rows).count(),70,'70-language registry rendered');
+    assert.equal(await dialog.locator('.universal-picker__options a').count(),15,'core 15 stay direct route links');
+    for(const code of ['fa','he','ur'])assert.equal(await dialog.locator(`.universal-picker__options button bdi[lang="${code}"]`).getAttribute('dir'),'rtl',`${code} RTL in 70-list`);
+    assert.equal(await dialog.locator('.universal-picker__options button bdi[lang="fil"]').getAttribute('dir'),'ltr');
+    assert.equal(await dialog.locator('.universal-picker__options a[href="/ar"]').count(),1,'Arabic core row is a link');
     await dialog.locator('input').fill('ไทย');
     assert.equal(await dialog.locator('.universal-picker__options button').count(),1);
     await dialog.locator('.universal-picker__options button').click();
@@ -51,9 +60,17 @@ try {
     const footer=page.locator('.footer .language-selector > summary');await footer.click();await page.locator('.footer .language-more').click();
     assert.equal(await page.locator('.footer dialog').isVisible(),true);await page.keyboard.press('Escape');
     assert.deepEqual(errors,[],'hydration and runtime errors');
+    if(width===390){
+      // A core row inside the 70-language list is a real navigation, not a request.
+      await page.locator('.header .language-selector > summary').click();
+      await page.locator('.header .language-more').click();
+      await page.locator('.header dialog .universal-picker__options a[href="/ja"]').click();
+      await page.waitForURL('**/ja');
+      await page.goto(`${base}/${locale}`,{waitUntil:'networkidle'});
+    }
     await page.close();console.log(`PASS Universal ${locale} ${width}px: picker/search, unavailable state, preference, detection, RTL, indexing policy, keyboard, accessibility, no transport`);
   }
   const page=await browser.newPage();assert.equal((await page.goto(`${base}/th`)).status(),404);
   const sitemap=await (await page.request.get(`${base}/sitemap.xml`)).text();const locs=(sitemap.match(/<loc>/g)??[]).length;const blogLocs=sitemap.split('<loc>').slice(1).filter((entry)=>entry.startsWith('https://fixworld.app/blog')).length;assert.equal(locs,20);assert.equal(blogLocs,5);assert.ok(!sitemap.includes('/th<'));
 }finally{await browser.close();}
-console.log('Universal browser QA PASS: 45 modal states, no extra indexed routes, Core 15 retained.');
+console.log('Universal browser QA PASS: 45 modal states over the shared 70-language registry, no extra indexed routes, Core 15 retained.');

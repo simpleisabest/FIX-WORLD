@@ -23,9 +23,12 @@
     "qa:customer-copy": "node scripts/customer-copy-qa.mjs",
     "qa:language-leakage": "node scripts/language-leakage-qa.mjs",
     "qa:blog": "node scripts/blog-qa.mjs",
-    "prebuild": "node scripts/language-leakage-qa.mjs --static-only"
+    "prebuild": "node scripts/language-leakage-qa.mjs --static-only && node scripts/language-registry-qa.mjs",
+    "qa:language-registry": "node scripts/language-registry-qa.mjs",
+    "qa:pixel": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/pixel-qa.mjs"
   },
   "dependencies": {
+    "global-i18n-70": "file:packages/global-i18n-70",
     "lucide-react": "1.52.0",
     "next": "16.4.0",
     "react": "19.3.0",

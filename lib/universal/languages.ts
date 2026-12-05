@@ -1,4 +1,9 @@
+import { normalizeLocale as normalizeRegistryLocale } from 'global-i18n-70/locales';
 import { isImplementedLocale, type Locale } from '../i18n';
+import { languageCatalog, languageEntry } from './registry';
+
+export { languageCatalog };
+export type { LanguageEntry } from './registry';
 
 export function normalizeLanguage(value: string): string | null {
   if (value.length > 63 || !/^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$/.test(value)) return null;
@@ -8,6 +13,9 @@ export function coreLanguage(value: string): Locale | null {
   const code = normalizeLanguage(value);
   if (!code) return null;
   if (isImplementedLocale(code)) return code;
+  // 70개 언어 엔진의 정규화 규칙을 따른다(en-US→en, zh-Hant→zh-TW, nb→no, tl→fil).
+  const registry = normalizeRegistryLocale(code);
+  if (registry && isImplementedLocale(registry)) return registry;
   const language = code.split('-')[0];
   if (language === 'zh') return /(?:TW|HK|MO|Hant)/.test(code) ? 'zh-TW' : 'zh-CN';
   return isImplementedLocale(language) ? language : null;
@@ -17,11 +25,11 @@ export function languageDirection(code: string): 'ltr' | 'rtl' {
   if (!normalized) return 'ltr';
   if (/-(Arab|Hebr)(?:-|$)/.test(normalized)) return 'rtl';
   if (/-(Latn|Cyrl)(?:-|$)/.test(normalized)) return 'ltr';
+  const entry = languageEntry(normalized);
+  if (entry) return entry.direction;
   return ['ar','he','fa','ur','ps','dv','yi'].includes(normalized.split('-')[0]) ? 'rtl' : 'ltr';
 }
-// Fixed native/English labels avoid server/browser ICU hydration differences.
-export { default as languageCatalog } from './catalogue.json';
-import languageCatalog from './catalogue.json';
+// Fixed native/English labels from the shared registry avoid server/browser ICU differences.
 export function searchLanguages(query: string) {
   const normalized = query.normalize('NFKC').toLocaleLowerCase('en').trim();
   return languageCatalog.filter(({ code, englishName, nativeName }) => [code, englishName, nativeName].some((name) => name.normalize('NFKC').toLocaleLowerCase('en').includes(normalized)));

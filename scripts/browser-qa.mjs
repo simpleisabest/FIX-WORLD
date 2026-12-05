@@ -3,6 +3,7 @@ import { existsSync, readFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { chromium } from "playwright";
 import axe from "axe-core";
 import { isAdsenseUrl as isAdsense, isAdsenseConsoleNoise as adsenseNoise, stubAdsense } from "./adsense-qa.mjs";
+import { isFirstPartyPixelPost, isPixelRateLimited } from "./first-party-pixel.mjs";
 
 const dictionaries = JSON.parse(readFileSync(new URL("../lib/translations.json", import.meta.url), "utf8"));
 const locales = ["en", "ko", "ja", "es", "pt", "de", "fr", "zh-CN", "zh-TW", "hi", "id", "it", "vi", "ar", "ru"];
@@ -58,12 +59,13 @@ try {
       if (isAdsense(message.location()?.url ?? '') || adsenseNoise.test(message.text())) return;
       errors.push(message.text());
     });
-    page.on('response', (response) => { if (response.status() >= 400 && !isAdsense(response.url())) errors.push(`${response.status()} ${response.url()}`); });
+    page.on('response', (response) => { if (response.status() >= 400 && !isAdsense(response.url()) && !isPixelRateLimited(response.status(), response.url())) errors.push(`${response.status()} ${response.url()}`); });
     page.on("pageerror", (error) => errors.push(error.message));
     page.on("request", (request) => {
       const url = request.url();
       if (url.includes("qa-private-input")) return leaked.push(url);
       if (isAdsense(url)) return;
+      if (isFirstPartyPixelPost(url, request.method())) return;
       if (request.method() !== "GET") leaked.push(url);
     });
     await page.addInitScript(() => {

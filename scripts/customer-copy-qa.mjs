@@ -4,6 +4,7 @@ import { chromium } from 'playwright';
 import { developerTerminology } from './i18n-policy.mjs';
 import { collectPage, homepageRules, renderedFindings } from './language-leakage-dom.mjs';
 import { isAdsenseUrl, stubAdsense } from './adsense-qa.mjs';
+import { isFirstPartyPixelPost } from './first-party-pixel.mjs';
 
 const dictionaries = JSON.parse(readFileSync('lib/translations.json', 'utf8'));
 // Scan content, not framework attributes, code identifiers, internal docs, or user input.
@@ -59,6 +60,7 @@ try {
       const url = request.url();
       if (request.url().includes('E42')) return requests.push(url);
       if (isAdsenseUrl(url)) return;
+      if (isFirstPartyPixelPost(url, request.method())) return;
       if (request.method() !== 'GET') requests.push(url);
     });
     const response = await page.goto(`${base}/${locale}`, { waitUntil: 'networkidle' });
