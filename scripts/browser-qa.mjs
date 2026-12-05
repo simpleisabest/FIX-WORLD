@@ -153,7 +153,13 @@ try {
       await page.locator('#problem-search').fill('');
       const contact = page.locator('.footer__contact-link'); const email = await contact.innerText();
       assert.equal(await contact.getAttribute('href'), `mailto:${email}`); assert.equal(await contact.getAttribute('aria-label'), `${t.contactLabel}: ${email}`);
-      assert.equal(await contact.locator('bdi').getAttribute('dir'), 'ltr'); assert.equal(await page.locator('a[href^="mailto:"]').count(), 1);
+      assert.equal(await contact.locator('bdi').getAttribute('dir'), 'ltr');
+      // The footer keeps exactly one contact email; the family grid above the footer adds
+      // its own inquiry email and KakaoTalk channel, so the page total is two.
+      assert.equal(await page.locator('.footer a[href^="mailto:"]').count(), 1);
+      assert.equal(await page.locator('.family a[href^="mailto:"]').count(), 1);
+      assert.equal(await page.locator('.family a[href^="https://pf.kakao.com/"]').count(), 1);
+      assert.equal(await page.locator('a[href^="mailto:"]').count(), 2);
       for (const id of ['community-info','privacy','terms']) {
         const summary = page.locator(`#${id} > summary`); await summary.focus(); await summary.press('Enter');
         assert.equal(await page.locator(`#${id} > p`).isVisible(), true);

@@ -270,5 +270,215 @@
       "zh-CN",
       "zh-TW"
     ]
+  },
+  {
+    "key": "familyEyebrow",
+    "value": "BIZAITO FAMILY",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "family.names.0",
+    "value": "BIZAITO",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "family.names.1",
+    "value": "DBTALK",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "family.names.2",
+    "value": "BACKLINK SIGNAL",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "family.names.3",
+    "value": "PRIME CODING LAB",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "family.names.4",
+    "value": "FIX WORLD",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "family.names.5",
+    "value": "INDEX WORLD",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "family.names.6",
+    "value": "NEOS TOOLS",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "family.names.7",
+    "value": "WINNER TRADING X",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "family.names.8",
+    "value": "KKOTBARO",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
   }
 ]
