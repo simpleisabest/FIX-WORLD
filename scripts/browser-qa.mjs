@@ -47,10 +47,27 @@ try {
     const page = await browser.newPage({ reducedMotion: 'reduce', viewport: { width: viewport.width, height: viewport.height } });
     const errors = [];
     const leaked = [];
-    page.on('console', (message) => { if (message.type() === 'error') errors.push(message.text()); });
-    page.on('response', (response) => { if (response.status() >= 400) errors.push(`${response.status()} ${response.url()}`); });
+    // The AdSense loader always runs (D-015). Its publisher endpoints, its beacon POST and its
+    // own report-only CSP notices are third-party noise: a blocked or failed ad must never be
+    // read as a page error or as user input leaving the page. Any other request, any non-GET
+    // to another origin, and any page-origin console/page error still fails.
+    const adsenseUrl = /^https:\/\/([a-z0-9-]+\.)*(googlesyndication\.com|doubleclick\.net|adtrafficquality\.google)\//i;
+    const adsenseFrame = /^https:\/\/www\.google\.com\/recaptcha\//i;
+    const adsenseNoise = /report-only Content Security Policy|Framing 'https:\/\/www\.google\.com\/'/;
+    const isAdsense = (url) => adsenseUrl.test(url) || adsenseFrame.test(url);
+    page.on('console', (message) => {
+      if (message.type() !== 'error') return;
+      if (isAdsense(message.location()?.url ?? '') || adsenseNoise.test(message.text())) return;
+      errors.push(message.text());
+    });
+    page.on('response', (response) => { if (response.status() >= 400 && !isAdsense(response.url())) errors.push(`${response.status()} ${response.url()}`); });
     page.on("pageerror", (error) => errors.push(error.message));
-    page.on("request", (request) => { if (request.method() !== "GET" || request.url().includes("qa-private-input")) leaked.push(request.url()); });
+    page.on("request", (request) => {
+      const url = request.url();
+      if (url.includes("qa-private-input")) return leaked.push(url);
+      if (isAdsense(url)) return;
+      if (request.method() !== "GET") leaked.push(url);
+    });
     await page.addInitScript(() => {
       window.frontendCLS = 0;
       new PerformanceObserver((list) => { for (const entry of list.getEntries()) if (!entry.hadRecentInput) window.frontendCLS += entry.value; }).observe({ type: "layout-shift", buffered: true });
