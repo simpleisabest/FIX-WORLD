@@ -249,13 +249,17 @@ try {
   const entries = await page.evaluate((text) => [...new DOMParser().parseFromString(text, 'application/xml').getElementsByTagName('url')].map((url) => ({ loc: url.getElementsByTagName('loc')[0].textContent, languages: [...url.getElementsByTagNameNS('http://www.w3.org/1999/xhtml','link')].map((link) => [link.getAttribute('hreflang'),link.getAttribute('href')]) })), xml);
   // 15 locale entries keep their 16 reciprocal alternates; the Korean guide section
   // adds its own URLs without hreflang and is covered by scripts/blog-qa.mjs.
-  const localeEntries = entries.filter((item) => !item.loc.includes('/blog'));
+  const localeEntries = entries.filter((item) => !item.loc.includes('/blog') && !item.loc.includes('/radar'));
+  const radarEntries = entries.filter((item) => item.loc.includes('/radar'));
   const blogEntries = entries.filter((item) => item.loc.includes('/blog'));
   assert.equal(localeEntries.length,15);
+  assert.equal(radarEntries.length,15);
   assert.equal(blogEntries.length,5);
   for (const locale of locales) {
     const entry = localeEntries.find((item) => item.loc === `https://fixworld.app/${locale}`); assert.ok(entry); assert.equal(entry.languages.length,16);
     const languages = Object.fromEntries(entry.languages); for (const target of locales) assert.equal(languages[target],`https://fixworld.app/${target}`); assert.equal(languages['x-default'],'https://fixworld.app/en');
+    // The radar is a real indexed page in every locale and mirrors the same alternates.
+    const radar = radarEntries.find((item) => item.loc === `https://fixworld.app/${locale}/radar`); assert.ok(radar); assert.equal(radar.languages.length,16);
   }
   console.log('PASS: 15 actual language-switch navigations, Sitemap reciprocal alternates, root default, unknown 404, Chinese redirects');
   await page.close();

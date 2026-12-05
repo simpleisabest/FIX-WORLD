@@ -1,5 +1,8 @@
 # 24/7 RADAR — discovery pipeline
 
+This folder is the internal discovery queue. The public, twice-daily status radar that feeds
+`/[locale]/radar` lives beside it in `data/radar/` and `scripts/radar-collect.mjs` (see RADAR.md).
+
 RADAR finds new official support documents. It does not write guides, does not
 touch `content/`, and does not deploy.
 

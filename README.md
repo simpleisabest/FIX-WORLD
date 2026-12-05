@@ -38,7 +38,10 @@ carries scope, risk, confidence, retrieval date and source links; safety checks 
 step. The homepage search matches these guides locally without sending input anywhere.
 
 `radar/` is a discovery-only pipeline (allowlist, robots check, sitemap hash, dedupe, reviewer
-queue, killswitch, budget) that never writes content and never deploys. `MONETIZATION.md` shows
+queue, killswitch, budget) that never writes content and never deploys. `data/radar/` is its
+public sibling: `scripts/radar-collect.mjs` reads official status, release and security feeds
+(robots-checked allowlist, headline-level metadata only, no paid API) and publishes
+`/[locale]/radar` in all 15 languages twice a day. `MONETIZATION.md` shows
 the AdSense wiring: the publisher meta tag and loader are on every page, while ad units stay off
 until an operator sets the environment values.
 

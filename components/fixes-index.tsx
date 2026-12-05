@@ -27,6 +27,9 @@ export function FixesIndex({ locale, t, topic }: { locale: Locale; t: Messages; 
               {list.length} {t.content.guidesLabel}
             </p>
             <p className="fixes-hero__notice">{readable ? t.content.availableNotice : t.content.languageNotice}</p>
+            <p className="fixes-hero__radar">
+              <Link href={`/${locale}/radar`}>{t.radar.title} →</Link>
+            </p>
           </div>
         </section>
 

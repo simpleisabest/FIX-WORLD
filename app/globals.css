@@ -262,6 +262,9 @@ button { color: inherit; }
 .fixes-hero__intro { max-width: 760px; margin: 0 0 14px; color: #4c5f76; font-size: 1rem; line-height: 1.75; }
 .fixes-hero__count { margin: 0 0 10px; color: var(--navy-900); font-size: .9rem; font-weight: 800; }
 .fixes-hero__notice { max-width: 760px; margin: 0; color: var(--muted); font-size: .8rem; line-height: 1.6; }
+.fixes-hero__radar { margin: 12px 0 0; }
+.fixes-hero__radar a { color: var(--blue-700); font-size: .9rem; font-weight: 800; }
+.fixes-hero__radar a:hover { text-decoration: underline; }
 
 .topic-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
 .topic-chip { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 14px; border: 1px solid #cbd9e8; border-radius: 999px; background: white; color: #324b68; font-size: .82rem; font-weight: 700; }
@@ -277,6 +280,18 @@ button { color: inherit; }
 .fix-card__meta { display: flex; flex-wrap: wrap; gap: 6px; }
 .fix-chip { padding: 4px 9px; border-radius: 999px; background: #eef4fb; color: #33506f; font-size: .72rem; font-weight: 700; }
 .fix-chip--risk { background: #fff1e6; color: #9a460c; }
+
+/* 24/7 RADAR: official status and advisory feed */
+.radar-group { margin-bottom: 34px; }
+.radar-group__title { margin: 0 0 14px; color: var(--navy-950); font-size: 1.15rem; letter-spacing: -.02em; }
+.radar-card { display: flex; flex-direction: column; gap: 2px; }
+.radar-card .fix-card__symptom { margin: 8px 0 0; }
+.radar-chip--ongoing { background: #fde8e4; color: #a33522; }
+.radar-chip--scheduled { background: #e9eefc; color: #33449a; }
+.radar-chip--resolved { background: #e4f2e8; color: #1f6b3a; }
+.radar-link { color: var(--blue-700); font-size: .82rem; font-weight: 800; }
+.radar-link:hover { text-decoration: underline; }
+.radar-guides { margin: 30px 0 0; }
 
 .fix-article { padding-block: 40px 72px; }
 .fix-article__body { max-width: 820px; }

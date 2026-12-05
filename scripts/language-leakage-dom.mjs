@@ -167,6 +167,23 @@ export function contentArticleRules(locale, fix) {
   ];
 }
 
+// The radar page repeats the locale chrome around feed data. Bindings cover the
+// fixed UI copy; each entry's headline, publisher, region and identifier are
+// approved by the committed feed JSON, which the caller passes as `allowed`.
+export function radarPageRules(locale, categories = []) {
+  const t = dictionaries[locale];
+  const rules = [
+    { selector: '.fixes-hero h1', key: 'radar.title', expected: t.radar.title },
+    { selector: '.fixes-hero__intro', key: 'radar.intro', expected: t.radar.intro },
+    { selector: '.fixes-hero__notice', key: 'radar.notice', expected: t.radar.notice },
+    { selector: '.radar-guides a', key: 'radar.guide', expected: t.radar.guide },
+  ];
+  for (const [index, category] of categories.entries()) {
+    rules.push({ selector: '.radar-group__title', index, key: `radar.categories.${category}`, expected: t.radar.categories[category] });
+  }
+  return rules;
+}
+
 export function contentPageFindings(locale, snapshot, { url, allowed = [] }) {
   const findings = [];
   const permitted = allowed.map(normalize);

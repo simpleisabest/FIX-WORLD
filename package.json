@@ -25,7 +25,9 @@
     "qa:blog": "node scripts/blog-qa.mjs",
     "prebuild": "node scripts/language-leakage-qa.mjs --static-only && node scripts/language-registry-qa.mjs",
     "qa:language-registry": "node scripts/language-registry-qa.mjs",
-    "qa:pixel": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/pixel-qa.mjs"
+    "qa:pixel": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/pixel-qa.mjs",
+    "radar:collect": "node scripts/radar-collect.mjs",
+    "radar:test": "node --test scripts/radar-collect.test.mjs"
   },
   "dependencies": {
     "global-i18n-70": "file:packages/global-i18n-70",

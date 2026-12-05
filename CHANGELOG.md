@@ -6,6 +6,12 @@ All notable changes will be documented here. The project has not released a vers
 
 ### Added
 
+- LIVE RADAR: `scripts/radar-collect.mjs` + `scripts/radar-collect.test.mjs` collect official
+  status, release and security feeds from a robots-checked allowlist (`data/radar/sources.json`)
+  with deterministic parsers, dedupe, retention and per-source controls; the result feeds
+  `/[locale]/radar` (15 locales, sitemap entries) and `data/radar/feed.json`. No paid API, no
+  secret, no third-party body text — headline, state, time and link only (owner brief 2026-12-06).
+- `.github/workflows/fix-world-radar.yml`: twice-daily collection, unit tests, feed commit.
 - `lib/ad-config.ts` `adsenseAccountMeta` and unconditional loader in
   `components/adsense-script.tsx`: every page (all 15 locales, `/blog`, `/`) now emits
   `<meta name="google-adsense-account" content="ca-pub-6775676862232694">` and loads
