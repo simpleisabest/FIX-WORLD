@@ -53,4 +53,7 @@ on 2026-12-05.
 - `sitemap.xml` still lists the 15 locale roots, `/blog` and every guide post. Listing
   `/[locale]/fixes` URLs is a separate change and is not done here.
 - The browser QA scripts assert the index/follow policy instead of the retired preview noindex.
+- The operator identity paragraphs (`.footer__operator-line`, from `lib/operator.json`) are legal
+  disclosure rather than translatable UI copy, so the rendered language gate skips that one
+  class; every other rendered string is still checked.
 

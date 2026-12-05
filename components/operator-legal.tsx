@@ -10,7 +10,7 @@ export function OperatorLegal({ locale, className = "footer__operator" }: { loca
   return (
     <div className={className}>
       {lines.map((line) => (
-        <p key={line}>{line}</p>
+        <p className="footer__operator-line" key={line}>{line}</p>
       ))}
     </div>
   );
