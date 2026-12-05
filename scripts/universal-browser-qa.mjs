@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { chromium } from 'playwright';
 import axe from 'axe-core';
-import { isAdsenseUrl } from './adsense-qa.mjs';
+import { isAdsenseUrl, isAdsenseConsoleNoise } from './adsense-qa.mjs';
 const dictionaries=JSON.parse(readFileSync('lib/translations.json','utf8'));
 const base=process.env.QA_BASE_URL??'http://127.0.0.1:3012';
 const directory=process.env.QA_ARTIFACT_DIR??'/tmp/fw-universal-qa';mkdirSync(directory,{recursive:true});
@@ -15,7 +15,7 @@ try {
   for(const locale of localesToRun) for(const width of [390,768,1440]) {
     const t=dictionaries[locale];
     const page=await browser.newPage({viewport:{width,height:900},locale:'th-TH',reducedMotion:'reduce'});
-    const errors=[];page.on('pageerror',error=>errors.push(error.message));page.on('console',message=>{if(message.type()==='error')errors.push(message.text());});
+    const errors=[];page.on('pageerror',error=>errors.push(error.message));page.on('console',message=>{if(message.type()!=='error')return;if(isAdsenseUrl(message.location()?.url??'')||isAdsenseConsoleNoise(message.text()))return;errors.push(message.text());});
     const leaks=[];page.on('request',r=>{const url=r.url();if(url.startsWith(base)){if(r.method()!=='GET')leaks.push(url);return;}if(url.startsWith('data:'))return;if(isAdsenseUrl(url))return;leaks.push(url);});
     await page.goto(`${base}/${locale}`,{waitUntil:'networkidle'});
     assert.ok(page.url().endsWith(`/${locale}`),'no automatic browser language redirect');
