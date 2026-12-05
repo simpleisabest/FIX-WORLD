@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { chromium } from 'playwright';
 import { developerTerminology } from './i18n-policy.mjs';
 import { collectPage, homepageRules, renderedFindings } from './language-leakage-dom.mjs';
-import { isAdsenseUrl } from './adsense-qa.mjs';
+import { isAdsenseUrl, stubAdsense } from './adsense-qa.mjs';
 
 const dictionaries = JSON.parse(readFileSync('lib/translations.json', 'utf8'));
 // Scan content, not framework attributes, code identifiers, internal docs, or user input.
@@ -53,6 +53,7 @@ const results = [];
 try {
   for (const [locale, t] of Object.entries(dictionaries)) {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
+    await stubAdsense(page);
     const requests = [];
     page.on('request', request => {
       const url = request.url();

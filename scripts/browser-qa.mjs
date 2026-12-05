@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { chromium } from "playwright";
 import axe from "axe-core";
-import { isAdsenseUrl as isAdsense, isAdsenseConsoleNoise as adsenseNoise } from "./adsense-qa.mjs";
+import { isAdsenseUrl as isAdsense, isAdsenseConsoleNoise as adsenseNoise, stubAdsense } from "./adsense-qa.mjs";
 
 const dictionaries = JSON.parse(readFileSync(new URL("../lib/translations.json", import.meta.url), "utf8"));
 const locales = ["en", "ko", "ja", "es", "pt", "de", "fr", "zh-CN", "zh-TW", "hi", "id", "it", "vi", "ar", "ru"];
@@ -46,6 +46,7 @@ try {
     const name = `${viewport.name}-${locale}`;
     const t = dictionaries[locale];
     const page = await browser.newPage({ reducedMotion: 'reduce', viewport: { width: viewport.width, height: viewport.height } });
+    await stubAdsense(page);
     const errors = [];
     const leaked = [];
     // The AdSense loader always runs (D-015). Its publisher endpoints, its beacon POST and its
@@ -83,6 +84,8 @@ try {
         footerBackground: getComputedStyle(document.querySelector('.footer')).backgroundColor,
         brokenAnchors: [...document.querySelectorAll('a[href^="#"]')].filter((a) => !document.getElementById(a.getAttribute('href').slice(1))).length,
         duplicateIds: [...document.querySelectorAll('[id]')].map((e) => e.id).filter((id,i,all) => all.indexOf(id) !== i).length,
+        adsAccount: document.querySelector('meta[name="google-adsense-account"]')?.content ?? null,
+        adsScript: [...document.querySelectorAll('script[src*="adsbygoogle.js"]')].map((script) => script.src),
       }));
       assert.equal(data.lang, locale); assert.equal(data.dir, locale === "ar" ? "rtl" : "ltr");
       assert.equal(data.title, `${t.question} | FIX WORLD™`); assert.equal(data.description, t.seoDescription);
@@ -92,6 +95,10 @@ try {
       for (const target of locales) assert.equal(alternates[target], `https://fixworld.app/${target}`, `hreflang ${target}`);
       assert.equal(alternates["x-default"], "https://fixworld.app/en"); assert.equal(data.og, ogLocales[locale]);
       assert.ok(data.robots.includes("index") && data.robots.includes("follow") && !data.robots.includes("noindex")); assert.equal(data.footerBackground, "rgb(255, 255, 255)");
+      // Publisher wiring is on every page now that the loader is always served (D-015).
+      // AdSense requests are answered locally by stubAdsense, so the tag is what is asserted.
+      assert.equal(data.adsAccount, "ca-pub-6775676862232694", "google-adsense-account meta");
+      assert.deepEqual(data.adsScript, ["https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6775676862232694"], "adsbygoogle loader tag");
       assert.equal(data.brokenAnchors, 0); assert.equal(data.duplicateIds, 0); assert.equal(data.overflow, false, "horizontal overflow"); assert.ok(data.cls <= .01, `CLS ${data.cls}`);
       assert.equal(await page.locator('h1').innerText(), t.title);
       assert.equal(await page.locator('.hero__question').innerText(), t.question);
