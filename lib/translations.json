@@ -241,6 +241,14 @@
       "label": "Share",
       "copied": "Link copied",
       "failed": "Couldn’t copy the link"
+    },
+    "reward": {
+      "eyebrow": "FIRST-USE REWARD",
+      "title": "First paid use — 1+1 reward",
+      "body": "We add free points equal to 100% of your payment. Pay ₩100,000 ($70 or more) and get 300,000 extra points.",
+      "case1": "₩100,000 payment → +400,000 points · ₩500,000 total value",
+      "case2": "₩1,000,000 payment → +1,300,000 points · ₩2,300,000 total value",
+      "terms": "Free points only · No cash refund · Platform use only · Once per business · 90 days from issue"
     }
   },
   "ko": {
@@ -485,6 +493,14 @@
       "label": "공유",
       "copied": "링크 복사 완료",
       "failed": "복사에 실패했습니다"
+    },
+    "reward": {
+      "eyebrow": "첫 이용 리워드",
+      "title": "첫 유상 이용 1+1 리워드",
+      "body": "결제 금액의 100%를 무상 포인트로 더 드립니다. 10만 원($70 이상) 이상 결제하면 30만 포인트를 추가로 드립니다.",
+      "case1": "10만 원 결제 → 40만 포인트 추가 · 총 50만 원 규모 이용",
+      "case2": "100만 원 결제 → 130만 포인트 추가 · 총 230만 원 규모 이용",
+      "terms": "무상 포인트 · 현금 환급 불가 · 자사 플랫폼 전용 · 사업자당 1회 · 지급일로부터 90일"
     }
   },
   "ja": {
@@ -729,6 +745,14 @@
       "label": "共有",
       "copied": "リンクをコピーしました",
       "failed": "リンクをコピーできませんでした"
+    },
+    "reward": {
+      "eyebrow": "初回利用リワード",
+      "title": "初回有料利用 1+1 リワード",
+      "body": "お支払い金額の100%を無償ポイントで上乗せします。10万ウォン（$70以上）以上のお支払いで30万ポイントを追加付与します。",
+      "case1": "10万ウォン決済 → 40万ポイント追加 · 計50万ウォン分利用可能",
+      "case2": "100万ウォン決済 → 130万ポイント追加 · 計230万ウォン分利用可能",
+      "terms": "無償ポイント · 現金返金不可 · 自社プラットフォーム専用 · 事業者ごとに1回 · 付与日から90日間"
     }
   },
   "es": {
@@ -973,6 +997,14 @@
       "label": "Compartir",
       "copied": "Enlace copiado",
       "failed": "No se pudo copiar el enlace"
+    },
+    "reward": {
+      "eyebrow": "RECOMPENSA DE PRIMER USO",
+      "title": "Primer uso de pago: recompensa 1+1",
+      "body": "Añadimos puntos gratuitos equivalentes al 100% de tu pago. Si pagas 100.000 wones (70 $ o más), añadimos 300.000 puntos extra.",
+      "case1": "Pago de 100.000 wones → +400.000 puntos · 500.000 wones de valor total",
+      "case2": "Pago de 1.000.000 wones → +1.300.000 puntos · 2.300.000 wones de valor total",
+      "terms": "Solo puntos gratuitos · Sin reembolso en efectivo · Uso solo en la plataforma · Una vez por empresa · 90 días desde la emisión"
     }
   },
   "pt": {
@@ -1217,6 +1249,14 @@
       "label": "Compartilhar",
       "copied": "Link copiado",
       "failed": "Não foi possível copiar o link"
+    },
+    "reward": {
+      "eyebrow": "RECOMPENSA DE PRIMEIRO USO",
+      "title": "Primeiro uso pago: bônus 1+1",
+      "body": "Adicionamos pontos gratuitos iguais a 100% do valor pago. Se pagar 100.000 wones (US$ 70 ou mais), adicionamos 300.000 pontos extras.",
+      "case1": "Pagamento de 100.000 wones → +400.000 pontos · 500.000 wones de valor total",
+      "case2": "Pagamento de 1.000.000 wones → +1.300.000 pontos · 2.300.000 wones de valor total",
+      "terms": "Somente pontos gratuitos · Sem reembolso em dinheiro · Uso apenas na plataforma · Uma vez por empresa · 90 dias após a emissão"
     }
   },
   "de": {
@@ -1461,6 +1501,14 @@
       "label": "Teilen",
       "copied": "Link kopiert",
       "failed": "Link konnte nicht kopiert werden"
+    },
+    "reward": {
+      "eyebrow": "ERSTE-NUTZUNG-PRÄMIE",
+      "title": "Erste bezahlte Nutzung: 1+1-Prämie",
+      "body": "Wir schreiben dir Gratis-Punkte in Höhe von 100 % deiner Zahlung gut. Ab 100.000 Won (70 $ oder mehr) kommen 300.000 Punkte extra dazu.",
+      "case1": "Zahlung 100.000 Won → +400.000 Punkte · 500.000 Won Gesamtwert",
+      "case2": "Zahlung 1.000.000 Won → +1.300.000 Punkte · 2.300.000 Won Gesamtwert",
+      "terms": "Nur Gratis-Punkte · Keine Barauszahlung · Nur auf der Plattform nutzbar · Einmal je Unternehmen · 90 Tage ab Vergabe"
     }
   },
   "fr": {
@@ -1705,6 +1753,14 @@
       "label": "Partager",
       "copied": "Lien copié",
       "failed": "Impossible de copier le lien"
+    },
+    "reward": {
+      "eyebrow": "RÉCOMPENSE DE PREMIER USAGE",
+      "title": "Premier usage payant : récompense 1+1",
+      "body": "Nous ajoutons des points gratuits égaux à 100 % de votre paiement. À partir de 100 000 wons (70 $ ou plus), 300 000 points supplémentaires sont offerts.",
+      "case1": "Paiement de 100 000 wons → +400 000 points · 500 000 wons de valeur totale",
+      "case2": "Paiement de 1 000 000 wons → +1 300 000 points · 2 300 000 wons de valeur totale",
+      "terms": "Points gratuits uniquement · Aucun remboursement en espèces · Usage sur la plateforme uniquement · Une fois par entreprise · 90 jours après émission"
     }
   },
   "zh-CN": {
@@ -1949,6 +2005,14 @@
       "label": "分享",
       "copied": "链接已复制",
       "failed": "无法复制链接"
+    },
+    "reward": {
+      "eyebrow": "首次使用奖励",
+      "title": "首次付费使用 1+1 奖励",
+      "body": "按付款金额的 100% 赠送免费积分。单笔支付满 10 万韩元（70 美元以上）另加赠 30 万积分。",
+      "case1": "支付 10 万韩元 → 加赠 40 万积分 · 共可使用 50 万韩元",
+      "case2": "支付 100 万韩元 → 加赠 130 万积分 · 共可使用 230 万韩元",
+      "terms": "仅限免费积分 · 不可兑换现金 · 仅限本平台使用 · 每个商户限一次 · 自发放日起 90 天"
     }
   },
   "zh-TW": {
@@ -2193,6 +2257,14 @@
       "label": "分享此頁",
       "copied": "連結已複製",
       "failed": "無法複製連結"
+    },
+    "reward": {
+      "eyebrow": "首次使用回饋",
+      "title": "首次付費使用 1+1 回饋",
+      "body": "依付款金額的 100% 贈送免費點數。單筆支付滿 10 萬韓元（70 美元以上）另加贈 30 萬點數。",
+      "case1": "支付 10 萬韓元 → 加贈 40 萬點數 · 共可使用 50 萬韓元",
+      "case2": "支付 100 萬韓元 → 加贈 130 萬點數 · 共可使用 230 萬韓元",
+      "terms": "僅限免費點數 · 不可兌換現金 · 僅限本平台使用 · 每個商家限一次 · 自發放日起 90 天"
     }
   },
   "hi": {
@@ -2437,6 +2509,14 @@
       "label": "साझा करें",
       "copied": "लिंक कॉपी हुआ",
       "failed": "लिंक कॉपी नहीं हो सका"
+    },
+    "reward": {
+      "eyebrow": "पहले उपयोग का इनाम",
+      "title": "पहला सशुल्क उपयोग 1+1 इनाम",
+      "body": "आपके भुगतान का 100% मुफ़्त पॉइंट के रूप में जोड़ा जाता है। 1,00,000 वॉन (70 डॉलर या अधिक) देने पर 3,00,000 अतिरिक्त पॉइंट मिलते हैं।",
+      "case1": "1,00,000 वॉन भुगतान → +4,00,000 पॉइंट · कुल 5,00,000 वॉन मूल्य",
+      "case2": "10,00,000 वॉन भुगतान → +13,00,000 पॉइंट · कुल 23,00,000 वॉन मूल्य",
+      "terms": "केवल मुफ़्त पॉइंट · नकद वापसी नहीं · केवल प्लेटफ़ॉर्म पर उपयोग · प्रति व्यवसाय एक बार · जारी होने से 90 दिन"
     }
   },
   "id": {
@@ -2681,6 +2761,14 @@
       "label": "Bagikan",
       "copied": "Tautan disalin",
       "failed": "Gagal menyalin tautan"
+    },
+    "reward": {
+      "eyebrow": "REWARD PEMAKAIAN PERTAMA",
+      "title": "Pemakaian berbayar pertama: reward 1+1",
+      "body": "Kami menambahkan poin gratis sebesar 100% dari pembayaran Anda. Bayar 100.000 won (US$70 atau lebih) dan dapatkan tambahan 300.000 poin.",
+      "case1": "Pembayaran 100.000 won → +400.000 poin · total nilai 500.000 won",
+      "case2": "Pembayaran 1.000.000 won → +1.300.000 poin · total nilai 2.300.000 won",
+      "terms": "Hanya poin gratis · Tidak dapat diuangkan · Hanya untuk platform ini · Sekali per usaha · 90 hari sejak diterbitkan"
     }
   },
   "it": {
@@ -2925,6 +3013,14 @@
       "label": "Condividi",
       "copied": "Link copiato",
       "failed": "Impossibile copiare il link"
+    },
+    "reward": {
+      "eyebrow": "PREMIO PRIMO UTILIZZO",
+      "title": "Primo uso a pagamento: premio 1+1",
+      "body": "Aggiungiamo punti gratuiti pari al 100% del pagamento. Con 100.000 won (70 $ o più) aggiungiamo 300.000 punti extra.",
+      "case1": "Pagamento di 100.000 won → +400.000 punti · 500.000 won di valore totale",
+      "case2": "Pagamento di 1.000.000 won → +1.300.000 punti · 2.300.000 won di valore totale",
+      "terms": "Solo punti gratuiti · Nessun rimborso in contanti · Solo sulla piattaforma · Una volta per azienda · 90 giorni dall'emissione"
     }
   },
   "vi": {
@@ -3169,6 +3265,14 @@
       "label": "Chia sẻ",
       "copied": "Đã sao chép liên kết",
       "failed": "Không thể sao chép liên kết"
+    },
+    "reward": {
+      "eyebrow": "THƯỞNG LẦN DÙNG ĐẦU",
+      "title": "Lần sử dụng trả phí đầu tiên: thưởng 1+1",
+      "body": "Chúng tôi cộng điểm miễn phí bằng 100% số tiền bạn thanh toán. Thanh toán từ 100.000 won (70 USD trở lên) được cộng thêm 300.000 điểm.",
+      "case1": "Thanh toán 100.000 won → +400.000 điểm · dùng được tổng 500.000 won",
+      "case2": "Thanh toán 1.000.000 won → +1.300.000 điểm · dùng được tổng 2.300.000 won",
+      "terms": "Chỉ là điểm miễn phí · Không hoàn tiền mặt · Chỉ dùng trên nền tảng · Mỗi doanh nghiệp một lần · 90 ngày kể từ ngày cấp"
     }
   },
   "ar": {
@@ -3413,6 +3517,14 @@
       "label": "مشاركة",
       "copied": "تم نسخ الرابط",
       "failed": "تعذر نسخ الرابط"
+    },
+    "reward": {
+      "eyebrow": "مكافأة أول استخدام",
+      "title": "أول استخدام مدفوع: مكافأة 1+1",
+      "body": "نضيف نقاطًا مجانية تعادل 100% من مبلغ الدفع. عند الدفع 100,000 وون (70 دولارًا أو أكثر) نضيف 300,000 نقطة إضافية.",
+      "case1": "دفع 100,000 وون → +400,000 نقطة · إجمالي قيمة 500,000 وون",
+      "case2": "دفع 1,000,000 وون → +1,300,000 نقطة · إجمالي قيمة 2,300,000 وون",
+      "terms": "نقاط مجانية فقط · لا استرداد نقدي · للاستخدام على المنصة فقط · مرة واحدة لكل منشأة · 90 يومًا من الإصدار"
     }
   },
   "ru": {
@@ -3657,6 +3769,14 @@
       "label": "Поделиться",
       "copied": "Ссылка скопирована",
       "failed": "Не удалось скопировать ссылку"
+    },
+    "reward": {
+      "eyebrow": "БОНУС ПЕРВОГО ИСПОЛЬЗОВАНИЯ",
+      "title": "Первое платное использование: бонус 1+1",
+      "body": "Мы начисляем бесплатные баллы в размере 100% суммы платежа. При оплате от 100 000 вон (70 $ и более) добавляем ещё 300 000 баллов.",
+      "case1": "Платёж 100 000 вон → +400 000 баллов · всего на 500 000 вон",
+      "case2": "Платёж 1 000 000 вон → +1 300 000 баллов · всего на 2 300 000 вон",
+      "terms": "Только бесплатные баллы · Без возврата деньгами · Только на платформе · Один раз на организацию · 90 дней с момента начисления"
     }
   }
 }

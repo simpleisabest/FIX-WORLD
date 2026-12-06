@@ -66,7 +66,7 @@ export async function collectPage(page, rules = []) {
       ogDescription: document.querySelector('meta[property="og:description"]')?.content,
       googleTranslate: document.querySelector('meta[name=google]')?.content,
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
-      selectors: [...document.querySelectorAll('.language-selector')].map(element => ({options:[...element.querySelectorAll('.language-option')].map(option => ({lang:option.lang,dir:option.dir,href:option.getAttribute('href'),text:option.textContent,current:option.getAttribute('aria-current')}))})),
+      selectors: [...document.querySelectorAll('.language-selector')].map(element => ({options:[...element.querySelectorAll('.language-option')].map(option => ({lang:option.lang,dir:option.dir,href:option.getAttribute('href'),text:option.textContent.replace(/^\p{Regional_Indicator}{2}\s*/u,''),current:option.getAttribute('aria-current')}))})),
       text,
       bindings: rules.map(rule => {
         const element = document.querySelectorAll(rule.selector)[rule.index ?? 0];

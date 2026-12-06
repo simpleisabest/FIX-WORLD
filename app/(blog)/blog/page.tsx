@@ -59,7 +59,7 @@ export default function BlogIndexPage() {
         </ul>
 
         <p className="blog-notice">{blogChrome.disclosure}</p>
-        <PartnerCta t={getMessages("ko").partners} id="paid-services-blog" />
+        <PartnerCta t={getMessages("ko")} id="paid-services-blog" />
       </div>
     </>
   );

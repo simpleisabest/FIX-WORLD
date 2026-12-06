@@ -73,7 +73,7 @@ export function FixesIndex({ locale, t, topic }: { locale: Locale; t: Messages; 
             </ul>
           </div>
         </section>
-        <PartnerCta t={t.partners} />
+        <PartnerCta t={t} />
       </main>
       <ContentFooter t={t} locale={locale} />
     </div>

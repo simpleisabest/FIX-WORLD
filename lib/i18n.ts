@@ -17,6 +17,16 @@ export const localeInfo = {
 } as const;
 
 export type Locale = keyof typeof localeInfo;
+
+/**
+ * Standard Unicode flag emoji per locale: the country and the language match
+ * one to one, and no SVG or image conversion is used.
+ */
+export const localeFlags: Record<Locale, string> = {
+  en: "🇺🇸", ko: "🇰🇷", ja: "🇯🇵", es: "🇪🇸", pt: "🇵🇹", de: "🇩🇪", fr: "🇫🇷",
+  "zh-CN": "🇨🇳", "zh-TW": "🇹🇼", hi: "🇮🇳", id: "🇮🇩", it: "🇮🇹", vi: "🇻🇳",
+  ar: "🇸🇦", ru: "🇷🇺",
+};
 export type ImplementedLocale = Locale;
 export const locales = Object.keys(localeInfo) as Locale[];
 export const implementedLocales = locales;
