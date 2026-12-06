@@ -397,3 +397,9 @@ button { color: inherit; }
 .family-inquiry-link:hover, .family-inquiry-link:focus-visible { border-color: var(--blue-700); text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 560px) { .family__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 960px) { .family__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } .family-card { padding: 18px; } }
+
+/* Light/dark parity: transparent brand icons keep a soft contrast halo so they
+   never vanish on a dark surface (and stay crisp on light). */
+@media (prefers-color-scheme: dark) {
+  .family-card__icon, .mascot-mark { filter: drop-shadow(0 0 6px rgba(255, 255, 255, .38)); }
+}
