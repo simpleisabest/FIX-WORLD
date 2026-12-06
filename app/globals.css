@@ -403,3 +403,6 @@ button { color: inherit; }
 @media (max-width: 760px) {
   .header .language-selector .language-options { position: fixed; top: 66px; left: 8px; right: 8px; inset-inline-end: 8px; width: auto; max-width: none; }
 }
+/* The "more languages" row spans both menu columns and keeps a comfortable
+   touch target on mobile (the 44px gate measures the rendered box). */
+.language-selector .language-options .language-more { grid-column: 1 / -1; min-height: 48px; }
