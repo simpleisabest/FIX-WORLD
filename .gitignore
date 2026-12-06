@@ -35,3 +35,4 @@ venv/
 
 # local build snapshots
 .next-held*/
+.next-*/
