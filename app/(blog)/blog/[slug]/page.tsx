@@ -51,6 +51,8 @@ function readableDate(date: string) {
 }
 
 function blockKey(block: BlogBlock) {
+  if (block.type === "table") return `table:${block.caption}`;
+  if (block.type === "checklist") return `checklist:${block.title}`;
   return `${block.type}:${"text" in block ? block.text.slice(0, 32) : block.items[0].slice(0, 32)}`;
 }
 
@@ -85,6 +87,51 @@ function Block({ block }: { block: BlogBlock }) {
       );
     case "warning":
       return <p className="blog-warning">{block.text}</p>;
+    case "table":
+      return (
+        <div className="blog-table-wrap">
+          <table className="blog-table">
+            <caption>{block.caption}</caption>
+            <thead>
+              <tr>
+                {block.head.map((cell) => (
+                  <th key={cell} scope="col">
+                    {cell}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {block.rows.map((row) => (
+                <tr key={row.join("|")}>
+                  {row.map((cell, index) =>
+                    index === 0 ? (
+                      <th key={cell} scope="row">
+                        {cell}
+                      </th>
+                    ) : (
+                      <td key={`${row[0]}-${cell}`}>{cell}</td>
+                    )
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+    case "checklist":
+      return (
+        <div className="blog-checklist">
+          <strong>{block.title}</strong>
+          <ul>
+            {block.items.map((item) => (
+              <li key={item}>
+                <span aria-hidden="true">☑</span> {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      );
   }
 }
 
@@ -108,6 +155,10 @@ export default async function BlogPostPage({ params }: PageProps) {
           <p className="eyebrow">{post.category}</p>
           <h1>{post.title}</h1>
           <p className="blog-article__lead">{post.description}</p>
+
+          <figure className="blog-hero-figure">
+            <img src={post.image.src} alt={post.image.alt} width={1200} height={630} />
+          </figure>
 
           <dl className="blog-facts">
             <div>
@@ -214,6 +265,12 @@ export default async function BlogPostPage({ params }: PageProps) {
               </ul>
             </section>
           ) : null}
+
+          <ul className="blog-hashtags" aria-label={blogChrome.hashtagsLabel}>
+            {post.hashtags.map((tag) => (
+              <li key={tag}>{tag}</li>
+            ))}
+          </ul>
 
           <Link className="blog-back" href="/blog">
             {blogChrome.backToBlog}

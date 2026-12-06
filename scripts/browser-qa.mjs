@@ -4,6 +4,7 @@ import { chromium } from "playwright";
 import axe from "axe-core";
 import { isAdsenseUrl as isAdsense, isAdsenseConsoleNoise as adsenseNoise, stubAdsense } from "./adsense-qa.mjs";
 import { isFirstPartyPixelPost, isPixelRateLimited } from "./first-party-pixel.mjs";
+import { blogPosts } from "../lib/content/blog.ts";
 
 const dictionaries = JSON.parse(readFileSync(new URL("../lib/translations.json", import.meta.url), "utf8"));
 const locales = ["en", "ko", "ja", "es", "pt", "de", "fr", "zh-CN", "zh-TW", "hi", "id", "it", "vi", "ar", "ru"];
@@ -260,7 +261,7 @@ try {
   const blogEntries = entries.filter((item) => item.loc.includes('/blog'));
   assert.equal(localeEntries.length,15);
   assert.equal(radarEntries.length,15);
-  assert.equal(blogEntries.length,5);
+  assert.equal(blogEntries.length, blogPosts.length + 1);
   for (const locale of locales) {
     const entry = localeEntries.find((item) => item.loc === `https://fixworld.app/${locale}`); assert.ok(entry); assert.equal(entry.languages.length,16);
     const languages = Object.fromEntries(entry.languages); for (const target of locales) assert.equal(languages[target],`https://fixworld.app/${target}`); assert.equal(languages['x-default'],'https://fixworld.app/en');

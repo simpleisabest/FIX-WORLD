@@ -38,6 +38,7 @@ export default function BlogIndexPage() {
         <ul className="blog-grid">
           {posts.map((post) => (
             <li key={post.slug} className="blog-card">
+              <img className="blog-card__thumb" src={post.image.src} alt="" width={1200} height={630} loading="lazy" />
               <span className="blog-card__cat">{post.category}</span>
               <h2>
                 <Link href={postPath(post.slug)}>{post.title}</Link>
