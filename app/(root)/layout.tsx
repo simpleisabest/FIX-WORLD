@@ -4,6 +4,7 @@ import "../globals.css";
 import { defaultLocale } from "@/lib/i18n";
 import { getMessages } from "@/lib/messages";
 import { AdsenseScript } from "@/components/adsense-script";
+import { DynamicFavicon } from "@/components/brand/dynamic-favicon";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { adsenseAccountMeta } from "@/lib/ad-config";
 
@@ -22,6 +23,7 @@ export default function RedirectLayout({ children }: Readonly<{ children: React.
     <html lang="en" translate="no">
       <body>
         {children}
+        <DynamicFavicon />
         <AdsenseScript />
         <PixelTracker />
       </body>

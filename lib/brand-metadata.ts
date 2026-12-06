@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
-// Content fingerprint changes the static URL when the approved source changes.
-const iconBase = "/brand/favicon-b29cae7bc17a";
+// Transparent-background mascot icons (no square tile behind the character).
+const iconBase = "/brand/mascot";
 
 // Search Console ownership token issued for fixworld.app. One token covers the
 // whole property, so it is served from every layout that renders <head>.
