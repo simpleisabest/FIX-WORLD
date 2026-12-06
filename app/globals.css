@@ -405,4 +405,4 @@ button { color: inherit; }
 }
 /* The "more languages" row spans both menu columns and keeps a comfortable
    touch target on mobile (the 44px gate measures the rendered box). */
-.language-selector .language-options .language-more { grid-column: 1 / -1; width: auto; box-sizing: border-box; min-height: 48px; }
+.language-selector .language-options .language-more { grid-column: 1 / -1; width: auto; min-width: 0; box-sizing: border-box; min-height: 48px; white-space: normal; overflow-wrap: anywhere; overflow: clip; }
