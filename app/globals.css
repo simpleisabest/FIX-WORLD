@@ -41,7 +41,8 @@ button { color: inherit; }
 .brand__mark-world { margin-left: .18em; color: var(--ink); }
 .brand__tm { align-self: flex-start; margin-left: 2px; font-size: .5rem; font-weight: 700; color: var(--muted); }
 .brand--compact .brand__wordmark { font-size: 1.1rem; }
-.mascot-mark { position: relative; display: inline-block; flex: 0 0 auto; background-repeat: no-repeat; background-position: center; background-size: contain; }
+.mascot-mark { position: relative; display: inline-block; flex: 0 0 auto; }
+.mascot-mark__img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .mascot-mark__canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
 .share-button { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: white; color: var(--navy-800); cursor: pointer; }
 .share-button:hover { border-color: var(--blue-600); color: var(--blue-700); }

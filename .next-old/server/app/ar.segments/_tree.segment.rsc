@@ -1,0 +1,4 @@
+:HL["/_next/static/chunks/3kij-ndn1-qoa.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":["ads.txt","api","blog"]},"h":112,"c":"$Q2"}]]
+0:{"b":"qkT_LigSszH7drko_H-La","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

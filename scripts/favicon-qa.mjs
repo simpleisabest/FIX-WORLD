@@ -92,7 +92,7 @@ try {
       assert.ok((await marks.count()) >= 2, "header and footer carry the mascot mark");
       for (const mark of await marks.all()) {
         await mark.scrollIntoViewIfNeeded();
-        assert.equal(await mark.evaluate((node) => getComputedStyle(node).backgroundImage.includes("icon-192.png")), true);
+        assert.equal(await mark.locator("img.mascot-mark__img").first().evaluate((node) => node.getAttribute("src")), "/brand/mascot/icon-192.png");
       }
       // Render exact-size icons for visual review against both browser theme backgrounds.
       await page.setContent(`<body style="background:${colorScheme === "dark" ? "#111" : "#fff"};padding:24px;display:flex;gap:24px;align-items:center">${[16, 32, 48, 180, 192, 512].map((size) => `<img alt="FIX WORLD ${size}" width="${size}" height="${size}" src="${url}${base}/${size === 180 ? "apple-touch-icon.png" : size < 100 ? `favicon-${size}x${size}.png` : `icon-${size}.png`}">`).join("")}</body>`);

@@ -12,16 +12,17 @@ type MascotMarkProps = {
 
 /**
  * The living brand mark: a transparent-background mascot that blinks and
- * breathes. Rendered on a canvas so the eyes can actually close; the static
- * transparent PNG behind it covers the pre-hydration and reduced-motion case.
+ * breathes. The mascot is drawn on a canvas so the eyes can actually close; the
+ * transparent PNG underneath covers the pre-hydration, no-JS and
+ * reduced-motion cases.
  */
 export function MascotMark({ size = 40, className = "", iconSrc }: MascotMarkProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const imgRef = useRef<HTMLImageElement | null>(null);
 
   useEffect(() => {
     const canvas = canvasRef.current;
-    const host = canvas?.parentElement;
-    if (!canvas || !host) return;
+    if (!canvas) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
@@ -51,19 +52,16 @@ export function MascotMark({ size = 40, className = "", iconSrc }: MascotMarkPro
     };
 
     drawMascot(ctx, size, { blink: 1, breathe: 0 });
-    host.style.backgroundImage = "none";
+    if (imgRef.current) imgRef.current.style.opacity = "0";
     frameHandle = window.requestAnimationFrame(paint);
 
     return () => window.cancelAnimationFrame(frameHandle);
   }, [size]);
 
   return (
-    <span
-      className={`mascot-mark ${className}`.trim()}
-      data-mascot="live"
-      aria-hidden="true"
-      style={{ width: size, height: size, backgroundImage: `url(${iconSrc})` }}
-    >
+    <span className={`mascot-mark ${className}`.trim()} data-mascot="live" aria-hidden="true" style={{ width: size, height: size }}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img ref={imgRef} className="mascot-mark__img" src={iconSrc} alt="" width={size} height={size} loading="eager" decoding="async" />
       <canvas ref={canvasRef} className="mascot-mark__canvas" />
     </span>
   );
