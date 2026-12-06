@@ -31,6 +31,7 @@ import { type FormEvent, useRef, useState } from "react";
 import Link from "next/link";
 import { Brand } from "./brand";
 import { ShareButton } from "./share-button";
+import { shareTextFor } from "@/lib/share-copy";
 import { LanguageSelector } from "./language-selector";
 import type { ImplementedLocale } from "@/lib/i18n";
 import type { Messages } from "@/lib/messages";
@@ -89,7 +90,7 @@ export function HomePage({ locale, messages: t, searchEntries, guidesLocale, cat
           </nav>
           <div className="header__actions">
             <LanguageSelector locale={locale} label={t.language} universal={t.universal} sourceTitle={t.title} />
-            <ShareButton label={t.share.label} copied={t.share.copied} failed={t.share.failed} title={t.title} />
+            <ShareButton label={t.share.label} copied={t.share.copied} failed={t.share.failed} title={t.title} text={shareTextFor(locale)} />
             <button ref={menuRef} className="menu-button" type="button" aria-expanded={menuOpen} aria-controls="mobile-navigation" aria-label={menuOpen ? t.closeMenu : t.openMenu} onClick={() => setMenuOpen((open) => !open)}>
               {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
             </button>

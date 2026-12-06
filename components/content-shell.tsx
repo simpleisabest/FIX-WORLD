@@ -3,6 +3,7 @@ import { brandConfig } from "@/lib/brand-config";
 import type { Messages } from "@/lib/messages";
 import { Brand } from "./brand";
 import { ShareButton } from "./share-button";
+import { shareTextFor } from "@/lib/share-copy";
 import { FamilyGrid } from "./family-grid";
 import { LanguageSelector } from "./language-selector";
 import { OperatorLegal } from "./operator-legal";
@@ -14,7 +15,7 @@ export function ContentHeader({ locale, t }: { locale: Locale; t: Messages }) {
         <Brand />
         <div className="header__actions">
           <LanguageSelector locale={locale} label={t.language} universal={t.universal} sourceTitle={t.title} />
-          <ShareButton label={t.share.label} copied={t.share.copied} failed={t.share.failed} title={t.title} />
+          <ShareButton label={t.share.label} copied={t.share.copied} failed={t.share.failed} title={t.title} text={shareTextFor(locale)} />
         </div>
       </div>
     </header>
