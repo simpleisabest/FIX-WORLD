@@ -7,6 +7,8 @@ type ShareButtonProps = {
   copied: string;
   failed: string;
   title: string;
+  /** 추천 문구. 넘기면 제목·주소와 함께 보내고, 복사도 문구와 주소를 함께 넣는다. */
+  text?: string;
 };
 
 function legacyCopy(text: string): boolean {
@@ -31,7 +33,7 @@ function legacyCopy(text: string): boolean {
  * bar, so this is the only way to hand the current page to someone else.
  * Uses the native share sheet when available and falls back to copying the URL.
  */
-export function ShareButton({ label, copied, failed, title }: ShareButtonProps) {
+export function ShareButton({ label, copied, failed, title, text }: ShareButtonProps) {
   const [toast, setToast] = useState("");
   const timer = useRef<number | undefined>(undefined);
 
@@ -45,20 +47,21 @@ export function ShareButton({ label, copied, failed, title }: ShareButtonProps) 
 
   const share = async () => {
     const url = window.location.href;
+    const body = text ? `${text}\n${url}` : url;
     if (typeof navigator.share === "function") {
       try {
-        await navigator.share({ title: document.title || title, url });
+        await navigator.share(text ? { title: document.title || title, text, url } : { title: document.title || title, url });
         return;
       } catch (error) {
         if ((error as DOMException)?.name === "AbortError") return;
       }
     }
     try {
-      if (navigator.clipboard?.writeText) await navigator.clipboard.writeText(url);
-      else if (!legacyCopy(url)) throw new Error("clipboard unavailable");
+      if (navigator.clipboard?.writeText) await navigator.clipboard.writeText(body);
+      else if (!legacyCopy(body)) throw new Error("clipboard unavailable");
       flash(copied);
     } catch {
-      if (legacyCopy(url)) flash(copied);
+      if (legacyCopy(body)) flash(copied);
       else flash(failed);
     }
   };
