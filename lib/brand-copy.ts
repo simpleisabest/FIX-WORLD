@@ -5,5 +5,4 @@ export const brandWordmark = {
   lead: "FIX",
   tail: "WORLD",
   trademark: "™",
-  tagline: "GLOBAL SOLUTIONS FOR A BETTER TOMORROW",
 } as const;

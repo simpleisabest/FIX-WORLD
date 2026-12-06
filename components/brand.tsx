@@ -12,7 +12,6 @@ export function Brand({ compact = false }: { compact?: boolean }) {
           <span className="brand__mark-world">{brandWordmark.tail}</span>
           <span className="brand__tm">{brandWordmark.trademark}</span>
         </span>
-        <span className="brand__tagline">{brandWordmark.tagline}</span>
       </span>
     </Link>
   );
