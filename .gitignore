@@ -32,3 +32,7 @@ venv/
 .open-next/
 .wrangler/
 .dev.vars*
+
+# local build snapshots
+.next-held*/
+.next-*/

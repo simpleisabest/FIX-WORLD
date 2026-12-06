@@ -236,7 +236,12 @@
       ]
     },
     "inquiryNote": "Customer inquiries are handled only by email and the KakaoTalk channel.",
-    "kakaoChannel": "KakaoTalk channel"
+    "kakaoChannel": "KakaoTalk channel",
+    "share": {
+      "label": "Share",
+      "copied": "Link copied",
+      "failed": "Couldn’t copy the link"
+    }
   },
   "ko": {
     "nav": [
@@ -475,7 +480,12 @@
       ]
     },
     "inquiryNote": "고객 문의는 이메일과 카카오톡 채널로만 받습니다.",
-    "kakaoChannel": "카카오톡 채널"
+    "kakaoChannel": "카카오톡 채널",
+    "share": {
+      "label": "공유",
+      "copied": "링크 복사 완료",
+      "failed": "복사에 실패했습니다"
+    }
   },
   "ja": {
     "eyebrow": "根拠に基づく問題解決",
@@ -714,7 +724,12 @@
       ]
     },
     "inquiryNote": "お問い合わせはメールとKakaoTalkチャンネルのみで承ります。",
-    "kakaoChannel": "KakaoTalkチャンネル"
+    "kakaoChannel": "KakaoTalkチャンネル",
+    "share": {
+      "label": "共有",
+      "copied": "リンクをコピーしました",
+      "failed": "リンクをコピーできませんでした"
+    }
   },
   "es": {
     "eyebrow": "Resolución de problemas basada en evidencias",
@@ -953,7 +968,12 @@
       ]
     },
     "inquiryNote": "Las consultas se atienden solo por correo electrónico y el canal de KakaoTalk.",
-    "kakaoChannel": "Canal de KakaoTalk"
+    "kakaoChannel": "Canal de KakaoTalk",
+    "share": {
+      "label": "Compartir",
+      "copied": "Enlace copiado",
+      "failed": "No se pudo copiar el enlace"
+    }
   },
   "pt": {
     "eyebrow": "Resolução de problemas baseada em evidências",
@@ -1192,7 +1212,12 @@
       ]
     },
     "inquiryNote": "Os atendimentos são feitos apenas por e-mail e pelo canal do KakaoTalk.",
-    "kakaoChannel": "Canal do KakaoTalk"
+    "kakaoChannel": "Canal do KakaoTalk",
+    "share": {
+      "label": "Compartilhar",
+      "copied": "Link copiado",
+      "failed": "Não foi possível copiar o link"
+    }
   },
   "de": {
     "eyebrow": "Evidenzbasierte Fehlerbehebung",
@@ -1431,7 +1456,12 @@
       ]
     },
     "inquiryNote": "Anfragen bearbeiten wir nur per E-Mail und über den KakaoTalk-Kanal.",
-    "kakaoChannel": "KakaoTalk-Kanal"
+    "kakaoChannel": "KakaoTalk-Kanal",
+    "share": {
+      "label": "Teilen",
+      "copied": "Link kopiert",
+      "failed": "Link konnte nicht kopiert werden"
+    }
   },
   "fr": {
     "eyebrow": "Dépannage fondé sur des preuves",
@@ -1670,7 +1700,12 @@
       ]
     },
     "inquiryNote": "Les demandes sont traitées uniquement par e-mail et via le canal KakaoTalk.",
-    "kakaoChannel": "Canal KakaoTalk"
+    "kakaoChannel": "Canal KakaoTalk",
+    "share": {
+      "label": "Partager",
+      "copied": "Lien copié",
+      "failed": "Impossible de copier le lien"
+    }
   },
   "zh-CN": {
     "eyebrow": "基于证据的故障排查",
@@ -1909,7 +1944,12 @@
       ]
     },
     "inquiryNote": "客户咨询仅通过电子邮件和 KakaoTalk 频道受理。",
-    "kakaoChannel": "KakaoTalk 频道"
+    "kakaoChannel": "KakaoTalk 频道",
+    "share": {
+      "label": "分享",
+      "copied": "链接已复制",
+      "failed": "无法复制链接"
+    }
   },
   "zh-TW": {
     "eyebrow": "以證據為本的故障排查",
@@ -2148,7 +2188,12 @@
       ]
     },
     "inquiryNote": "客戶諮詢僅透過電子郵件與 KakaoTalk 頻道受理。",
-    "kakaoChannel": "KakaoTalk 頻道"
+    "kakaoChannel": "KakaoTalk 頻道",
+    "share": {
+      "label": "分享此頁",
+      "copied": "連結已複製",
+      "failed": "無法複製連結"
+    }
   },
   "hi": {
     "eyebrow": "साक्ष्य आधारित समस्या समाधान",
@@ -2387,7 +2432,12 @@
       ]
     },
     "inquiryNote": "ग्राहक पूछताछ केवल ईमेल और KakaoTalk चैनल से ली जाती है।",
-    "kakaoChannel": "KakaoTalk चैनल"
+    "kakaoChannel": "KakaoTalk चैनल",
+    "share": {
+      "label": "साझा करें",
+      "copied": "लिंक कॉपी हुआ",
+      "failed": "लिंक कॉपी नहीं हो सका"
+    }
   },
   "id": {
     "eyebrow": "Pemecahan masalah berbasis bukti",
@@ -2626,7 +2676,12 @@
       ]
     },
     "inquiryNote": "Pertanyaan pelanggan hanya dilayani lewat email dan kanal KakaoTalk.",
-    "kakaoChannel": "Kanal KakaoTalk"
+    "kakaoChannel": "Kanal KakaoTalk",
+    "share": {
+      "label": "Bagikan",
+      "copied": "Tautan disalin",
+      "failed": "Gagal menyalin tautan"
+    }
   },
   "it": {
     "eyebrow": "Risoluzione dei problemi basata su prove",
@@ -2865,7 +2920,12 @@
       ]
     },
     "inquiryNote": "Le richieste dei clienti sono gestite solo via email e sul canale KakaoTalk.",
-    "kakaoChannel": "Canale KakaoTalk"
+    "kakaoChannel": "Canale KakaoTalk",
+    "share": {
+      "label": "Condividi",
+      "copied": "Link copiato",
+      "failed": "Impossibile copiare il link"
+    }
   },
   "vi": {
     "eyebrow": "Khắc phục sự cố dựa trên bằng chứng",
@@ -3104,7 +3164,12 @@
       ]
     },
     "inquiryNote": "Yêu cầu của khách hàng chỉ được tiếp nhận qua email và kênh KakaoTalk.",
-    "kakaoChannel": "Kênh KakaoTalk"
+    "kakaoChannel": "Kênh KakaoTalk",
+    "share": {
+      "label": "Chia sẻ",
+      "copied": "Đã sao chép liên kết",
+      "failed": "Không thể sao chép liên kết"
+    }
   },
   "ar": {
     "eyebrow": "حل المشكلات القائم على الأدلة",
@@ -3343,7 +3408,12 @@
       ]
     },
     "inquiryNote": "تُستقبل استفسارات العملاء عبر البريد الإلكتروني وقناة KakaoTalk فقط.",
-    "kakaoChannel": "قناة KakaoTalk"
+    "kakaoChannel": "قناة KakaoTalk",
+    "share": {
+      "label": "مشاركة",
+      "copied": "تم نسخ الرابط",
+      "failed": "تعذر نسخ الرابط"
+    }
   },
   "ru": {
     "eyebrow": "Устранение неполадок на основе доказательств",
@@ -3582,6 +3652,11 @@
       ]
     },
     "inquiryNote": "Запросы клиентов принимаются только по электронной почте и в канале KakaoTalk.",
-    "kakaoChannel": "Канал KakaoTalk"
+    "kakaoChannel": "Канал KakaoTalk",
+    "share": {
+      "label": "Поделиться",
+      "copied": "Ссылка скопирована",
+      "failed": "Не удалось скопировать ссылку"
+    }
   }
 }
