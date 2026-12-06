@@ -7,11 +7,13 @@ import { macPrinterPpdMissing } from "./guides/mac-printer-ppd-missing.ts";
 import { routerChangePrinterOffline } from "./guides/router-change-printer-offline.ts";
 import { scanPdfKoreanOcr } from "./guides/scan-pdf-korean-ocr.ts";
 import { windowsPrintSpoolerStuck } from "./guides/windows-print-spooler-stuck.ts";
+import { wifiConnectedNoInternet } from "./guides/wifi-connected-no-internet.ts";
 
 export const batch2Posts: BlogPost[] = [
   ...batch2aPosts,
   macPrinterPpdMissing,
   windowsPrintSpoolerStuck,
   scanPdfKoreanOcr,
-  routerChangePrinterOffline
+  routerChangePrinterOffline,
+  wifiConnectedNoInternet
 ];
