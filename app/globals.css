@@ -376,7 +376,7 @@ button { color: inherit; }
 .family-card:hover { border-color: #aec9e6; box-shadow: 0 14px 30px rgba(7, 38, 76, .1); transform: translateY(-2px); }
 .family-card--current { border-color: var(--blue-700); box-shadow: inset 0 0 0 1px var(--blue-700); }
 .family-card__badge { grid-column: 1; grid-row: 1 / span 2; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; color: var(--blue-700); background: var(--surface-soft); border: 1px solid var(--line); }
-.family-card__icon { width: 22px; height: 22px; }
+.family-card__icon { width: 34px; height: 34px; object-fit: contain; }
 .family-card[data-accent="1"] .family-card__badge { color: #0f7b6c; background: #e6f7f3; }
 .family-card[data-accent="2"] .family-card__badge { color: #8a4bd1; background: #f4ecfe; }
 .family-card[data-accent="3"] .family-card__badge { color: var(--orange-500); background: var(--orange-100); }

@@ -1,5 +1,5 @@
 import type { Messages } from "@/lib/messages";
-import { familyBrand, familyIcons, familySites } from "@/lib/family";
+import { familyBrand, familySites } from "@/lib/family";
 
 /**
  * BIZAITO family card grid, rendered just above the footer of every page.
@@ -19,9 +19,8 @@ export function FamilyGrid({ t, current }: { t: Messages; current: string }) {
           {familySites.map((site, index) => (
             <article key={site.key} className={site.key === current ? "family-card family-card--current" : "family-card"} data-accent={index % 9}>
               <span className="family-card__badge" aria-hidden="true">
-                <svg className="family-card__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                  {familyIcons[site.icon].map((shape) => <path key={shape} d={shape} />)}
-                </svg>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img className="family-card__icon" src={site.iconSrc} alt="" width={40} height={40} loading="lazy" decoding="async" />
               </span>
               <h3 className="family-card__name">{t.family.names[index]}</h3>
               <p className="family-card__tag">{t.family.tags[index]}</p>

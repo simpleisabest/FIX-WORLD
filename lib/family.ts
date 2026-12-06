@@ -6,16 +6,16 @@
 export type FamilyIcon = "store" | "database" | "link" | "cap" | "wrench" | "chart" | "grid" | "candles" | "flower";
 
 export const familySites = [
-  { key: "bizaito", url: "https://www.bizaito.com", icon: "store" },
-  { key: "dbtalk", url: "https://www.dbtalk.biz", icon: "database" },
-  { key: "backlink-signal", url: "https://backlinksignal.com", icon: "link" },
-  { key: "prime-coding-lab", url: "https://primecodinglab.com", icon: "cap" },
-  { key: "fix-world", url: "https://fixworld.app", icon: "wrench" },
-  { key: "index-world", url: "https://indexworld.app", icon: "chart" },
-  { key: "neos-tools", url: "https://neostools.com", icon: "grid" },
-  { key: "winner-trading-x", url: "https://winnertradingx.com", icon: "candles" },
-  { key: "kkotbaro", url: "https://kkotbaro.vercel.app", icon: "flower" },
-] as const satisfies readonly { key: string; url: string; icon: FamilyIcon }[];
+  { key: "bizaito", iconSrc: "/family-icons/bizaito.png", url: "https://www.bizaito.com", icon: "store" },
+  { key: "dbtalk", iconSrc: "/family-icons/dbtalk.png", url: "https://www.dbtalk.biz", icon: "database" },
+  { key: "backlink-signal", iconSrc: "/family-icons/backlink-signal.png", url: "https://backlinksignal.com", icon: "link" },
+  { key: "prime-coding-lab", iconSrc: "/family-icons/prime-coding-lab.png", url: "https://primecodinglab.com", icon: "cap" },
+  { key: "fix-world", iconSrc: "/family-icons/fix-world.png", url: "https://fixworld.app", icon: "wrench" },
+  { key: "index-world", iconSrc: "/family-icons/index-world.png", url: "https://indexworld.app", icon: "chart" },
+  { key: "neos-tools", iconSrc: "/family-icons/neos-tools.png", url: "https://neostools.com", icon: "grid" },
+  { key: "winner-trading-x", iconSrc: "/family-icons/winner-trading-x.png", url: "https://winnertradingx.com", icon: "candles" },
+  { key: "kkotbaro", iconSrc: "/family-icons/kkotbaro.png", url: "https://kkotbaro.vercel.app", icon: "flower" },
+] as const satisfies readonly { key: string; iconSrc: string; url: string; icon: FamilyIcon }[];
 
 export const familyBrand = {
   contactEmail: "simpleisabest@gmail.com",
