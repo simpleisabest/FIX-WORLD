@@ -112,7 +112,7 @@ try {
       for (const logo of await page.locator('.brand img').all()) {
         await logo.scrollIntoViewIfNeeded(); await logo.evaluate((img) => img.decode());
         const image = await logo.evaluate((img) => ({ ratio: img.clientWidth / img.clientHeight, alt: img.alt, href: img.closest('a').getAttribute('href'), transform: getComputedStyle(img).transform }));
-        assert.ok(Math.abs(image.ratio - 1) < .03); assert.equal(image.alt, ''); assert.equal(image.href, '/'); assert.equal(image.transform, 'none');
+        assert.ok(Math.abs(image.ratio - 3) < .03); assert.equal(image.alt, 'FIX WORLD'); assert.equal(image.href, '/'); assert.equal(image.transform, 'none');
       }
       for (const selector of await page.locator('.language-selector').all()) {
         const summary = selector.locator('summary');

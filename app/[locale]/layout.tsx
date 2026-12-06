@@ -5,7 +5,6 @@ import { isImplementedLocale, localeInfo } from "@/lib/i18n";
 import { AdsenseScript } from "@/components/adsense-script";
 import { adsenseAccountMeta } from "@/lib/ad-config";
 import { JsonLd } from "@/components/json-ld";
-import { DynamicFavicon } from "@/components/brand/dynamic-favicon";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import operatorData from "@/lib/operator.json";
 import "../globals.css";
@@ -37,7 +36,6 @@ export default async function LocaleLayout({ children, params }: Readonly<{ chil
       <body>
         <JsonLd data={structuredData} />
         {children}
-        <DynamicFavicon />
         <AdsenseScript />
         <PixelTracker />
       </body>
