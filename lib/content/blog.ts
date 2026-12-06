@@ -1,3 +1,5 @@
+import { batch2Posts } from "./blog-batch2.ts";
+
 // Static editorial content for the /blog guide section.
 //
 // Posts are plain data: no database, no request-time work, no generated text.
@@ -11,7 +13,9 @@ export type BlogBlock =
   | { type: "list"; items: string[] }
   | { type: "steps"; items: string[] }
   | { type: "note"; title: string; text: string }
-  | { type: "warning"; text: string };
+  | { type: "warning"; text: string }
+  | { type: "table"; caption: string; head: string[]; rows: string[][] }
+  | { type: "checklist"; title: string; items: string[] };
 
 export type BlogSection = { id: string; heading: string; blocks: BlogBlock[] };
 
@@ -37,6 +41,10 @@ export type BlogPost = {
   faq: BlogFaq[];
   sources: BlogSource[];
   related: string[];
+  /** The guide's own illustration, served as a static SVG. */
+  image: { src: string; alt: string };
+  /** Light hashtag chips shown under the article. */
+  hashtags: string[];
 };
 
 /** Chrome labels live here so no page file hard-codes visible text. */
@@ -73,6 +81,7 @@ export const blogChrome = {
     "이 글은 일반적인 절차를 정리한 안내이며, 제조사 공식 설명이나 보증 조건을 대신하지 않습니다. 모델에 따라 메뉴 이름과 위치가 다를 수 있습니다.",
   updatedLabel: "검토",
   reviewedBy: "FIX WORLD 편집",
+  hashtagsLabel: "태그",
   ctaTitle: "여기까지 해도 해결되지 않는다면",
   ctaBody:
     "같은 증상이라도 모델과 펌웨어에 따라 원인이 다릅니다. 증상과 모델명을 정리해 두면 다음 단계가 빨라집니다.",
@@ -91,7 +100,7 @@ export const blogOrigin = "https://fixworld.app";
  */
 export const blogIndexingEnabled = true;
 
-export const blogPosts: BlogPost[] = [
+const basePosts: BlogPost[] = [
   {
     slug: "printer-paper-jam",
     title: "프린터 용지 걸림: 찢어지기 전에 빼는 순서",
@@ -127,7 +136,20 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "또 하나는 찢어진 조각입니다. 눈에 보이는 큰 조각을 빼고 덮개를 닫으면, 남은 조각이 다음 용지와 함께 말려 들어가 같은 오류를 만듭니다. 조각을 찾는 일이 번거로워도 한 번에 끝내는 편이 전체 시간을 줄입니다."
           }
-        ]
+,
+          {
+            type: "table",
+            caption: "걸림 위치별로 확인할 곳",
+            head: ["걸린 위치", "자주 생기는 원인", "확인할 부품"],
+            rows: [
+              ["트레이 입구", "용지 비스듬함, 적재 과다", "가이드, 분리 패드"],
+              ["본체 내부", "찢어진 조각, 롤러 오염", "급지 롤러, 센서"],
+              ["양면 인쇄부", "얇은 용지, 습기", "양면 유닛 롤러"],
+              ["출력부", "배출 롤러 마모", "배출 롤러, 정전기"],
+              ["자동 급지(ADF)", "분리 패드 마모", "ADF 롤러, 분리 패드"]
+            ]
+          }
+       ]
       },
       {
         id: "steps",
@@ -255,7 +277,9 @@ export const blogPosts: BlogPost[] = [
       { publisher: "Canon Support", title: "용지 걸림 해제 안내", url: "https://www.canon.co.kr/support/" },
       { publisher: "Brother Support", title: "용지 걸림 문제 해결", url: "https://support.brother.com" }
     ],
-    related: ["windows-printer-offline", "scanner-not-found-network", "mac-airprint-not-working"]
+    related: ["windows-printer-offline", "scanner-not-found-network", "mac-airprint-not-working"],
+    image: { src: "/blog/printer-paper-jam.svg", alt: "프린터에 걸린 용지를 안전하게 빼는 순서를 나타낸 그림" },
+    hashtags: ["#프린터용지걸림", "#용지걸림", "#프린터센서", "#급지롤러", "#인쇄오류", "#FIXWORLD"]
   },
   {
     slug: "windows-printer-offline",
@@ -292,7 +316,18 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "먼저 프린터에서 상태 페이지나 네트워크 설정 페이지를 인쇄해 보세요. 이 페이지가 나오면 프린터의 인쇄 기능은 살아 있습니다. 나오지 않는다면 프린터 쪽 문제이므로 이 글의 순서가 아니라 제조사 안내를 먼저 확인합니다."
           }
-        ]
+,
+          {
+            type: "table",
+            caption: "오프라인 표시의 세 가지 층",
+            head: ["층", "확인 방법", "해결 방향"],
+            rows: [
+              ["프린터 자체", "상태 페이지 인쇄", "나오지 않으면 제조사 안내"],
+              ["네트워크", "프린터 IP로 접속", "Wi-Fi 재연결, IP 예약"],
+              ["윈도우", "대기열과 포트 확인", "스풀러 재시작, 포트 수정"]
+            ]
+          }
+       ]
       },
       {
         id: "queue",
@@ -421,7 +456,9 @@ export const blogPosts: BlogPost[] = [
       { publisher: "HP Support", title: "프린터 오프라인 문제 해결", url: "https://support.hp.com" },
       { publisher: "Brother Support", title: "네트워크 프린터 연결 문제", url: "https://support.brother.com" }
     ],
-    related: ["printer-paper-jam", "scanner-not-found-network", "mac-airprint-not-working"]
+    related: ["printer-paper-jam", "scanner-not-found-network", "mac-airprint-not-working"],
+    image: { src: "/blog/windows-printer-offline.svg", alt: "윈도우에서 프린터가 오프라인으로 표시될 때 확인하는 순서를 나타낸 그림" },
+    hashtags: ["#윈도우프린터", "#프린터오프라인", "#인쇄안됨", "#프린터연결", "#스풀러", "#FIXWORLD"]
   },
   {
     slug: "scanner-not-found-network",
@@ -458,7 +495,19 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "먼저 확인할 것은 프린터의 IP 주소입니다. 프린터 설정 페이지나 네트워크 상태 페이지에서 주소를 확인하고, 같은 네트워크에 연결된 컴퓨터의 브라우저에서 그 주소로 접속해 보세요. 설정 페이지가 열리면 네트워크 자체는 정상입니다."
           }
-        ]
+,
+          {
+            type: "table",
+            caption: "스캔 경로별 확인",
+            head: ["방식", "사용하는 포트·프로토콜", "막히면 보이는 증상"],
+            rows: [
+              ["WSD", "장치 검색, 3702/UDP", "윈도우 기본 앱에 안 보임"],
+              ["제조사 소프트웨어", "제조사 지정 포트", "인쇄만 되고 스캔 버튼이 실패"],
+              ["AirPrint/이메일 스캔", "Bonjour, SMTP", "목록에는 보이나 전송 실패"],
+              ["USB", "로컬 포트", "다른 PC에서만 인식"]
+            ]
+          }
+       ]
       },
       {
         id: "same-network",
@@ -581,7 +630,9 @@ export const blogPosts: BlogPost[] = [
       { publisher: "Epson Support", title: "네트워크 스캔 설정 안내", url: "https://support.epson.net" },
       { publisher: "Canon Support", title: "네트워크 스캔 문제 해결", url: "https://www.canon.co.kr/support/" }
     ],
-    related: ["windows-printer-offline", "printer-paper-jam", "mac-airprint-not-working"]
+    related: ["windows-printer-offline", "printer-paper-jam", "mac-airprint-not-working"],
+    image: { src: "/blog/scanner-not-found-network.svg", alt: "네트워크에서 스캐너가 보이지 않을 때 확인하는 항목을 나타낸 그림" },
+    hashtags: ["#스캐너연결", "#네트워크스캔", "#스캐너인식", "#WSD", "#스캔안됨", "#FIXWORLD"]
   },
   {
     slug: "mac-airprint-not-working",
@@ -618,7 +669,19 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "프린터가 AirPrint를 지원하지 않으면 아무리 설정을 바꿔도 목록에 나오지 않습니다. 제조사 사양 페이지에서 모델의 AirPrint 지원 여부를 먼저 확인하세요. 지원하지 않는 모델은 제조사 앱으로 인쇄해야 합니다."
           }
-        ]
+,
+          {
+            type: "table",
+            caption: "AirPrint 연결을 이루는 요소",
+            head: ["요소", "역할", "확인 방법"],
+            rows: [
+              ["Bonjour", "같은 네트워크에서 프린터 검색", "공유기 멀티캐스트 허용"],
+              ["IPP", "인쇄 작업 전달", "프린터 IP로 접속 확인"],
+              ["같은 서브넷", "기기 간 직접 통신", "PC와 프린터 IP 대역 비교"],
+              ["프린터 지원", "AirPrint 프로토콜 지원", "모델 사양 확인"]
+            ]
+          }
+       ]
       },
       {
         id: "check",
@@ -718,9 +781,17 @@ export const blogPosts: BlogPost[] = [
       { publisher: "Apple Support", title: "Mac에서 프린터 추가 및 관리", url: "https://support.apple.com/ko-kr/guide/mac-help" },
       { publisher: "HP Support", title: "AirPrint 연결 문제 해결", url: "https://support.hp.com" }
     ],
-    related: ["scanner-not-found-network", "windows-printer-offline", "printer-paper-jam"]
+    related: ["scanner-not-found-network", "windows-printer-offline", "printer-paper-jam"],
+    image: { src: "/blog/mac-airprint-not-working.svg", alt: "아이폰과 맥에서 AirPrint 프린터를 다시 찾는 과정을 나타낸 그림" },
+    hashtags: ["#AirPrint", "#아이폰프린터", "#맥프린터", "#Bonjour", "#프린터검색", "#FIXWORLD"]
   }
 ];
+
+/**
+ * The published list is the first batch plus the second editorial batch.
+ * Keeping the batches separate lets a new guide be reviewed in its own file.
+ */
+export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts];
 
 export function blogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
@@ -775,6 +846,7 @@ export function articleJsonLd(post: BlogPost) {
     articleSection: post.category,
     keywords: post.keywords.join(", "),
     timeRequired: `PT${post.readingMinutes}M`,
+    image: [`${blogOrigin}${post.image.src}`],
     isAccessibleForFree: true,
   };
 }

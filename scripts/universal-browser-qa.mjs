@@ -4,6 +4,7 @@ import { chromium } from 'playwright';
 import axe from 'axe-core';
 import { isAdsenseUrl, isAdsenseConsoleNoise, stubAdsense } from './adsense-qa.mjs';
 import { isFirstPartyPixelPost } from './first-party-pixel.mjs';
+import { blogPosts } from '../lib/content/blog.ts';
 const dictionaries=JSON.parse(readFileSync('lib/translations.json','utf8'));
 const base=process.env.QA_BASE_URL??'http://127.0.0.1:3012';
 const directory=process.env.QA_ARTIFACT_DIR??'/tmp/fw-universal-qa';mkdirSync(directory,{recursive:true});
@@ -71,6 +72,6 @@ try {
     await page.close();console.log(`PASS Universal ${locale} ${width}px: picker/search, unavailable state, preference, detection, RTL, indexing policy, keyboard, accessibility, no transport`);
   }
   const page=await browser.newPage();assert.equal((await page.goto(`${base}/th`)).status(),404);
-  const sitemap=await (await page.request.get(`${base}/sitemap.xml`)).text();const locs=(sitemap.match(/<loc>/g)??[]).length;const blogLocs=sitemap.split('<loc>').slice(1).filter((entry)=>entry.startsWith('https://fixworld.app/blog')).length;const radarLocs=sitemap.split('<loc>').slice(1).filter((entry)=>entry.startsWith('https://fixworld.app/')&&entry.includes('/radar<')).length;assert.equal(locs,35);assert.equal(blogLocs,5);assert.equal(radarLocs,15);assert.ok(!sitemap.includes('/th<'));
+  const sitemap=await (await page.request.get(`${base}/sitemap.xml`)).text();const locs=(sitemap.match(/<loc>/g)??[]).length;const blogLocs=sitemap.split('<loc>').slice(1).filter((entry)=>entry.startsWith('https://fixworld.app/blog')).length;const radarLocs=sitemap.split('<loc>').slice(1).filter((entry)=>entry.startsWith('https://fixworld.app/')&&entry.includes('/radar<')).length;assert.equal(blogLocs, blogPosts.length + 1);assert.equal(locs, 30 + blogLocs);assert.equal(radarLocs,15);assert.ok(!sitemap.includes('/th<'));
 }finally{await browser.close();}
 console.log('Universal browser QA PASS: 45 modal states over the shared 70-language registry, no extra indexed routes, Core 15 retained.');

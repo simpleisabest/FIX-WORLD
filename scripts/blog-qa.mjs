@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 // The guide section is static data plus statically generated pages. This gate
 // checks the data before the build (no server) and the rendered pages after it
 // (QA_BASE_URL is set by CI), so a new guide cannot ship half-wired.
@@ -18,6 +19,12 @@ for (const post of blogPosts) {
   assert.equal(new Set(post.sections.map((section) => section.id)).size, post.sections.length, `${post.slug}: duplicate section id`);
   assert.ok(post.howTo?.steps.length >= 4, `${post.slug}: howTo steps`);
   for (const related of post.related) assert.ok(slugs.includes(related), `${post.slug} -> ${related}`);
+  assert.match(post.image?.src ?? "", /^\/blog\/[a-z0-9-]+\.svg$/, `${post.slug}: image`);
+  assert.ok(post.image.alt.length > 10, `${post.slug}: image alt`);
+  assert.ok(existsSync(`public${post.image.src}`), `${post.slug}: image file missing`);
+  assert.ok(post.hashtags.length >= 5 && post.hashtags.length <= 8, `${post.slug}: hashtags`);
+  const blocks = post.sections.flatMap((section) => section.blocks);
+  assert.ok(blocks.some((block) => block.type === "table"), `${post.slug}: table`);
   const article = JSON.stringify(post);
   for (const banned of ["무조건", "100% 보장", "최저가", "영구 보장"]) assert.ok(!article.includes(banned), `${post.slug}: ${banned}`);
 }
@@ -69,6 +76,9 @@ for (const post of blogPosts) {
   const anchors = [...page.matchAll(/href="#([a-z0-9-]+)"/g)].map((match) => match[1]);
   for (const section of post.sections) assert.ok(anchors.includes(section.id), `${post.slug}: TOC ${section.id}`);
   assert.ok(page.includes(blogChrome.disclosure), `${post.slug}: disclosure`);
+  assert.ok(page.includes(post.image.src), `${post.slug}: hero image`);
+  for (const tag of post.hashtags) assert.ok(page.includes(tag), `${post.slug}: hashtag ${tag}`);
+  assert.ok(page.includes("<table"), `${post.slug}: table markup`);
   assert.ok(page.includes("/en/fixes"), `${post.slug}: link back to fixes`);
 }
 
