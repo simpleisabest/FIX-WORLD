@@ -201,7 +201,7 @@ export function HomePage({ locale, messages: t, searchEntries, guidesLocale, cat
         </section>
 
         <section className="section partner-section">
-          <PartnerCta t={t.partners} />
+          <PartnerCta t={t} />
         </section>
       </main>
 

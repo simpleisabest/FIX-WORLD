@@ -251,7 +251,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             </div>
           </section>
 
-          <PartnerCta t={getMessages("ko").partners} id="paid-services-post" />
+          <PartnerCta t={getMessages("ko")} id="paid-services-post" />
 
           {related.length > 0 ? (
             <section className="blog-related" aria-labelledby="blog-related-title">

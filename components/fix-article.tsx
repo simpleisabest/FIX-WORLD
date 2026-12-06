@@ -123,7 +123,7 @@ export function FixArticle({ fix, locale, t }: { fix: Fix; locale: Locale; t: Me
                 </ul>
               </section>
             ) : null}
-            <PartnerCta t={t.partners} />
+            <PartnerCta t={t} />
           </div>
         </article>
       </main>
