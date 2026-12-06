@@ -31,7 +31,7 @@ export default function BlogIndexPage() {
               {posts.length}
               {blogChrome.indexCountLabel}
             </span>
-            <span>{blogChrome.indexUpdatedLabel} 2026.12.05</span>
+            <span>{blogChrome.indexUpdatedLabel} {readableDate(posts[0]?.reviewedAt ?? "2026-12-06")}</span>
           </div>
         </header>
 
