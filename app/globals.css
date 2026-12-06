@@ -43,6 +43,11 @@ button { color: inherit; }
 .brand--compact .brand__wordmark { font-size: 1.1rem; }
 .mascot-mark { position: relative; display: inline-block; flex: 0 0 auto; background-repeat: no-repeat; background-position: center; background-size: contain; }
 .mascot-mark__canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.share-button { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: white; color: var(--navy-800); cursor: pointer; }
+.share-button:hover { border-color: var(--blue-600); color: var(--blue-700); }
+.share-button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.share-toast { position: fixed; left: 50%; bottom: 24px; z-index: 120; padding: 10px 16px; border-radius: 999px; background: var(--navy-900); color: white; font-size: .82rem; font-weight: 700; opacity: 0; pointer-events: none; transform: translate(-50%, 12px); transition: opacity .2s ease, transform .2s ease; }
+.share-toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
 
 .desktop-nav { display: none; align-items: center; gap: 16px; font-size: .88rem; font-weight: 700; color: #40536c; }
 .desktop-nav a:hover { color: var(--blue-700); }
