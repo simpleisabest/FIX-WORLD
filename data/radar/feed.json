@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T17:07:40.065Z",
+  "generatedAt": "2026-12-07T17:12:09.896Z",
   "timezone": "UTC",
   "policy": {
     "retentionDays": 180,
-    "maxItems": 144
+    "maxItems": 260
   },
   "sources": [
     {
@@ -15,8 +15,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:40.066Z",
-      "itemCount": 7
+      "checkedAt": "2026-12-07T17:12:09.897Z",
+      "itemCount": 6
     },
     {
       "id": "anthropic-status",
@@ -26,8 +26,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:41.890Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:12.021Z",
+      "itemCount": 6
     },
     {
       "id": "huggingface-status",
@@ -37,7 +37,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:42.907Z",
+      "checkedAt": "2026-12-07T17:12:12.918Z",
       "itemCount": 0
     },
     {
@@ -48,7 +48,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:44.781Z",
+      "checkedAt": "2026-12-07T17:12:14.643Z",
       "itemCount": 0
     },
     {
@@ -59,8 +59,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:45.888Z",
-      "itemCount": 1
+      "checkedAt": "2026-12-07T17:12:15.631Z",
+      "itemCount": 4
     },
     {
       "id": "vllm-releases",
@@ -70,8 +70,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:47.097Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:16.961Z",
+      "itemCount": 5
     },
     {
       "id": "github-status",
@@ -81,8 +81,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:48.358Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:18.107Z",
+      "itemCount": 6
     },
     {
       "id": "npm-status",
@@ -92,8 +92,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:49.280Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:18.948Z",
+      "itemCount": 6
     },
     {
       "id": "vercel-status",
@@ -103,8 +103,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:50.235Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:19.971Z",
+      "itemCount": 6
     },
     {
       "id": "aws-status",
@@ -114,8 +114,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:51.263Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:20.932Z",
+      "itemCount": 2
     },
     {
       "id": "apple-status",
@@ -125,7 +125,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Apple publishes this status JSON for the system status page; we keep service name, state, start time and the status page permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:52.373Z",
+      "checkedAt": "2026-12-07T17:12:21.926Z",
       "itemCount": 1
     },
     {
@@ -136,7 +136,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:53.232Z",
+      "checkedAt": "2026-12-07T17:12:22.804Z",
       "itemCount": 0
     },
     {
@@ -147,7 +147,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Google publishes this incident JSON for the status dashboard; we keep the incident description, window, state and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:54.052Z",
+      "checkedAt": "2026-12-07T17:12:23.577Z",
       "itemCount": 6
     },
     {
@@ -158,8 +158,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:54.995Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:24.474Z",
+      "itemCount": 6
     },
     {
       "id": "render-status",
@@ -169,8 +169,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:55.914Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:25.342Z",
+      "itemCount": 6
     },
     {
       "id": "supabase-status",
@@ -180,8 +180,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:57.024Z",
-      "itemCount": 4
+      "checkedAt": "2026-12-07T17:12:26.429Z",
+      "itemCount": 6
     },
     {
       "id": "mongodb-atlas-status",
@@ -191,8 +191,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:58.484Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:27.745Z",
+      "itemCount": 6
     },
     {
       "id": "atlassian-status",
@@ -202,7 +202,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:07:59.737Z",
+      "checkedAt": "2026-12-07T17:12:28.672Z",
       "itemCount": 0
     },
     {
@@ -213,7 +213,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:00.743Z",
+      "checkedAt": "2026-12-07T17:12:29.514Z",
       "itemCount": 5
     },
     {
@@ -224,7 +224,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:01.799Z",
+      "checkedAt": "2026-12-07T17:12:30.660Z",
       "itemCount": 0
     },
     {
@@ -235,8 +235,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:02.685Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:31.552Z",
+      "itemCount": 6
     },
     {
       "id": "slack-status",
@@ -246,8 +246,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:03.708Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:32.512Z",
+      "itemCount": 6
     },
     {
       "id": "ubuntu-usn",
@@ -257,8 +257,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:04.954Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:33.718Z",
+      "itemCount": 6
     },
     {
       "id": "debian-security",
@@ -268,8 +268,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:15.769Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:34.950Z",
+      "itemCount": 6
     },
     {
       "id": "linux-kernel-releases",
@@ -279,7 +279,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "kernel.org publishes this release feed for mirrors and readers; we keep the release name, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:17.596Z",
+      "checkedAt": "2026-12-07T17:12:36.345Z",
       "itemCount": 1
     },
     {
@@ -290,8 +290,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:18.377Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:37.143Z",
+      "itemCount": 3
     },
     {
       "id": "kubernetes-releases",
@@ -301,8 +301,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:19.507Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:38.305Z",
+      "itemCount": 3
     },
     {
       "id": "chrome-releases",
@@ -312,8 +312,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official release blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:20.556Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:12:39.375Z",
+      "itemCount": 6
     },
     {
       "id": "chromium-blog",
@@ -323,7 +323,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official project blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:22.060Z",
+      "checkedAt": "2026-12-07T17:12:40.606Z",
       "itemCount": 0
     },
     {
@@ -334,8 +334,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official project blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:23.568Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:41.990Z",
+      "itemCount": 6
     },
     {
       "id": "android-developers-blog",
@@ -345,8 +345,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official platform blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:25.279Z",
-      "itemCount": 4
+      "checkedAt": "2026-12-07T17:12:43.703Z",
+      "itemCount": 6
     },
     {
       "id": "apple-developer-news",
@@ -356,7 +356,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official developer news feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:27.029Z",
+      "checkedAt": "2026-12-07T17:12:45.387Z",
       "itemCount": 1
     },
     {
@@ -367,8 +367,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:28.635Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:46.833Z",
+      "itemCount": 1
     },
     {
       "id": "sane-airscan-releases",
@@ -378,7 +378,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:29.750Z",
+      "checkedAt": "2026-12-07T17:12:47.895Z",
       "itemCount": 0
     },
     {
@@ -389,7 +389,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:30.708Z",
+      "checkedAt": "2026-12-07T17:12:48.877Z",
       "itemCount": 4
     },
     {
@@ -400,7 +400,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:32.030Z",
+      "checkedAt": "2026-12-07T17:12:49.844Z",
       "itemCount": 1
     },
     {
@@ -411,7 +411,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:33.038Z",
+      "checkedAt": "2026-12-07T17:12:51.046Z",
       "itemCount": 0
     },
     {
@@ -422,8 +422,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:34.091Z",
-      "itemCount": 1
+      "checkedAt": "2026-12-07T17:12:52.265Z",
+      "itemCount": 3
     },
     {
       "id": "openpilot-releases",
@@ -433,8 +433,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:35.121Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:53.306Z",
+      "itemCount": 1
     },
     {
       "id": "speeduino-releases",
@@ -444,7 +444,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:36.154Z",
+      "checkedAt": "2026-12-07T17:12:54.304Z",
       "itemCount": 0
     },
     {
@@ -455,8 +455,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:37.539Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:55.696Z",
+      "itemCount": 6
     },
     {
       "id": "cisa-ics-medical",
@@ -466,8 +466,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:38.534Z",
-      "itemCount": 1
+      "checkedAt": "2026-12-07T17:12:56.487Z",
+      "itemCount": 6
     },
     {
       "id": "linuxcnc-releases",
@@ -477,8 +477,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:39.393Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:57.228Z",
+      "itemCount": 3
     },
     {
       "id": "prusa-firmware-releases",
@@ -488,7 +488,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:40.610Z",
+      "checkedAt": "2026-12-07T17:12:58.405Z",
       "itemCount": 0
     },
     {
@@ -499,8 +499,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:41.639Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:12:59.465Z",
+      "itemCount": 5
     },
     {
       "id": "px4-releases",
@@ -510,8 +510,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:42.686Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:13:00.572Z",
+      "itemCount": 1
     },
     {
       "id": "ardupilot-releases",
@@ -521,8 +521,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:44.407Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:13:02.311Z",
+      "itemCount": 5
     },
     {
       "id": "opencpn-releases",
@@ -532,8 +532,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:45.434Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:13:03.371Z",
+      "itemCount": 1
     },
     {
       "id": "meshtastic-releases",
@@ -543,7 +543,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:46.446Z",
+      "checkedAt": "2026-12-07T17:13:04.404Z",
       "itemCount": 0
     },
     {
@@ -554,8 +554,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:47.577Z",
-      "itemCount": 8
+      "checkedAt": "2026-12-07T17:13:05.583Z",
+      "itemCount": 6
     },
     {
       "id": "unity-status",
@@ -565,8 +565,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:48.599Z",
-      "itemCount": 7
+      "checkedAt": "2026-12-07T17:13:06.686Z",
+      "itemCount": 6
     },
     {
       "id": "godot-releases",
@@ -576,8 +576,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:49.850Z",
-      "itemCount": 0
+      "checkedAt": "2026-12-07T17:13:07.782Z",
+      "itemCount": 4
     },
     {
       "id": "cisa-kev",
@@ -587,8 +587,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official exploited-vulnerability catalogue; we keep the CVE id, vendor/product, date added and NVD permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-07T17:08:50.995Z",
-      "itemCount": 4
+      "checkedAt": "2026-12-07T17:13:08.957Z",
+      "itemCount": 6
     }
   ],
   "items": [
@@ -848,21 +848,6 @@
       "updatedAt": "2026-12-01T23:12:41.000Z"
     },
     {
-      "id": "4b18d7727ab31c22",
-      "source": "github-status",
-      "publisher": "GitHub",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Intermittent Issues with Release Downloads",
-      "url": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
-      "status": "resolved",
-      "severity": "degraded",
-      "lang": "en",
-      "publishedAt": "2026-12-01T20:27:42.000Z",
-      "firstSeen": "2026-12-05",
-      "updatedAt": "2026-12-01T20:27:42.000Z"
-    },
-    {
       "id": "dd14959f03153ab4",
       "source": "vercel-status",
       "publisher": "Vercel",
@@ -876,21 +861,6 @@
       "publishedAt": "2026-12-01T19:00:00.000Z",
       "firstSeen": "2026-12-05",
       "updatedAt": "2026-12-01T19:00:00.000Z"
-    },
-    {
-      "id": "f88188ccf97f24d5",
-      "source": "github-status",
-      "publisher": "GitHub",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Temporary degradation of Copilot Connectors (Preview)",
-      "url": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
-      "status": "resolved",
-      "severity": "degraded",
-      "lang": "en",
-      "publishedAt": "2026-12-01T16:59:04.000Z",
-      "firstSeen": "2026-12-05",
-      "updatedAt": "2026-12-01T16:59:04.000Z"
     },
     {
       "id": "09e0dfe6f8fb59a1",
@@ -998,21 +968,6 @@
       "updatedAt": "2026-11-24T11:02:34.000Z"
     },
     {
-      "id": "85d1ce5bf6b306c9",
-      "source": "anthropic-status",
-      "publisher": "Anthropic",
-      "category": "ai",
-      "kind": "incident",
-      "title": "Elevated errors for multiple models",
-      "url": "https://status.claude.com/incidents/yzs0s90d8fm8",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-11-23T11:07:41.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-11-23T11:07:41.000Z"
-    },
-    {
       "id": "11bb98e171ad07a8",
       "source": "digitalocean-status",
       "publisher": "DigitalOcean",
@@ -1026,21 +981,6 @@
       "publishedAt": "2026-11-19T18:04:36.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-11-19T18:04:36.000Z"
-    },
-    {
-      "id": "b4762fd3090a3038",
-      "source": "anthropic-status",
-      "publisher": "Anthropic",
-      "category": "ai",
-      "kind": "incident",
-      "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
-      "url": "https://status.claude.com/incidents/c1kmrkmv5f3d",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-11-19T09:33:18.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-11-19T09:33:18.000Z"
     },
     {
       "id": "2283fc4148993f7b",
@@ -1148,21 +1088,6 @@
       "updatedAt": "2026-11-14T01:04:46.000Z"
     },
     {
-      "id": "122ee9441af44159",
-      "source": "digitalocean-status",
-      "publisher": "DigitalOcean",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Storage Network Maintenance in TOR1",
-      "url": "https://status.digitalocean.com/incidents/xbc94j0kdrng",
-      "status": "resolved",
-      "severity": "maintenance",
-      "lang": "en",
-      "publishedAt": "2026-11-13T19:00:07.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-11-13T19:00:07.000Z"
-    },
-    {
       "id": "ef98b0a299046e56",
       "source": "epic-status",
       "publisher": "Epic Games",
@@ -1193,21 +1118,6 @@
       "updatedAt": "2026-11-11T13:35:42.000Z"
     },
     {
-      "id": "ce51d28914fe42fe",
-      "source": "epic-status",
-      "publisher": "Epic Games",
-      "category": "game",
-      "kind": "incident",
-      "title": "EOS session search by attribute value may fail for large integer values",
-      "url": "https://status.epicgames.com/incidents/tz43my3bl0n3",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-11-10T22:41:45.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-11-10T22:41:45.000Z"
-    },
-    {
       "id": "6c6c2d62519e52c9",
       "source": "vercel-status",
       "publisher": "Vercel",
@@ -1221,21 +1131,6 @@
       "publishedAt": "2026-11-10T21:04:28.000Z",
       "firstSeen": "2026-12-05",
       "updatedAt": "2026-11-10T21:04:28.000Z"
-    },
-    {
-      "id": "5e2f6e3fd31ed48c",
-      "source": "epic-status",
-      "publisher": "Epic Games",
-      "category": "game",
-      "kind": "incident",
-      "title": "EOS Maintenance",
-      "url": "https://status.epicgames.com/incidents/qc24h961567p",
-      "status": "resolved",
-      "severity": "maintenance",
-      "lang": "en",
-      "publishedAt": "2026-11-10T07:30:12.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-11-10T07:30:12.000Z"
     },
     {
       "id": "1ee8a62f1446116f",
@@ -1326,21 +1221,6 @@
       "publishedAt": "2026-10-30T16:18:51.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-10-30T16:18:51.000Z"
-    },
-    {
-      "id": "c3013487b663fb25",
-      "source": "digitalocean-status",
-      "publisher": "DigitalOcean",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Kubernetes Cluster Management Operations",
-      "url": "https://status.digitalocean.com/incidents/ckmpdk5z9xj9",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-10-28T01:55:12.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-10-28T01:55:12.000Z"
     },
     {
       "id": "ca3661fbb544555c",
@@ -1493,36 +1373,6 @@
       "updatedAt": "2026-10-20T08:35:37.000Z"
     },
     {
-      "id": "9c5b4a1a8770270f",
-      "source": "render-status",
-      "publisher": "Render",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Dashboard not updating in real time; Some Workflows SDK requests timing out",
-      "url": "https://status.render.com/incidents/fb4qk5lzk1tt",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-10-15T22:33:58.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-10-15T22:33:58.000Z"
-    },
-    {
-      "id": "f20bc96d8b094a6d",
-      "source": "render-status",
-      "publisher": "Render",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Builds, deploys, and queued deploys are not starting in all regions",
-      "url": "https://status.render.com/incidents/8tsd93r1wbmz",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-10-14T22:18:11.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-10-14T22:18:11.000Z"
-    },
-    {
       "id": "7313c29c3090acc1",
       "source": "npm-status",
       "publisher": "npm",
@@ -1536,36 +1386,6 @@
       "publishedAt": "2026-10-14T11:44:22.000Z",
       "firstSeen": "2026-12-05",
       "updatedAt": "2026-10-14T11:44:22.000Z"
-    },
-    {
-      "id": "97ac2e74a2b9c37c",
-      "source": "vercel-status",
-      "publisher": "Vercel",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Increased build and deployment failures",
-      "url": "https://www.vercel-status.com/incidents/sps6n39gm4sg",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-10-12T20:11:12.000Z",
-      "firstSeen": "2026-12-05",
-      "updatedAt": "2026-10-12T20:11:12.000Z"
-    },
-    {
-      "id": "8b0a18f363075292",
-      "source": "vercel-status",
-      "publisher": "Vercel",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Delays in Drains, Observability, and Workflow in Washington (iad1)",
-      "url": "https://www.vercel-status.com/incidents/bpzq72pgngc7",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-10-10T01:37:00.000Z",
-      "firstSeen": "2026-12-05",
-      "updatedAt": "2026-10-10T01:37:00.000Z"
     },
     {
       "id": "d15c825be65ddea3",
@@ -1613,36 +1433,6 @@
       "updatedAt": "2026-10-08T18:24:18.000Z"
     },
     {
-      "id": "8b674139f5b7bb61",
-      "source": "mongodb-atlas-status",
-      "publisher": "MongoDB Atlas",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "MongoDB Charts: Infinite login loop when creating new Charts projects",
-      "url": "https://status.mongodb.com/incidents/y5cmsx7nwwg3",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-10-02T05:02:03.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-10-02T05:02:03.000Z"
-    },
-    {
-      "id": "3ac87b7479690dfa",
-      "source": "mongodb-atlas-status",
-      "publisher": "MongoDB Atlas",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Trigger processing may be delayed globally",
-      "url": "https://status.mongodb.com/incidents/5swmlx3k589x",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-10-01T20:54:48.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-10-01T20:54:48.000Z"
-    },
-    {
       "id": "644a164505f017ec",
       "source": "discord-status",
       "publisher": "Discord",
@@ -1688,51 +1478,6 @@
       "updatedAt": "2026-09-24T03:32:10.000Z"
     },
     {
-      "id": "ea61f4886592deaf",
-      "source": "npm-status",
-      "publisher": "npm",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Scheduled maintenance",
-      "url": "https://status.npmjs.org/incidents/6kdnyl79gkxs",
-      "status": "resolved",
-      "severity": "maintenance",
-      "lang": "en",
-      "publishedAt": "2026-09-19T19:00:07.000Z",
-      "firstSeen": "2026-12-05",
-      "updatedAt": "2026-09-19T19:00:07.000Z"
-    },
-    {
-      "id": "1008a892efea3d00",
-      "source": "discord-status",
-      "publisher": "Discord",
-      "category": "network",
-      "kind": "incident",
-      "title": "Issue / Delay in establishing call connection",
-      "url": "https://discordstatus.com/incidents/610vfhw9wjcj",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-09-17T20:39:23.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-09-17T20:39:23.000Z"
-    },
-    {
-      "id": "6457b1e65d64628a",
-      "source": "discord-status",
-      "publisher": "Discord",
-      "category": "network",
-      "kind": "incident",
-      "title": "Issue establishing voice call",
-      "url": "https://discordstatus.com/incidents/c9vn3xqlhzyl",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-09-16T22:35:09.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-09-16T22:35:09.000Z"
-    },
-    {
       "id": "8079bd0d9a13ca39",
       "source": "smartthings-status",
       "publisher": "SmartThings",
@@ -1746,21 +1491,6 @@
       "publishedAt": "2026-09-16T22:00:07.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-09-16T22:00:07.000Z"
-    },
-    {
-      "id": "fd1c192f4c5b22e8",
-      "source": "npm-status",
-      "publisher": "npm",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Package Publish Degradation",
-      "url": "https://status.npmjs.org/incidents/y5yr5z8grj7q",
-      "status": "resolved",
-      "severity": "degraded",
-      "lang": "en",
-      "publishedAt": "2026-09-15T18:19:35.000Z",
-      "firstSeen": "2026-12-05",
-      "updatedAt": "2026-09-15T18:19:35.000Z"
     },
     {
       "id": "23e2b5c935e8b1e4",
@@ -2380,21 +2110,6 @@
       "updatedAt": "2026-12-04T00:00:00.000Z"
     },
     {
-      "id": "9717b1c92d76f0cf",
-      "source": "debian-security",
-      "publisher": "Debian",
-      "category": "os",
-      "kind": "update",
-      "title": "DSA-6682-1 openssl - security update",
-      "url": "https://lists.debian.org/debian-security-announce/2026/msg00604.html",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-04T00:00:00.000Z"
-    },
-    {
       "id": "c79c0909c0b56351",
       "source": "cisa-kev",
       "publisher": "CISA",
@@ -2441,36 +2156,6 @@
       "updatedAt": "2026-12-03T22:56:27.000Z"
     },
     {
-      "id": "92ae5448805f747c",
-      "source": "ubuntu-usn",
-      "publisher": "Ubuntu",
-      "category": "os",
-      "kind": "update",
-      "title": "USN-9520-1: Smb4K vulnerabilities",
-      "url": "https://ubuntu.com/security/notices/USN-9520-1",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-03T22:48:11.000Z",
-      "firstSeen": "2026-12-05",
-      "updatedAt": "2026-12-03T22:48:11.000Z"
-    },
-    {
-      "id": "496b01b7ad368242",
-      "source": "ubuntu-usn",
-      "publisher": "Ubuntu",
-      "category": "os",
-      "kind": "update",
-      "title": "USN-9525-1: YubiKey Validation Server vulnerabilities",
-      "url": "https://ubuntu.com/security/notices/USN-9525-1",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-03T22:47:45.000Z",
-      "firstSeen": "2026-12-05",
-      "updatedAt": "2026-12-03T22:47:45.000Z"
-    },
-    {
       "id": "56db32579477aa16",
       "source": "chrome-releases",
       "publisher": "Google Chrome",
@@ -2486,21 +2171,6 @@
       "updatedAt": "2026-12-03T22:44:55.353Z"
     },
     {
-      "id": "3f3650a42031fef5",
-      "source": "unity-status",
-      "publisher": "Unity",
-      "category": "game",
-      "kind": "incident",
-      "title": "Vivox DDOS service issues",
-      "url": "https://status.unity.com/incidents/415171",
-      "status": "notice",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-12-03T22:33:17.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-03T22:33:17.000Z"
-    },
-    {
       "id": "2e55e887e7882b72",
       "source": "apple-developer-news",
       "publisher": "Apple Developer",
@@ -2514,21 +2184,6 @@
       "publishedAt": "2026-12-03T14:00:05.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-12-03T14:00:05.000Z"
-    },
-    {
-      "id": "0c1ad18da4ae48e7",
-      "source": "debian-security",
-      "publisher": "Debian",
-      "category": "os",
-      "kind": "update",
-      "title": "DSA-6680-1 freeradius - security update",
-      "url": "https://lists.debian.org/debian-security-announce/2026/msg00602.html",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-03T00:00:00.000Z"
     },
     {
       "id": "ba30def0323ebafc",
@@ -2622,36 +2277,6 @@
       "updatedAt": "2026-12-02T18:36:50.990Z"
     },
     {
-      "id": "b3a71ec8ffbc6978",
-      "source": "chrome-releases",
-      "publisher": "Google Chrome",
-      "category": "browser",
-      "kind": "update",
-      "title": "Chrome Stable for iOS Update",
-      "url": "https://chromereleases.googleblog.com/2026/12/chrome-stable-for-ios-update.html",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-02T18:13:32.082Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-02T18:13:32.082Z"
-    },
-    {
-      "id": "bcde04e068c13158",
-      "source": "chrome-releases",
-      "publisher": "Google Chrome",
-      "category": "browser",
-      "kind": "update",
-      "title": "Chrome Beta for Desktop Update",
-      "url": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update.html",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-02T17:58:32.968Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-02T17:58:32.968Z"
-    },
-    {
       "id": "0f0d57b6e7b8278d",
       "source": "supabase-status",
       "publisher": "Supabase",
@@ -2727,21 +2352,6 @@
       "updatedAt": "2026-12-02T00:00:00.000Z"
     },
     {
-      "id": "e3301738129ea7af",
-      "source": "openai-status",
-      "publisher": "OpenAI",
-      "category": "ai",
-      "kind": "incident",
-      "title": "Degraded performance with Dots and Chat",
-      "url": "https://status.openai.com//incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
-      "status": "notice",
-      "severity": "degraded",
-      "lang": "en",
-      "publishedAt": "2026-12-01T19:03:57.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-01T19:03:57.000Z"
-    },
-    {
       "id": "24a9fbd6a3a3eb23",
       "source": "cisa-ics-medical",
       "publisher": "CISA ICS Medical",
@@ -2755,6 +2365,1030 @@
       "publishedAt": "2026-12-01T16:15:57.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-12-01T16:15:57.000Z"
+    },
+    {
+      "id": "29de7ef49d5deffd",
+      "source": "cisa-ics-medical",
+      "publisher": "CISA ICS Medical",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-01T16:13:11.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-01T16:13:11.000Z"
+    },
+    {
+      "id": "dc9141de38b0c330",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "WAGO OS Linux",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "id": "912d4a0cbe97e6db",
+      "source": "supabase-status",
+      "publisher": "Supabase",
+      "category": "cloud",
+      "kind": "incident",
+      "title": "Maintenance: Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2",
+      "url": "https://status.supabase.com//incidents/01M7AHYK73ZAAYG8CSRJBMDTWH",
+      "status": "notice",
+      "severity": "maintenance",
+      "lang": "en",
+      "publishedAt": "2026-11-30T15:00:01.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-30T15:00:01.000Z"
+    },
+    {
+      "id": "992e4f559bb4396f",
+      "source": "cisa-kev",
+      "publisher": "CISA",
+      "category": "security",
+      "kind": "security",
+      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "status": "notice",
+      "severity": "advisory",
+      "identifier": "CVE-2026-61500",
+      "lang": "en",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "b52cea7eeb2dc19e",
+      "source": "cisa-kev",
+      "publisher": "CISA",
+      "category": "security",
+      "kind": "security",
+      "title": "TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "status": "notice",
+      "severity": "advisory",
+      "identifier": "CVE-2026-125160",
+      "lang": "en",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "243feff342321d7e",
+      "source": "ollama-releases",
+      "publisher": "Ollama",
+      "category": "ai",
+      "kind": "update",
+      "title": "ollama v0.40.20",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-28T23:06:39.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-28T23:06:39.000Z"
+    },
+    {
+      "id": "8ca81e122ba341a0",
+      "source": "supabase-status",
+      "publisher": "Supabase",
+      "category": "cloud",
+      "kind": "incident",
+      "title": "Delays and Errors in Project Creation, Upgrades and Management API",
+      "url": "https://status.supabase.com//incidents/01M8CAPAKR35CS7HFN1FZH01AY",
+      "status": "notice",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-11-26T18:49:08.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-26T18:49:08.000Z"
+    },
+    {
+      "id": "0ea4f8c914272698",
+      "source": "ollama-releases",
+      "publisher": "Ollama",
+      "category": "ai",
+      "kind": "update",
+      "title": "ollama v0.40.19",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-26T17:52:02.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-26T17:52:02.000Z"
+    },
+    {
+      "id": "1d973a274812779d",
+      "source": "marlin-firmware-releases",
+      "publisher": "Marlin",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Marlin Marlin 2.1.3",
+      "url": "https://github.com/MarlinFirmware/Marlin/releases/tag/2.1.3",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-26T11:07:34.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-26T11:07:34.000Z"
+    },
+    {
+      "id": "06a36c284b0eca54",
+      "source": "kubernetes-releases",
+      "publisher": "Kubernetes",
+      "category": "os",
+      "kind": "update",
+      "title": "kubernetes v1.35.11",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-25T14:57:49.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-25T14:57:49.000Z"
+    },
+    {
+      "id": "27f1e571def8ab07",
+      "source": "kubernetes-releases",
+      "publisher": "Kubernetes",
+      "category": "os",
+      "kind": "update",
+      "title": "kubernetes v1.36.7",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.7",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-25T14:57:06.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-25T14:57:06.000Z"
+    },
+    {
+      "id": "c140be44c8b3bab8",
+      "source": "kubernetes-releases",
+      "publisher": "Kubernetes",
+      "category": "os",
+      "kind": "update",
+      "title": "kubernetes v1.37.3",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-25T14:55:41.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-25T14:55:41.000Z"
+    },
+    {
+      "id": "95b27763af3b47c8",
+      "source": "esphome-releases",
+      "publisher": "ESPHome",
+      "category": "appliance",
+      "kind": "update",
+      "title": "esphome 2026.11.1",
+      "url": "https://github.com/esphome/esphome/releases/tag/2026.11.1",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-25T06:55:27.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-25T06:55:27.000Z"
+    },
+    {
+      "id": "010b955e356c2cfd",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "AutomationDirect C-More EA9 Programming Software",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-24T12:00:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "id": "4baf2b3b63ccc240",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-24T12:00:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "id": "74625d106386d998",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Danfoss AK-SM 8xxA Series",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-24T12:00:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "id": "5db785519ca7a694",
+      "source": "ollama-releases",
+      "publisher": "Ollama",
+      "category": "ai",
+      "kind": "update",
+      "title": "ollama v0.40.18",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-24T04:18:13.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-24T04:18:13.000Z"
+    },
+    {
+      "id": "8ea3c8a23c019870",
+      "source": "px4-releases",
+      "publisher": "PX4",
+      "category": "aviation",
+      "kind": "update",
+      "title": "PX4-Autopilot v1.18.0 - Stable Release",
+      "url": "https://github.com/PX4/PX4-Autopilot/releases/tag/v1.18.0",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-24T02:09:02.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-24T02:09:02.000Z"
+    },
+    {
+      "id": "3885d9c4a5b866f3",
+      "source": "marlin-firmware-releases",
+      "publisher": "Marlin",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Marlin Marlin 2.1.1.9",
+      "url": "https://github.com/MarlinFirmware/Marlin/releases/tag/2.1.1.9",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-21T09:19:38.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-21T09:19:38.000Z"
+    },
+    {
+      "id": "88a1d367ee464760",
+      "source": "marlin-firmware-releases",
+      "publisher": "Marlin",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Marlin Marlin 2.1.0.7",
+      "url": "https://github.com/MarlinFirmware/Marlin/releases/tag/2.1.0.7",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-21T09:19:37.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-21T09:19:37.000Z"
+    },
+    {
+      "id": "f1e5b6a22e24535a",
+      "source": "marlin-firmware-releases",
+      "publisher": "Marlin",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Marlin Marlin 2.0.9.13",
+      "url": "https://github.com/MarlinFirmware/Marlin/releases/tag/2.0.9.13",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-21T09:19:36.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-21T09:19:36.000Z"
+    },
+    {
+      "id": "ded4862e114eedad",
+      "source": "marlin-firmware-releases",
+      "publisher": "Marlin",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Marlin Marlin 2.0.8.8",
+      "url": "https://github.com/MarlinFirmware/Marlin/releases/tag/2.0.8.8",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-21T09:19:35.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-21T09:19:35.000Z"
+    },
+    {
+      "id": "248621a621b8d173",
+      "source": "ardupilot-releases",
+      "publisher": "ArduPilot",
+      "category": "aviation",
+      "kind": "update",
+      "title": "ardupilot Plane-4.7.3",
+      "url": "https://github.com/ArduPilot/ardupilot/releases/tag/Plane-4.7.3",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-19T22:28:37.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-19T22:28:37.000Z"
+    },
+    {
+      "id": "34d667a162aae51a",
+      "source": "ardupilot-releases",
+      "publisher": "ArduPilot",
+      "category": "aviation",
+      "kind": "update",
+      "title": "ardupilot Copter-4.7.3",
+      "url": "https://github.com/ArduPilot/ardupilot/releases/tag/Copter-4.7.3",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-19T22:28:02.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-19T22:28:02.000Z"
+    },
+    {
+      "id": "4dca17dbf34ff48c",
+      "source": "ardupilot-releases",
+      "publisher": "ArduPilot",
+      "category": "aviation",
+      "kind": "update",
+      "title": "ardupilot Rover-4.7.3",
+      "url": "https://github.com/ArduPilot/ardupilot/releases/tag/Rover-4.7.3",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-19T22:27:08.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-19T22:27:08.000Z"
+    },
+    {
+      "id": "852d1390fb102233",
+      "source": "ardupilot-releases",
+      "publisher": "ArduPilot",
+      "category": "aviation",
+      "kind": "update",
+      "title": "ardupilot Tracker-4.7.3",
+      "url": "https://github.com/ArduPilot/ardupilot/releases/tag/Tracker-4.7.3",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-19T22:26:35.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-19T22:26:35.000Z"
+    },
+    {
+      "id": "f3a8039498577821",
+      "source": "ardupilot-releases",
+      "publisher": "ArduPilot",
+      "category": "aviation",
+      "kind": "update",
+      "title": "ardupilot Sub-4.7.3",
+      "url": "https://github.com/ArduPilot/ardupilot/releases/tag/Sub-4.7.3",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-19T22:25:59.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-19T22:25:59.000Z"
+    },
+    {
+      "id": "37984c0835607708",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Elecbrakes EB2, VM1, ELBC2000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-19T12:00:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-19T12:00:00.000Z"
+    },
+    {
+      "id": "aee45dc46ee8eb79",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Autonomy Logic OpenPLC Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-19T12:00:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-19T12:00:00.000Z"
+    },
+    {
+      "id": "fdd7a51a45e51c57",
+      "source": "android-developers-blog",
+      "publisher": "Android Developers",
+      "category": "mobile",
+      "kind": "update",
+      "title": "Expanding Android developer verification in 2027",
+      "url": "https://developer.android.com/blog/posts/android-developer-verification-2027",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-19T00:00:00.000Z"
+    },
+    {
+      "id": "f0b5d6da7f226f4d",
+      "source": "webkit-blog",
+      "publisher": "WebKit",
+      "category": "browser",
+      "kind": "update",
+      "title": "Global Privacy Control (GPC) WebKit API",
+      "url": "https://webkit.org/blog/18646/global-privacy-control-gpc-webkit-api",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-18T23:25:25.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-18T23:25:25.000Z"
+    },
+    {
+      "id": "26518562feb38afa",
+      "source": "webkit-blog",
+      "publisher": "WebKit",
+      "category": "browser",
+      "kind": "update",
+      "title": "Release Notes for Safari Technology Preview 257",
+      "url": "https://webkit.org/blog/18652/release-notes-for-safari-technology-preview-257",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-18T22:31:35.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-18T22:31:35.000Z"
+    },
+    {
+      "id": "0c8f3c090061e482",
+      "source": "esphome-releases",
+      "publisher": "ESPHome",
+      "category": "appliance",
+      "kind": "update",
+      "title": "esphome 2026.11.0",
+      "url": "https://github.com/esphome/esphome/releases/tag/2026.11.0",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-18T18:43:06.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-18T18:43:06.000Z"
+    },
+    {
+      "id": "2fca06f3ceae1703",
+      "source": "android-developers-blog",
+      "publisher": "Android Developers",
+      "category": "mobile",
+      "kind": "update",
+      "title": "Elevating apps: New adaptive quality standards on Google Play",
+      "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "id": "11efb470baafdcf1",
+      "source": "webkit-blog",
+      "publisher": "WebKit",
+      "category": "browser",
+      "kind": "update",
+      "title": "Introducing spatial CSS: A developer preview",
+      "url": "https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-16T23:45:44.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-16T23:45:44.000Z"
+    },
+    {
+      "id": "062462df27c8c167",
+      "source": "vllm-releases",
+      "publisher": "vLLM",
+      "category": "ai",
+      "kind": "update",
+      "title": "vllm v0.34.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-16T23:22:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-16T23:22:00.000Z"
+    },
+    {
+      "id": "bd4522331e1d4d6d",
+      "source": "webkit-blog",
+      "publisher": "WebKit",
+      "category": "browser",
+      "kind": "update",
+      "title": "Safari on Apple HomeView",
+      "url": "https://webkit.org/blog/18608/safari-on-apple-homeview",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-13T21:00:25.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-13T21:00:25.000Z"
+    },
+    {
+      "id": "1982d4fb89f162cd",
+      "source": "webkit-blog",
+      "publisher": "WebKit",
+      "category": "browser",
+      "kind": "update",
+      "title": "Release Notes for Safari Technology Preview 256",
+      "url": "https://webkit.org/blog/18602/release-notes-for-safari-technology-preview-256",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-05T00:09:57.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-05T00:09:57.000Z"
+    },
+    {
+      "id": "9fc8b1332b133f89",
+      "source": "webkit-blog",
+      "publisher": "WebKit",
+      "category": "browser",
+      "kind": "update",
+      "title": "Introducing Adaptive Dark Mode",
+      "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-03T18:00:35.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-03T18:00:35.000Z"
+    },
+    {
+      "id": "520a6d0f8edb5c94",
+      "source": "vllm-releases",
+      "publisher": "vLLM",
+      "category": "ai",
+      "kind": "update",
+      "title": "vllm v0.33.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-11-02T10:10:05.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-11-02T10:10:05.000Z"
+    },
+    {
+      "id": "538fbcbe7d9c1a52",
+      "source": "openpilot-releases",
+      "publisher": "openpilot",
+      "category": "automotive",
+      "kind": "update",
+      "title": "openpilot 0.11.2 Release",
+      "url": "https://github.com/commaai/openpilot/releases/tag/v0.11.2",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-10-23T21:46:43.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-10-23T21:46:43.000Z"
+    },
+    {
+      "id": "2cf19f7d40e6a2e6",
+      "source": "cisa-ics-medical",
+      "publisher": "CISA ICS Medical",
+      "category": "industrial",
+      "kind": "update",
+      "title": "InterSystems Corporation InterSystems IRIS for Health",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-295-01",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-10-21T22:12:50.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-10-21T22:12:50.000Z"
+    },
+    {
+      "id": "da2ed63288612e72",
+      "source": "openwrt-releases",
+      "publisher": "OpenWrt",
+      "category": "os",
+      "kind": "update",
+      "title": "openwrt v25.12.6",
+      "url": "https://github.com/openwrt/openwrt/releases/tag/v25.12.6",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-10-18T23:38:46.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-10-18T23:38:46.000Z"
+    },
+    {
+      "id": "c04801f4e10a3daa",
+      "source": "vllm-releases",
+      "publisher": "vLLM",
+      "category": "ai",
+      "kind": "update",
+      "title": "vllm v0.32.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-10-18T06:50:48.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-10-18T06:50:48.000Z"
+    },
+    {
+      "id": "85a600181aa0791e",
+      "source": "cisa-ics-medical",
+      "publisher": "CISA ICS Medical",
+      "category": "industrial",
+      "kind": "update",
+      "title": "J4Care dcm4che",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-288-02",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-10-14T23:01:55.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-10-14T23:01:55.000Z"
+    },
+    {
+      "id": "2aefacd21ee86b7e",
+      "source": "cisa-ics-medical",
+      "publisher": "CISA ICS Medical",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Thermo Fisher Torrent Suite Software",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-288-01",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-10-14T22:55:02.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-10-14T22:55:02.000Z"
+    },
+    {
+      "id": "b31d21155ff14126",
+      "source": "cups-releases",
+      "publisher": "OpenPrinting CUPS",
+      "category": "printer",
+      "kind": "update",
+      "title": "cups v2.4.20",
+      "url": "https://github.com/OpenPrinting/cups/releases/tag/v2.4.20",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-10-05T15:40:37.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-10-05T15:40:37.000Z"
+    },
+    {
+      "id": "c765577722678fb5",
+      "source": "vllm-releases",
+      "publisher": "vLLM",
+      "category": "ai",
+      "kind": "update",
+      "title": "vllm v0.31.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-10-05T06:44:55.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-10-05T06:44:55.000Z"
+    },
+    {
+      "id": "36b63407239a8f90",
+      "source": "linuxcnc-releases",
+      "publisher": "LinuxCNC",
+      "category": "industrial",
+      "kind": "update",
+      "title": "linuxcnc v2.10.0-pre2",
+      "url": "https://github.com/LinuxCNC/linuxcnc/releases/tag/v2.10.0-pre2",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-09-28T21:00:57.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-09-28T21:00:57.000Z"
+    },
+    {
+      "id": "fa0c854129a26abe",
+      "source": "opencpn-releases",
+      "publisher": "OpenCPN",
+      "category": "marine",
+      "kind": "update",
+      "title": "OpenCPN OpenCPN 5.14.2",
+      "url": "https://github.com/OpenCPN/OpenCPN/releases/tag/Release_5.14.2",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-09-28T00:42:01.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-09-28T00:42:01.000Z"
+    },
+    {
+      "id": "248065c02eb91d35",
+      "source": "vllm-releases",
+      "publisher": "vLLM",
+      "category": "ai",
+      "kind": "update",
+      "title": "vllm v0.30.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-09-22T05:20:54.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-09-22T05:20:54.000Z"
+    },
+    {
+      "id": "cf7ba6ca5dd861cb",
+      "source": "aws-status",
+      "publisher": "AWS",
+      "category": "cloud",
+      "kind": "incident",
+      "title": "Service disruption: Increased Error Rates",
+      "url": "https://status.aws.amazon.com/",
+      "status": "notice",
+      "severity": "outage",
+      "region": "me-central-1",
+      "lang": "en",
+      "publishedAt": "2026-09-15T10:27:10.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-09-15T10:27:10.000Z"
+    },
+    {
+      "id": "3b5cb04f236e5ac2",
+      "source": "aws-status",
+      "publisher": "AWS",
+      "category": "cloud",
+      "kind": "incident",
+      "title": "Service disruption: Increased Error Rates",
+      "url": "https://status.aws.amazon.com/",
+      "status": "notice",
+      "severity": "outage",
+      "region": "me-south-1",
+      "lang": "en",
+      "publishedAt": "2026-09-15T10:22:28.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-09-15T10:22:28.000Z"
+    },
+    {
+      "id": "a2781f0efff7548f",
+      "source": "slack-status",
+      "publisher": "Slack",
+      "category": "network",
+      "kind": "incident",
+      "title": "Incident: Trouble Accessing Historical Messages With Custom Data Retention Policies Enabled",
+      "url": "https://slack-status.com/2026-08/e07b9271f0346c3b",
+      "status": "notice",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-09-14T22:31:02.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-09-14T22:31:02.000Z"
+    },
+    {
+      "id": "651326d205570271",
+      "source": "cisa-ics-medical",
+      "publisher": "CISA ICS Medical",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Orthanc DICOM Server",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-253-02",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-09-09T23:38:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-09-09T23:38:00.000Z"
+    },
+    {
+      "id": "897ca5f640da5bdf",
+      "source": "godot-releases",
+      "publisher": "Godot",
+      "category": "game",
+      "kind": "update",
+      "title": "godot 3.6.3-stable",
+      "url": "https://github.com/godotengine/godot/releases/tag/3.6.3-stable",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-08-22T14:05:19.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-08-22T14:05:19.000Z"
+    },
+    {
+      "id": "44f162d69b03920e",
+      "source": "godot-releases",
+      "publisher": "Godot",
+      "category": "game",
+      "kind": "update",
+      "title": "godot 4.7.2-stable",
+      "url": "https://github.com/godotengine/godot/releases/tag/4.7.2-stable",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-08-18T16:12:28.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-08-18T16:12:28.000Z"
+    },
+    {
+      "id": "1c0ffaae5384bf8e",
+      "source": "slack-status",
+      "publisher": "Slack",
+      "category": "network",
+      "kind": "incident",
+      "title": "Incident: Trouble Using Search Bar For Some Admins",
+      "url": "https://slack-status.com/2026-08/1db1f200d420086a",
+      "status": "notice",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-08-07T01:08:09.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-08-07T01:08:09.000Z"
+    },
+    {
+      "id": "38186e4dbdae7681",
+      "source": "slack-status",
+      "publisher": "Slack",
+      "category": "network",
+      "kind": "incident",
+      "title": "Incident: Feature Degradation Affecting the Receipt of Emails in Slack",
+      "url": "https://slack-status.com/2026-07/6b1014d8bfb3afc0",
+      "status": "notice",
+      "severity": "degraded",
+      "lang": "en",
+      "publishedAt": "2026-07-28T23:09:00.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-07-28T23:09:00.000Z"
+    },
+    {
+      "id": "20d9093022735822",
+      "source": "openwrt-releases",
+      "publisher": "OpenWrt",
+      "category": "os",
+      "kind": "update",
+      "title": "openwrt v24.10.8",
+      "url": "https://github.com/openwrt/openwrt/releases/tag/v24.10.8",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-07-26T18:06:04.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-07-26T18:06:04.000Z"
+    },
+    {
+      "id": "25ff164a4d52c9a2",
+      "source": "slack-status",
+      "publisher": "Slack",
+      "category": "network",
+      "kind": "incident",
+      "title": "Incident: Issue sending messages to channels via certain Workflows",
+      "url": "https://slack-status.com/2026-07/e82ee127d8bed735",
+      "status": "notice",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-07-24T10:47:02.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-07-24T10:47:02.000Z"
+    },
+    {
+      "id": "2db0da38e6611386",
+      "source": "slack-status",
+      "publisher": "Slack",
+      "category": "network",
+      "kind": "incident",
+      "title": "Incident: Receiving reminders in Slack issue",
+      "url": "https://slack-status.com/2026-07/df254c60ace250d9",
+      "status": "notice",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-07-24T03:20:37.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-07-24T03:20:37.000Z"
+    },
+    {
+      "id": "48c59ad627dbb550",
+      "source": "godot-releases",
+      "publisher": "Godot",
+      "category": "game",
+      "kind": "update",
+      "title": "godot 4.7.1-stable",
+      "url": "https://github.com/godotengine/godot/releases/tag/4.7.1-stable",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-07-14T18:03:10.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-07-14T18:03:10.000Z"
+    },
+    {
+      "id": "4c3c843a17b3c577",
+      "source": "linuxcnc-releases",
+      "publisher": "LinuxCNC",
+      "category": "industrial",
+      "kind": "update",
+      "title": "linuxcnc v2.9.10",
+      "url": "https://github.com/LinuxCNC/linuxcnc/releases/tag/v2.9.10",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-07-03T00:19:48.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-07-03T00:19:48.000Z"
+    },
+    {
+      "id": "4be4b1007a112955",
+      "source": "openwrt-releases",
+      "publisher": "OpenWrt",
+      "category": "os",
+      "kind": "update",
+      "title": "openwrt v25.12.5",
+      "url": "https://github.com/openwrt/openwrt/releases/tag/v25.12.5",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-07-01T00:10:15.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-07-01T00:10:15.000Z"
+    },
+    {
+      "id": "d7680bbb0cbcf0ea",
+      "source": "slack-status",
+      "publisher": "Slack",
+      "category": "network",
+      "kind": "incident",
+      "title": "Incident: Chat functionality unavailable on Slack Help page",
+      "url": "https://slack-status.com/2026-06/4e79ab0c89aa4be0",
+      "status": "notice",
+      "severity": "outage",
+      "lang": "en",
+      "publishedAt": "2026-06-26T10:09:39.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-06-26T10:09:39.000Z"
+    },
+    {
+      "id": "96b446cf96abca6f",
+      "source": "linuxcnc-releases",
+      "publisher": "LinuxCNC",
+      "category": "industrial",
+      "kind": "update",
+      "title": "linuxcnc v2.9.9",
+      "url": "https://github.com/LinuxCNC/linuxcnc/releases/tag/v2.9.9",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-06-25T23:22:18.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-06-25T23:22:18.000Z"
+    },
+    {
+      "id": "285be3000401b142",
+      "source": "godot-releases",
+      "publisher": "Godot",
+      "category": "game",
+      "kind": "update",
+      "title": "godot 4.7-stable",
+      "url": "https://github.com/godotengine/godot/releases/tag/4.7-stable",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-06-18T12:06:17.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-06-18T12:06:17.000Z"
     }
   ]
 }
