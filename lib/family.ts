@@ -14,7 +14,6 @@ export const familySites = [
   { key: "index-world", iconSrc: "/family-icons/index-world.png", url: "https://indexworld.app", icon: "chart" },
   { key: "neos-tools", iconSrc: "/family-icons/neos-tools.png", url: "https://neostools.com", icon: "grid" },
   { key: "winner-trading-x", iconSrc: "/family-icons/winner-trading-x.png", url: "https://winnertradingx.com", icon: "candles" },
-  { key: "kkotbaro", iconSrc: "/family-icons/kkotbaro.png", url: "https://kkotbaro.tiny-rice-0de9.workers.dev", icon: "flower" },
 ] as const satisfies readonly { key: string; iconSrc: string; url: string; icon: FamilyIcon }[];
 
 export const familyBrand = {
