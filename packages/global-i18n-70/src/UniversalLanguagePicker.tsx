@@ -156,12 +156,15 @@ export function UniversalLanguagePicker({
     const isCurrent = locale.code === currentLocale;
     const body = (
       <>
+        <span className="language-flag" aria-hidden="true" style={{ fontSize: "1.25rem", lineHeight: 1, flex: "none" }}>
+          {locale.flag}
+        </span>
         <span className="flex min-w-0 flex-col gap-0.5 text-start">
           <bdi lang={locale.code} dir={locale.dir} className="truncate text-sm font-medium text-slate-900 dark:text-slate-100">
             {locale.nativeName}
           </bdi>
           <span className="truncate text-xs text-slate-500 dark:text-slate-400" dir="ltr">
-            {locale.englishName}
+            {locale.countryName}
           </span>
         </span>
         <span className="ms-2 flex items-center gap-2">
@@ -175,7 +178,6 @@ export function UniversalLanguagePicker({
     const rowClass =
       "flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-start transition hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:hover:bg-slate-800/70 " +
       (isCurrent ? "bg-blue-50 dark:bg-blue-950/40" : "");
-
     return (
       <li key={locale.code}>
         {hrefFor ? (

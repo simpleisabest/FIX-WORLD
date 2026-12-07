@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 
-// Content fingerprint changes the static URL when the approved source changes.
-const iconBase = "/brand/mascot";
+// Official FIX WORLD mark (globe + wrench), circle-cropped with a transparent
+// background so the app splash and tab show the mark itself, never a black plate.
+const iconBase = "/brand/icon";
 
 // Search Console ownership token issued for fixworld.app. One token covers the
 // whole property, so it is served from every layout that renders <head>.

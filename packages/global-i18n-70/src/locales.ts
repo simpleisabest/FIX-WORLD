@@ -8,6 +8,11 @@
  *   (70 = 71개 고유 언어 - rm + zh 간체/번체 분리)
  *
  * 이 파일은 데이터만 담는다. 사전·SEO·UI는 engine.ts, seo.ts, UniversalLanguagePicker.tsx.
+ *
+ * 국기: 로케일마다 그 언어를 대표하는 나라의 ISO 3166-1 alpha-2 코드(`country`)를 하나만
+ * 적고, 국기 이모지는 그 코드에서 계산한다(`flag`). 국기와 나라가 어긋날 수 없도록
+ * 이모지를 손으로 적지 않는다. 여러 나라가 함께 쓰는 언어(영어·스페인어·아랍어·펀자브어 등)는
+ * 그 언어의 기원·최대 사용국 하나를 대표로 두고, 화면에는 나라 이름을 함께 보여 준다.
  */
 
 export type Direction = "ltr" | "rtl";
@@ -32,85 +37,108 @@ export interface LocaleDefinition {
   readonly region: Region;
   /** 인기 그룹 */
   readonly tier: Tier;
+  /** 이 언어를 대표하는 나라의 ISO 3166-1 alpha-2 코드 */
+  readonly country: string;
+  /** 그 나라의 영어 이름 — 국기 옆에 함께 보여 주어 오해를 막는다 */
+  readonly countryName: string;
+  /** `country`에서 계산한 국기 이모지 (예: US → 🇺🇸) */
+  readonly flag: string;
 }
 
-export const LOCALES: readonly LocaleDefinition[] = [
+/**
+ * ISO 3166-1 alpha-2 국가 코드를 국기 이모지로 바꾼다.
+ * 국기는 두 개의 지역 표시 문자(regional indicator)로 만들어지므로 코드와 1:1로 대응한다.
+ */
+export function flagEmoji(country: string): string {
+  if (!/^[A-Z]{2}$/.test(country)) return "";
+  return String.fromCodePoint(...[...country].map((letter) => 0x1f1e6 + letter.charCodeAt(0) - 65));
+}
+
+type LocaleData = Omit<LocaleDefinition, "flag">;
+
+const LOCALE_DATA: readonly LocaleData[] = [
   // ── 인기 그룹 1: 글로벌 핵심 ──────────────────────────────
-  { code: "en", nativeName: "English", englishName: "English", dir: "ltr", hreflang: "en", region: "Global", tier: 1 },
-  { code: "zh-CN", nativeName: "简体中文", englishName: "Chinese (Simplified)", dir: "ltr", hreflang: "zh-CN", region: "Asia-Pacific", tier: 1 },
-  { code: "es", nativeName: "Español", englishName: "Spanish", dir: "ltr", hreflang: "es", region: "Global", tier: 1 },
-  { code: "hi", nativeName: "हिन्दी", englishName: "Hindi", dir: "ltr", hreflang: "hi", region: "Asia-Pacific", tier: 1 },
-  { code: "ar", nativeName: "العربية", englishName: "Arabic", dir: "rtl", hreflang: "ar", region: "Middle East", tier: 1 },
-  { code: "pt", nativeName: "Português", englishName: "Portuguese", dir: "ltr", hreflang: "pt", region: "Global", tier: 1 },
-  { code: "ru", nativeName: "Русский", englishName: "Russian", dir: "ltr", hreflang: "ru", region: "Europe", tier: 1 },
-  { code: "ja", nativeName: "日本語", englishName: "Japanese", dir: "ltr", hreflang: "ja", region: "Asia-Pacific", tier: 1 },
-  { code: "de", nativeName: "Deutsch", englishName: "German", dir: "ltr", hreflang: "de", region: "Europe", tier: 1 },
-  { code: "fr", nativeName: "Français", englishName: "French", dir: "ltr", hreflang: "fr", region: "Europe", tier: 1 },
-  { code: "ko", nativeName: "한국어", englishName: "Korean", dir: "ltr", hreflang: "ko", region: "Asia-Pacific", tier: 1 },
-  { code: "id", nativeName: "Bahasa Indonesia", englishName: "Indonesian", dir: "ltr", hreflang: "id", region: "Asia-Pacific", tier: 1 },
-  { code: "it", nativeName: "Italiano", englishName: "Italian", dir: "ltr", hreflang: "it", region: "Europe", tier: 1 },
-  { code: "tr", nativeName: "Türkçe", englishName: "Turkish", dir: "ltr", hreflang: "tr", region: "Europe", tier: 1 },
-  { code: "vi", nativeName: "Tiếng Việt", englishName: "Vietnamese", dir: "ltr", hreflang: "vi", region: "Asia-Pacific", tier: 1 },
+  { code: "en", nativeName: "English", englishName: "English", dir: "ltr", hreflang: "en", region: "Global", tier: 1, country: "US", countryName: "United States" },
+  { code: "zh-CN", nativeName: "简体中文", englishName: "Chinese (Simplified)", dir: "ltr", hreflang: "zh-CN", region: "Asia-Pacific", tier: 1, country: "CN", countryName: "China" },
+  { code: "es", nativeName: "Español", englishName: "Spanish", dir: "ltr", hreflang: "es", region: "Global", tier: 1, country: "ES", countryName: "Spain" },
+  { code: "hi", nativeName: "हिन्दी", englishName: "Hindi", dir: "ltr", hreflang: "hi", region: "Asia-Pacific", tier: 1, country: "IN", countryName: "India" },
+  { code: "ar", nativeName: "العربية", englishName: "Arabic", dir: "rtl", hreflang: "ar", region: "Middle East", tier: 1, country: "SA", countryName: "Saudi Arabia" },
+  { code: "pt", nativeName: "Português", englishName: "Portuguese", dir: "ltr", hreflang: "pt", region: "Global", tier: 1, country: "PT", countryName: "Portugal" },
+  { code: "ru", nativeName: "Русский", englishName: "Russian", dir: "ltr", hreflang: "ru", region: "Europe", tier: 1, country: "RU", countryName: "Russia" },
+  { code: "ja", nativeName: "日本語", englishName: "Japanese", dir: "ltr", hreflang: "ja", region: "Asia-Pacific", tier: 1, country: "JP", countryName: "Japan" },
+  { code: "de", nativeName: "Deutsch", englishName: "German", dir: "ltr", hreflang: "de", region: "Europe", tier: 1, country: "DE", countryName: "Germany" },
+  { code: "fr", nativeName: "Français", englishName: "French", dir: "ltr", hreflang: "fr", region: "Europe", tier: 1, country: "FR", countryName: "France" },
+  { code: "ko", nativeName: "한국어", englishName: "Korean", dir: "ltr", hreflang: "ko", region: "Asia-Pacific", tier: 1, country: "KR", countryName: "South Korea" },
+  { code: "id", nativeName: "Bahasa Indonesia", englishName: "Indonesian", dir: "ltr", hreflang: "id", region: "Asia-Pacific", tier: 1, country: "ID", countryName: "Indonesia" },
+  { code: "it", nativeName: "Italiano", englishName: "Italian", dir: "ltr", hreflang: "it", region: "Europe", tier: 1, country: "IT", countryName: "Italy" },
+  { code: "tr", nativeName: "Türkçe", englishName: "Turkish", dir: "ltr", hreflang: "tr", region: "Europe", tier: 1, country: "TR", countryName: "Türkiye" },
+  { code: "vi", nativeName: "Tiếng Việt", englishName: "Vietnamese", dir: "ltr", hreflang: "vi", region: "Asia-Pacific", tier: 1, country: "VN", countryName: "Vietnam" },
 
   // ── 인기 그룹 2: 주요 시장 ────────────────────────────────
-  { code: "zh-TW", nativeName: "繁體中文", englishName: "Chinese (Traditional)", dir: "ltr", hreflang: "zh-TW", region: "Asia-Pacific", tier: 2 },
-  { code: "th", nativeName: "ไทย", englishName: "Thai", dir: "ltr", hreflang: "th", region: "Asia-Pacific", tier: 2 },
-  { code: "nl", nativeName: "Nederlands", englishName: "Dutch", dir: "ltr", hreflang: "nl", region: "Europe", tier: 2 },
-  { code: "pl", nativeName: "Polski", englishName: "Polish", dir: "ltr", hreflang: "pl", region: "Europe", tier: 2 },
-  { code: "uk", nativeName: "Українська", englishName: "Ukrainian", dir: "ltr", hreflang: "uk", region: "Europe", tier: 2 },
-  { code: "fa", nativeName: "فارسی", englishName: "Persian", dir: "rtl", hreflang: "fa", region: "Middle East", tier: 2 },
-  { code: "he", nativeName: "עברית", englishName: "Hebrew", dir: "rtl", hreflang: "he", region: "Middle East", tier: 2 },
-  { code: "ms", nativeName: "Bahasa Melayu", englishName: "Malay", dir: "ltr", hreflang: "ms", region: "Asia-Pacific", tier: 2 },
-  { code: "fil", nativeName: "Filipino", englishName: "Filipino", dir: "ltr", hreflang: "fil", region: "Asia-Pacific", tier: 2 },
-  { code: "bn", nativeName: "বাংলা", englishName: "Bangla", dir: "ltr", hreflang: "bn", region: "Asia-Pacific", tier: 2 },
-  { code: "sw", nativeName: "Kiswahili", englishName: "Swahili", dir: "ltr", hreflang: "sw", region: "Africa", tier: 2 },
-  { code: "ur", nativeName: "اردو", englishName: "Urdu", dir: "rtl", hreflang: "ur", region: "Asia-Pacific", tier: 2 },
+  { code: "zh-TW", nativeName: "繁體中文", englishName: "Chinese (Traditional)", dir: "ltr", hreflang: "zh-TW", region: "Asia-Pacific", tier: 2, country: "TW", countryName: "Taiwan" },
+  { code: "th", nativeName: "ไทย", englishName: "Thai", dir: "ltr", hreflang: "th", region: "Asia-Pacific", tier: 2, country: "TH", countryName: "Thailand" },
+  { code: "nl", nativeName: "Nederlands", englishName: "Dutch", dir: "ltr", hreflang: "nl", region: "Europe", tier: 2, country: "NL", countryName: "Netherlands" },
+  { code: "pl", nativeName: "Polski", englishName: "Polish", dir: "ltr", hreflang: "pl", region: "Europe", tier: 2, country: "PL", countryName: "Poland" },
+  { code: "uk", nativeName: "Українська", englishName: "Ukrainian", dir: "ltr", hreflang: "uk", region: "Europe", tier: 2, country: "UA", countryName: "Ukraine" },
+  { code: "fa", nativeName: "فارسی", englishName: "Persian", dir: "rtl", hreflang: "fa", region: "Middle East", tier: 2, country: "IR", countryName: "Iran" },
+  { code: "he", nativeName: "עברית", englishName: "Hebrew", dir: "rtl", hreflang: "he", region: "Middle East", tier: 2, country: "IL", countryName: "Israel" },
+  { code: "ms", nativeName: "Bahasa Melayu", englishName: "Malay", dir: "ltr", hreflang: "ms", region: "Asia-Pacific", tier: 2, country: "MY", countryName: "Malaysia" },
+  { code: "fil", nativeName: "Filipino", englishName: "Filipino", dir: "ltr", hreflang: "fil", region: "Asia-Pacific", tier: 2, country: "PH", countryName: "Philippines" },
+  { code: "bn", nativeName: "বাংলা", englishName: "Bangla", dir: "ltr", hreflang: "bn", region: "Asia-Pacific", tier: 2, country: "BD", countryName: "Bangladesh" },
+  { code: "sw", nativeName: "Kiswahili", englishName: "Swahili", dir: "ltr", hreflang: "sw", region: "Africa", tier: 2, country: "TZ", countryName: "Tanzania" },
+  { code: "ur", nativeName: "اردو", englishName: "Urdu", dir: "rtl", hreflang: "ur", region: "Asia-Pacific", tier: 2, country: "PK", countryName: "Pakistan" },
 
   // ── 인기 그룹 3: 롱테일 ──────────────────────────────────
-  { code: "af", nativeName: "Afrikaans", englishName: "Afrikaans", dir: "ltr", hreflang: "af", region: "Africa", tier: 3 },
-  { code: "sq", nativeName: "Shqip", englishName: "Albanian", dir: "ltr", hreflang: "sq", region: "Europe", tier: 3 },
-  { code: "am", nativeName: "አማርኛ", englishName: "Amharic", dir: "ltr", hreflang: "am", region: "Africa", tier: 3 },
-  { code: "hy", nativeName: "Հայերեն", englishName: "Armenian", dir: "ltr", hreflang: "hy", region: "Europe", tier: 3 },
-  { code: "az", nativeName: "Azərbaycan dili", englishName: "Azerbaijani", dir: "ltr", hreflang: "az", region: "Asia-Pacific", tier: 3 },
-  { code: "eu", nativeName: "Euskara", englishName: "Basque", dir: "ltr", hreflang: "eu", region: "Europe", tier: 3 },
-  { code: "be", nativeName: "Беларуская", englishName: "Belarusian", dir: "ltr", hreflang: "be", region: "Europe", tier: 3 },
-  { code: "bg", nativeName: "Български", englishName: "Bulgarian", dir: "ltr", hreflang: "bg", region: "Europe", tier: 3 },
-  { code: "my", nativeName: "မြန်မာ", englishName: "Burmese", dir: "ltr", hreflang: "my", region: "Asia-Pacific", tier: 3 },
-  { code: "ca", nativeName: "Català", englishName: "Catalan", dir: "ltr", hreflang: "ca", region: "Europe", tier: 3 },
-  { code: "hr", nativeName: "Hrvatski", englishName: "Croatian", dir: "ltr", hreflang: "hr", region: "Europe", tier: 3 },
-  { code: "cs", nativeName: "Čeština", englishName: "Czech", dir: "ltr", hreflang: "cs", region: "Europe", tier: 3 },
-  { code: "da", nativeName: "Dansk", englishName: "Danish", dir: "ltr", hreflang: "da", region: "Europe", tier: 3 },
-  { code: "et", nativeName: "Eesti", englishName: "Estonian", dir: "ltr", hreflang: "et", region: "Europe", tier: 3 },
-  { code: "fi", nativeName: "Suomi", englishName: "Finnish", dir: "ltr", hreflang: "fi", region: "Europe", tier: 3 },
-  { code: "gl", nativeName: "Galego", englishName: "Galician", dir: "ltr", hreflang: "gl", region: "Europe", tier: 3 },
-  { code: "ka", nativeName: "ქართული", englishName: "Georgian", dir: "ltr", hreflang: "ka", region: "Europe", tier: 3 },
-  { code: "el", nativeName: "Ελληνικά", englishName: "Greek", dir: "ltr", hreflang: "el", region: "Europe", tier: 3 },
-  { code: "gu", nativeName: "ગુજરાતી", englishName: "Gujarati", dir: "ltr", hreflang: "gu", region: "Asia-Pacific", tier: 3 },
-  { code: "hu", nativeName: "Magyar", englishName: "Hungarian", dir: "ltr", hreflang: "hu", region: "Europe", tier: 3 },
-  { code: "is", nativeName: "Íslenska", englishName: "Icelandic", dir: "ltr", hreflang: "is", region: "Europe", tier: 3 },
-  { code: "kn", nativeName: "ಕನ್ನಡ", englishName: "Kannada", dir: "ltr", hreflang: "kn", region: "Asia-Pacific", tier: 3 },
-  { code: "kk", nativeName: "Қазақ тілі", englishName: "Kazakh", dir: "ltr", hreflang: "kk", region: "Asia-Pacific", tier: 3 },
-  { code: "km", nativeName: "ខ្មែរ", englishName: "Khmer", dir: "ltr", hreflang: "km", region: "Asia-Pacific", tier: 3 },
-  { code: "ky", nativeName: "Кыргызча", englishName: "Kyrgyz", dir: "ltr", hreflang: "ky", region: "Asia-Pacific", tier: 3 },
-  { code: "lo", nativeName: "ລາວ", englishName: "Lao", dir: "ltr", hreflang: "lo", region: "Asia-Pacific", tier: 3 },
-  { code: "lv", nativeName: "Latviešu", englishName: "Latvian", dir: "ltr", hreflang: "lv", region: "Europe", tier: 3 },
-  { code: "lt", nativeName: "Lietuvių", englishName: "Lithuanian", dir: "ltr", hreflang: "lt", region: "Europe", tier: 3 },
-  { code: "mk", nativeName: "Македонски", englishName: "Macedonian", dir: "ltr", hreflang: "mk", region: "Europe", tier: 3 },
-  { code: "ml", nativeName: "മലയാളം", englishName: "Malayalam", dir: "ltr", hreflang: "ml", region: "Asia-Pacific", tier: 3 },
-  { code: "mr", nativeName: "मराठी", englishName: "Marathi", dir: "ltr", hreflang: "mr", region: "Asia-Pacific", tier: 3 },
-  { code: "mn", nativeName: "Монгол", englishName: "Mongolian", dir: "ltr", hreflang: "mn", region: "Asia-Pacific", tier: 3 },
-  { code: "ne", nativeName: "नेपाली", englishName: "Nepali", dir: "ltr", hreflang: "ne", region: "Asia-Pacific", tier: 3 },
-  { code: "no", nativeName: "Norsk", englishName: "Norwegian", dir: "ltr", hreflang: "no", region: "Europe", tier: 3 },
-  { code: "pa", nativeName: "ਪੰਜਾਬੀ", englishName: "Punjabi", dir: "ltr", hreflang: "pa", region: "Asia-Pacific", tier: 3 },
-  { code: "ro", nativeName: "Română", englishName: "Romanian", dir: "ltr", hreflang: "ro", region: "Europe", tier: 3 },
-  { code: "sr", nativeName: "Српски", englishName: "Serbian", dir: "ltr", hreflang: "sr", region: "Europe", tier: 3 },
-  { code: "si", nativeName: "සිංහල", englishName: "Sinhala", dir: "ltr", hreflang: "si", region: "Asia-Pacific", tier: 3 },
-  { code: "sk", nativeName: "Slovenčina", englishName: "Slovak", dir: "ltr", hreflang: "sk", region: "Europe", tier: 3 },
-  { code: "sl", nativeName: "Slovenščina", englishName: "Slovenian", dir: "ltr", hreflang: "sl", region: "Europe", tier: 3 },
-  { code: "sv", nativeName: "Svenska", englishName: "Swedish", dir: "ltr", hreflang: "sv", region: "Europe", tier: 3 },
-  { code: "ta", nativeName: "தமிழ்", englishName: "Tamil", dir: "ltr", hreflang: "ta", region: "Asia-Pacific", tier: 3 },
-  { code: "te", nativeName: "తెలుగు", englishName: "Telugu", dir: "ltr", hreflang: "te", region: "Asia-Pacific", tier: 3 },
-] as const;
+  { code: "af", nativeName: "Afrikaans", englishName: "Afrikaans", dir: "ltr", hreflang: "af", region: "Africa", tier: 3, country: "ZA", countryName: "South Africa" },
+  { code: "sq", nativeName: "Shqip", englishName: "Albanian", dir: "ltr", hreflang: "sq", region: "Europe", tier: 3, country: "AL", countryName: "Albania" },
+  { code: "am", nativeName: "አማርኛ", englishName: "Amharic", dir: "ltr", hreflang: "am", region: "Africa", tier: 3, country: "ET", countryName: "Ethiopia" },
+  { code: "hy", nativeName: "Հայերեն", englishName: "Armenian", dir: "ltr", hreflang: "hy", region: "Europe", tier: 3, country: "AM", countryName: "Armenia" },
+  { code: "az", nativeName: "Azərbaycan dili", englishName: "Azerbaijani", dir: "ltr", hreflang: "az", region: "Asia-Pacific", tier: 3, country: "AZ", countryName: "Azerbaijan" },
+  { code: "eu", nativeName: "Euskara", englishName: "Basque", dir: "ltr", hreflang: "eu", region: "Europe", tier: 3, country: "ES", countryName: "Spain" },
+  { code: "be", nativeName: "Беларуская", englishName: "Belarusian", dir: "ltr", hreflang: "be", region: "Europe", tier: 3, country: "BY", countryName: "Belarus" },
+  { code: "bg", nativeName: "Български", englishName: "Bulgarian", dir: "ltr", hreflang: "bg", region: "Europe", tier: 3, country: "BG", countryName: "Bulgaria" },
+  { code: "my", nativeName: "မြန်မာ", englishName: "Burmese", dir: "ltr", hreflang: "my", region: "Asia-Pacific", tier: 3, country: "MM", countryName: "Myanmar" },
+  { code: "ca", nativeName: "Català", englishName: "Catalan", dir: "ltr", hreflang: "ca", region: "Europe", tier: 3, country: "AD", countryName: "Andorra" },
+  { code: "hr", nativeName: "Hrvatski", englishName: "Croatian", dir: "ltr", hreflang: "hr", region: "Europe", tier: 3, country: "HR", countryName: "Croatia" },
+  { code: "cs", nativeName: "Čeština", englishName: "Czech", dir: "ltr", hreflang: "cs", region: "Europe", tier: 3, country: "CZ", countryName: "Czechia" },
+  { code: "da", nativeName: "Dansk", englishName: "Danish", dir: "ltr", hreflang: "da", region: "Europe", tier: 3, country: "DK", countryName: "Denmark" },
+  { code: "et", nativeName: "Eesti", englishName: "Estonian", dir: "ltr", hreflang: "et", region: "Europe", tier: 3, country: "EE", countryName: "Estonia" },
+  { code: "fi", nativeName: "Suomi", englishName: "Finnish", dir: "ltr", hreflang: "fi", region: "Europe", tier: 3, country: "FI", countryName: "Finland" },
+  { code: "gl", nativeName: "Galego", englishName: "Galician", dir: "ltr", hreflang: "gl", region: "Europe", tier: 3, country: "ES", countryName: "Spain" },
+  { code: "ka", nativeName: "ქართული", englishName: "Georgian", dir: "ltr", hreflang: "ka", region: "Europe", tier: 3, country: "GE", countryName: "Georgia" },
+  { code: "el", nativeName: "Ελληνικά", englishName: "Greek", dir: "ltr", hreflang: "el", region: "Europe", tier: 3, country: "GR", countryName: "Greece" },
+  { code: "gu", nativeName: "ગુજરાતી", englishName: "Gujarati", dir: "ltr", hreflang: "gu", region: "Asia-Pacific", tier: 3, country: "IN", countryName: "India" },
+  { code: "hu", nativeName: "Magyar", englishName: "Hungarian", dir: "ltr", hreflang: "hu", region: "Europe", tier: 3, country: "HU", countryName: "Hungary" },
+  { code: "is", nativeName: "Íslenska", englishName: "Icelandic", dir: "ltr", hreflang: "is", region: "Europe", tier: 3, country: "IS", countryName: "Iceland" },
+  { code: "kn", nativeName: "ಕನ್ನಡ", englishName: "Kannada", dir: "ltr", hreflang: "kn", region: "Asia-Pacific", tier: 3, country: "IN", countryName: "India" },
+  { code: "kk", nativeName: "Қазақ тілі", englishName: "Kazakh", dir: "ltr", hreflang: "kk", region: "Asia-Pacific", tier: 3, country: "KZ", countryName: "Kazakhstan" },
+  { code: "km", nativeName: "ខ្មែរ", englishName: "Khmer", dir: "ltr", hreflang: "km", region: "Asia-Pacific", tier: 3, country: "KH", countryName: "Cambodia" },
+  { code: "ky", nativeName: "Кыргызча", englishName: "Kyrgyz", dir: "ltr", hreflang: "ky", region: "Asia-Pacific", tier: 3, country: "KG", countryName: "Kyrgyzstan" },
+  { code: "lo", nativeName: "ລາວ", englishName: "Lao", dir: "ltr", hreflang: "lo", region: "Asia-Pacific", tier: 3, country: "LA", countryName: "Laos" },
+  { code: "lv", nativeName: "Latviešu", englishName: "Latvian", dir: "ltr", hreflang: "lv", region: "Europe", tier: 3, country: "LV", countryName: "Latvia" },
+  { code: "lt", nativeName: "Lietuvių", englishName: "Lithuanian", dir: "ltr", hreflang: "lt", region: "Europe", tier: 3, country: "LT", countryName: "Lithuania" },
+  { code: "mk", nativeName: "Македонски", englishName: "Macedonian", dir: "ltr", hreflang: "mk", region: "Europe", tier: 3, country: "MK", countryName: "North Macedonia" },
+  { code: "ml", nativeName: "മലയാളം", englishName: "Malayalam", dir: "ltr", hreflang: "ml", region: "Asia-Pacific", tier: 3, country: "IN", countryName: "India" },
+  { code: "mr", nativeName: "मराठी", englishName: "Marathi", dir: "ltr", hreflang: "mr", region: "Asia-Pacific", tier: 3, country: "IN", countryName: "India" },
+  { code: "mn", nativeName: "Монгол", englishName: "Mongolian", dir: "ltr", hreflang: "mn", region: "Asia-Pacific", tier: 3, country: "MN", countryName: "Mongolia" },
+  { code: "ne", nativeName: "नेपाली", englishName: "Nepali", dir: "ltr", hreflang: "ne", region: "Asia-Pacific", tier: 3, country: "NP", countryName: "Nepal" },
+  { code: "no", nativeName: "Norsk", englishName: "Norwegian", dir: "ltr", hreflang: "no", region: "Europe", tier: 3, country: "NO", countryName: "Norway" },
+  { code: "pa", nativeName: "ਪੰਜਾਬੀ", englishName: "Punjabi", dir: "ltr", hreflang: "pa", region: "Asia-Pacific", tier: 3, country: "IN", countryName: "India" },
+  { code: "ro", nativeName: "Română", englishName: "Romanian", dir: "ltr", hreflang: "ro", region: "Europe", tier: 3, country: "RO", countryName: "Romania" },
+  { code: "sr", nativeName: "Српски", englishName: "Serbian", dir: "ltr", hreflang: "sr", region: "Europe", tier: 3, country: "RS", countryName: "Serbia" },
+  { code: "si", nativeName: "සිංහල", englishName: "Sinhala", dir: "ltr", hreflang: "si", region: "Asia-Pacific", tier: 3, country: "LK", countryName: "Sri Lanka" },
+  { code: "sk", nativeName: "Slovenčina", englishName: "Slovak", dir: "ltr", hreflang: "sk", region: "Europe", tier: 3, country: "SK", countryName: "Slovakia" },
+  { code: "sl", nativeName: "Slovenščina", englishName: "Slovenian", dir: "ltr", hreflang: "sl", region: "Europe", tier: 3, country: "SI", countryName: "Slovenia" },
+  { code: "sv", nativeName: "Svenska", englishName: "Swedish", dir: "ltr", hreflang: "sv", region: "Europe", tier: 3, country: "SE", countryName: "Sweden" },
+  { code: "ta", nativeName: "தமிழ்", englishName: "Tamil", dir: "ltr", hreflang: "ta", region: "Asia-Pacific", tier: 3, country: "IN", countryName: "India" },
+  { code: "te", nativeName: "తెలుగు", englishName: "Telugu", dir: "ltr", hreflang: "te", region: "Asia-Pacific", tier: 3, country: "IN", countryName: "India" },
+];
+
+/** 국기를 코드에서 계산해 붙인 완성 레지스트리 (70개). */
+export const LOCALES: readonly LocaleDefinition[] = LOCALE_DATA.map((locale) => ({
+  ...locale,
+  flag: flagEmoji(locale.country),
+}));
 
 /** 계약된 언어 수 — 테스트가 이 값과 실제 레지스트리 길이를 함께 검증한다. */
 export const LOCALE_COUNT = 70;

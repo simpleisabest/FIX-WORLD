@@ -19,6 +19,12 @@ export type LanguageEntry = Readonly<{
   direction: LanguageDirection;
   /** 엔진 인기 그룹 (1 = 핵심) */
   tier: 1 | 2 | 3;
+  /** 이 언어를 대표하는 나라의 ISO 3166-1 alpha-2 코드 */
+  country: string;
+  /** 대표 나라의 영어 이름 — 국기와 함께 보여 오해를 막는다 */
+  countryName: string;
+  /** 국가 코드에서 계산한 국기 이모지 */
+  flag: string;
   /** FIX WORLD가 완전 번역·라우트·SEO를 제공하는 15개 언어인가 */
   core: boolean;
 }>;
@@ -29,6 +35,9 @@ export const languageCatalog: readonly LanguageEntry[] = LOCALES.map((locale) =>
   englishName: locale.englishName,
   direction: locale.dir,
   tier: locale.tier,
+  country: locale.country,
+  countryName: locale.countryName,
+  flag: locale.flag,
   core: isImplementedLocale(locale.code),
 }));
 

@@ -44,37 +44,60 @@ release and security feeds and publishes a dated feed at `/[locale]/radar` in al
 
 1. Reads `data/radar/sources.json` (allowlist, each source with its robots result and terms note).
 2. Fetches the host's `robots.txt` once per host and refuses any path the rules block.
-3. Fetches the feed with the site's user agent, a 25 s timeout, two retries with backoff, a 4 MB
-   response cap, a per-run request budget (24) and a 1 s gap between sources.
+3. Fetches the feed with the site's user agent, a 25 s timeout, two retries with backoff, a 6 MB
+   response cap, a per-run request budget (96) and a 0.7 s gap between sources.
 4. Parses with deterministic code per kind: `statuspage-rss`, `aws-rss`, `rss`, `atom`,
-   `apple-json`, `github-releases`, `cisa-kev`.
+   `apple-json`, `github-releases`, `cisa-kev`, `google-incidents`.
 5. Keeps only the headline, state, severity, publisher, region/CVE identifier, publish time and
    permalink. Article bodies, update prose and release notes are **not** stored or shown.
 6. Filters planned maintenance windows (they are not faults; active maintenance arrives as an
    ongoing incident), normalizes URLs, deduplicates by source + stable key, keeps 180 days, and
-   caps 12 entries per source and 96 overall.
+   caps 12 entries per source and 144 overall.
 7. Writes `data/radar/feed.json` (with per-source health, robots result and terms note) and exits
    non-zero only when every source failed — the previous feed is then left in place.
 
-### Admitted sources (2026-12-06)
+### Admitted sources (2026-12-08, 53 feeds in 15 categories)
 
 | Category | Sources |
 |---|---|
-| Cloud and platforms | GitHub, npm, Vercel, AWS, Apple system status |
-| Network and delivery | Cloudflare |
-| Operating systems | Ubuntu security notices |
-| Browsers | Chrome releases (stable channel) |
-| Printers and printing | OpenPrinting CUPS releases |
+| AI and models | OpenAI, Anthropic, Hugging Face, Replicate status; Ollama, vLLM releases |
+| Cloud and platforms | GitHub, npm, Vercel, AWS, Apple, Azure, Google Cloud, DigitalOcean, Render, Supabase, MongoDB Atlas, Atlassian status; n8n releases |
+| Network and delivery | Cloudflare, Discord, Slack status |
+| Operating systems | Ubuntu, Debian, Linux kernel, OpenWrt, Kubernetes |
+| Browsers | Chrome releases, Chromium blog, WebKit blog |
+| Phones and tablets | Android Developers, Apple Developer news |
+| Printers and office | OpenPrinting CUPS, SANE airscan |
+| Home appliances and smart home | SmartThings status; Home Assistant, openHAB, ESPHome releases |
+| Cars and mobility | openpilot, Speeduino releases |
+| Factory machines and equipment | CISA ICS-CERT advisories, ICS medical advisories; LinuxCNC, Prusa, Marlin firmware |
+| Aircraft and drones | PX4, ArduPilot releases |
+| Ships and marine | OpenCPN releases |
+| Outdoor and off-grid | Meshtastic firmware |
+| Games and consoles | Epic Games, Unity status; Godot releases |
 | Security advisories | CISA Known Exploited Vulnerabilities (public domain) |
 
-Rejected or deferred, with the reason, in `data/radar/sources.json`: Google Cloud status (no
-headline field, only incident body text), Azure status (empty channel), and the HP/Canon/Epson/
-Samsung support sites that answered 403 in the earlier discovery audit (Fastly answered 403 too).
+The collector only reads what a maker publishes about its own machines: a status page, a release
+channel or a regulator's advisory feed. Where a maker publishes nothing machine-readable (most
+appliance, car, ship and aircraft manufacturers), the category stays thin or empty instead of
+scraping a page the maker did not offer for that purpose.
+
+Deferred, with the reason, in `data/radar/sources.json`: Fastly, FAA airworthiness directives
+(403), Mozilla security advisories (no working feed path), NHTSA recalls (the free API needs a
+make/model query, so there is no rolling feed), nodejs.org (robots.txt disallows `/dist`).
+
+### Schedule
+
+`.github/workflows/fix-world-radar.yml` runs every four hours (`0 */4 * * *`, 6 runs a day),
+runs the unit tests, collects, and pushes the refreshed feed. If another commit lands between
+checkout and push, the job rebases onto `origin/main` and retries up to three times instead of
+failing. `workflow_dispatch` allows a manual run.
 
 ### Page
 
-`app/[locale]/radar/page.tsx` renders the committed feed as grouped cards with a localized
-state chip, ISO date, CVE identifier where present, and a link to the publisher's own page. The
+`app/[locale]/radar/page.tsx` renders the committed feed through `components/radar-explorer.tsx`:
+one search box matches publisher, model, error code, identifier (CVE) and keyword in every
+locale, category chips filter the 15 groups, and each card keeps a localized state chip, ISO
+date, identifier where present and a link to the publisher's own page. The
 static UI is translated in all 15 dictionaries; every entry headline is source-attributed data
 bound to the committed feed JSON, and the rendered QA gate allows exactly the dictionary values
 plus the feed fields (no third-party body text can appear).

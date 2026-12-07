@@ -24,6 +24,9 @@ function objectConstant(file, name) {
 const registry = objectConstant('lib/i18n.ts', 'localeInfo');
 export const localeInfo = Object.fromEntries(registry.properties.map(property => [property.name.text, Object.fromEntries(property.initializer.properties.map(field => [field.name.text, field.initializer.text]))]));
 export const locales = Object.keys(localeInfo);
+// 15개 핵심 로케일의 국기 표 — 70개 엔진 레지스트리와 같은 국기를 쓰는지 QA가 비교한다.
+const flagRegistry = objectConstant('lib/i18n.ts', 'localeFlags');
+export const localeFlags = Object.fromEntries(flagRegistry.properties.map(property => [property.name.text, property.initializer.text]));
 const brand = objectConstant('lib/brand-config.ts', 'brandConfig');
 export const contactEmail = brand.properties.find(property => property.name.text === 'contactEmail').initializer.text;
 // The 70-language list comes from the shared engine itself (Node 24 strips the types),
