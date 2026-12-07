@@ -193,3 +193,11 @@ test("the radar allowlist covers every machine and software category with a uniq
   assert.ok(config.sources.length >= 45, "the allowlist widened well beyond printers");
   assert.ok(config.policy.maxRequestsPerRun >= config.sources.length, "the request budget fits one pass over the allowlist");
 });
+
+test("pre-release firmware builds are read only for sources that ask for them", () => {
+  const release = { name: "v2.8.3", tag_name: "v2.8.3", html_url: "https://github.com/meshtastic/firmware/releases/tag/v2.8.3", published_at: "2026-11-30T00:54:48Z", prerelease: true, draft: false };
+  const source = { id: "meshtastic-releases", publisher: "Meshtastic", url: "https://api.github.com/repos/meshtastic/firmware/releases?per_page=5" };
+  assert.equal(mapGithubReleases([release], source).length, 0, "default: pre-releases are skipped");
+  assert.equal(mapGithubReleases([release], { ...source, includePrereleases: true }).length, 1, "opted-in source keeps its pre-release channel");
+  assert.equal(mapGithubReleases([{ ...release, draft: true }], { ...source, includePrereleases: true }).length, 0, "drafts are never published");
+});

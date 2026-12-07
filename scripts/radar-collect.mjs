@@ -260,8 +260,12 @@ export function mapKevEntries(data, since) {
 
 export function mapGithubReleases(releases, source) {
   const repo = String(source.url).match(/\/repos\/([^/]+\/[^/]+)\/releases/)?.[1] ?? source.publisher;
+  // Some hardware makers publish every firmware build as a GitHub pre-release
+  // (Meshtastic, for one). For those sources the pre-release channel IS the
+  // public one, so `includePrereleases` opts them in; drafts are always skipped.
+  const allowPrerelease = source.includePrereleases === true;
   return (Array.isArray(releases) ? releases : []).flatMap((release) => {
-    if (release.draft || release.prerelease) return [];
+    if (release.draft || (release.prerelease && !allowPrerelease)) return [];
     const label = release.name || release.tag_name;
     const title = cleanupTitle(`${repo.split("/").pop()} ${label}`);
     if (!title) return [];

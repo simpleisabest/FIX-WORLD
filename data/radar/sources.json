@@ -563,10 +563,11 @@
       "kind": "github-releases",
       "url": "https://api.github.com/repos/PX4/PX4-Autopilot/releases?per_page=3",
       "robots": "https://api.github.com/robots.txt",
-      "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
+      "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text. Pre-release builds are read too because this maker publishes its firmware only as pre-releases.",
       "robotsChecked": "2026-12-08",
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
-      "enabled": true
+      "enabled": true,
+      "includePrereleases": true
     },
     {
       "id": "ardupilot-releases",
@@ -575,10 +576,11 @@
       "kind": "github-releases",
       "url": "https://api.github.com/repos/ArduPilot/ardupilot/releases?per_page=5",
       "robots": "https://api.github.com/robots.txt",
-      "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
+      "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text. Pre-release builds are read too because this maker publishes its firmware only as pre-releases.",
       "robotsChecked": "2026-12-08",
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
-      "enabled": true
+      "enabled": true,
+      "includePrereleases": true
     },
     {
       "id": "opencpn-releases",
@@ -599,10 +601,11 @@
       "kind": "github-releases",
       "url": "https://api.github.com/repos/meshtastic/firmware/releases?per_page=5",
       "robots": "https://api.github.com/robots.txt",
-      "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
+      "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text. Pre-release builds are read too because this maker publishes its firmware only as pre-releases.",
       "robotsChecked": "2026-12-08",
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
-      "enabled": true
+      "enabled": true,
+      "includePrereleases": true
     },
     {
       "id": "epic-status",
