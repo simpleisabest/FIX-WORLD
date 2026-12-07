@@ -251,6 +251,18 @@ export default async function BlogPostPage({ params }: PageProps) {
             </div>
           </section>
 
+          {post.recommend ? (
+            <section className="blog-cta" aria-labelledby="blog-recommend-title">
+              <h2 id="blog-recommend-title">{post.recommend.heading}</h2>
+              <p>{post.recommend.body}</p>
+              <div className="blog-cta__links">
+                <a href={post.recommend.href} target="_blank" rel="noopener noreferrer">
+                  {post.recommend.name} — {post.recommend.tagline} {post.recommend.cta}
+                </a>
+              </div>
+            </section>
+          ) : null}
+
           <PartnerCta t={getMessages("ko")} id="paid-services-post" />
 
           {related.length > 0 ? (

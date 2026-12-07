@@ -45,6 +45,12 @@ export type BlogPost = {
   image: { src: string; alt: string };
   /** Light hashtag chips shown under the article. */
   hashtags: string[];
+  /**
+   * One optional recommendation card for a sister site run by the same operator.
+   * Every visible word lives here, not in the page, so the language gate stays
+   * satisfied and the card can be changed without touching the layout.
+   */
+  recommend?: { heading: string; name: string; tagline: string; body: string; href: string; cta: string };
 };
 
 /** Chrome labels live here so no page file hard-codes visible text. */
