@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T22:16:53.012Z",
+  "generatedAt": "2026-12-07T12:51:10.664Z",
   "timezone": "UTC",
   "policy": {
     "retentionDays": 180,
@@ -15,7 +15,7 @@
       "robotsResult": "Disallows /api/ and /embed/ for every crawler. The public incident history feed is allowed.",
       "termsNote": "Statuspage publishes this feed for subscription. We store the incident headline, state, timestamp and link only, never update text.",
       "status": "ok",
-      "checkedAt": "2026-12-06T22:16:53.013Z",
+      "checkedAt": "2026-12-07T12:51:10.666Z",
       "itemCount": 12
     },
     {
@@ -26,7 +26,7 @@
       "robotsResult": "Disallows /api/ and /embed/ for every crawler. The public incident history feed is allowed.",
       "termsNote": "Published for subscription; headline, state, timestamp and link only.",
       "status": "ok",
-      "checkedAt": "2026-12-06T22:16:54.404Z",
+      "checkedAt": "2026-12-07T12:51:11.864Z",
       "itemCount": 12
     },
     {
@@ -37,7 +37,7 @@
       "robotsResult": "Disallows /api/ and /embed/ for every crawler. The public incident history feed is allowed.",
       "termsNote": "Statuspage publishes this feed for subscription. Headline, state, timestamp and link only.",
       "status": "ok",
-      "checkedAt": "2026-12-06T22:16:55.658Z",
+      "checkedAt": "2026-12-07T12:51:13.147Z",
       "itemCount": 12
     },
     {
@@ -48,7 +48,7 @@
       "robotsResult": "Allows every path for every crawler.",
       "termsNote": "Published for subscription; headline, state, timestamp and link only.",
       "status": "ok",
-      "checkedAt": "2026-12-06T22:16:56.870Z",
+      "checkedAt": "2026-12-07T12:51:14.350Z",
       "itemCount": 0
     },
     {
@@ -59,7 +59,7 @@
       "robotsResult": "No robots.txt is published (404), so no path is restricted; the health feed is documented for subscription.",
       "termsNote": "The feed carries the service headline, region code, timestamp and permalink. Update prose is not stored.",
       "status": "ok",
-      "checkedAt": "2026-12-06T22:16:57.993Z",
+      "checkedAt": "2026-12-07T12:51:15.543Z",
       "itemCount": 2
     },
     {
@@ -70,7 +70,7 @@
       "robotsResult": "The default group lists a few shop and region paths; the system status data path is not restricted.",
       "termsNote": "The status data file is the public source behind Apple's status page. We keep the short official message, state, timestamp and service name.",
       "status": "ok",
-      "checkedAt": "2026-12-06T22:16:59.226Z",
+      "checkedAt": "2026-12-07T12:51:16.900Z",
       "itemCount": 1
     },
     {
@@ -81,8 +81,8 @@
       "robotsResult": "Allows the /security section for every crawler.",
       "termsNote": "Canonical security notices published with a sitemap. We keep the notice number, package name, date and link.",
       "status": "ok",
-      "checkedAt": "2026-12-06T22:17:00.353Z",
-      "itemCount": 10
+      "checkedAt": "2026-12-07T12:51:18.039Z",
+      "itemCount": 11
     },
     {
       "id": "chrome-releases",
@@ -92,7 +92,7 @@
       "robotsResult": "Allows every path except /search and /share-widget.",
       "termsNote": "Official release announcement feed. Only stable-channel post titles, dates and links are kept.",
       "status": "ok",
-      "checkedAt": "2026-12-06T22:17:01.843Z",
+      "checkedAt": "2026-12-07T12:51:19.881Z",
       "itemCount": 4
     },
     {
@@ -103,7 +103,7 @@
       "robotsResult": "No robots.txt is published for the API host (404); the REST API is documented for programmatic reads.",
       "termsNote": "Official release list from the source repository API (documented terms). We keep tag, release name, date and link.",
       "status": "ok",
-      "checkedAt": "2026-12-06T22:17:03.267Z",
+      "checkedAt": "2026-12-07T12:51:21.591Z",
       "itemCount": 1
     },
     {
@@ -114,7 +114,7 @@
       "robotsResult": "The robots file restricts /core/, /profiles/ and a few README paths; the feeds directory is not restricted.",
       "termsNote": "U.S. government work published for public reuse. We keep CVE id, vendor, product, name, date added and a NVD link.",
       "status": "ok",
-      "checkedAt": "2026-12-06T22:17:04.646Z",
+      "checkedAt": "2026-12-07T12:51:23.126Z",
       "itemCount": 12
     }
   ],
@@ -673,6 +673,21 @@
       "publishedAt": "2026-07-30T16:30:37.000Z",
       "firstSeen": "2026-12-05",
       "updatedAt": "2026-07-30T16:30:37.000Z"
+    },
+    {
+      "id": "dde8afc1b75dedbf",
+      "source": "ubuntu-usn",
+      "publisher": "Ubuntu",
+      "category": "os",
+      "kind": "security",
+      "title": "USN-9528-1: Redis vulnerabilities",
+      "url": "https://ubuntu.com/security/notices/USN-9528-1",
+      "status": "notice",
+      "severity": "advisory",
+      "lang": "en",
+      "publishedAt": "2026-12-07T01:15:45.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07T01:15:45.000Z"
     },
     {
       "id": "06d970fa1e543c45",
