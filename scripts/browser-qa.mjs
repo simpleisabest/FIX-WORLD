@@ -4,6 +4,7 @@ import { chromium } from "playwright";
 import axe from "axe-core";
 import { isAdsenseUrl as isAdsense, isAdsenseConsoleNoise as adsenseNoise, stubAdsense } from "./adsense-qa.mjs";
 import { isFirstPartyPixelPost, isPixelRateLimited } from "./first-party-pixel.mjs";
+import { assertImageDecoded } from "./image-ready.mjs";
 import { blogPosts } from "../lib/content/blog.ts";
 
 const dictionaries = JSON.parse(readFileSync(new URL("../lib/translations.json", import.meta.url), "utf8"));
@@ -110,7 +111,7 @@ try {
       assert.equal(await page.locator('.category-card').count(), t.categoryNames.length);
       assert.equal(await page.locator(`a.category-card[href="/${locale}/fixes"]`).count(), 1, 'approved category card links to its guides');
       for (const logo of await page.locator('.brand img').all()) {
-        await logo.scrollIntoViewIfNeeded(); await logo.evaluate((img) => img.decode());
+        await logo.scrollIntoViewIfNeeded(); await assertImageDecoded(logo, `brand logo ${locale}/${viewport.name}`);
         const image = await logo.evaluate((img) => ({ ratio: img.clientWidth / img.clientHeight, alt: img.alt, href: img.closest('a').getAttribute('href'), transform: getComputedStyle(img).transform }));
         assert.ok(Math.abs(image.ratio - 3) < .03); assert.equal(image.alt, 'FIX WORLD'); assert.equal(image.href, '/'); assert.equal(image.transform, 'none');
       }

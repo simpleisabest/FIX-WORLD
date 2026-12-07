@@ -12,7 +12,7 @@ const fixes = ['hp', 'canon', 'brother', 'epson'].flatMap((brand) => JSON.parse(
 // The radar page repeats source-attributed feed data, so the approved values are
 // exactly the committed feed JSON plus the locale dictionary.
 const radarFeed = JSON.parse(readFileSync('data/radar/feed.json', 'utf8'));
-const radarOrder = ['cloud', 'network', 'os', 'browser', 'printer', 'security'];
+const radarOrder = ['ai', 'cloud', 'network', 'os', 'browser', 'mobile', 'printer', 'appliance', 'automotive', 'industrial', 'aviation', 'marine', 'outdoor', 'game', 'security'];
 const radarCategories = radarOrder.filter((category) => radarFeed.items.some((item) => item.category === category));
 function radarAllowed(locale) {
   const values = [...dictionaryMaps[locale].values()];

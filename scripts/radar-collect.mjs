@@ -277,8 +277,27 @@ export function mapGithubReleases(releases, source) {
   });
 }
 
+export function mapGoogleIncidents(data) {
+  const list = Array.isArray(data) ? data : [];
+  return list.flatMap((incident) => {
+    const title = cleanupTitle(incident?.external_desc ?? incident?.most_recent_update?.text ?? "");
+    const id = String(incident?.id ?? "").trim();
+    if (!title || !id) return [];
+    return [{
+      key: id,
+      title,
+      url: `https://status.cloud.google.com/incidents/${encodeURIComponent(id)}`,
+      publishedAt: isoDate(incident?.created ?? incident?.begin),
+      status: incident?.end ? "resolved" : "ongoing",
+      severity: severityFrom(title),
+      kind: "incident",
+    }];
+  });
+}
+
 export function mapEntries(source, payload) {
   if (source.kind === "apple-json") return mapAppleEvents(payload);
+  if (source.kind === "google-incidents") return mapGoogleIncidents(payload);
   if (source.kind === "cisa-kev") return mapKevEntries(payload, source.since);
   if (source.kind === "github-releases") return mapGithubReleases(payload, source);
   const entries = Array.isArray(payload) ? payload : parseFeed(payload);
@@ -413,7 +432,7 @@ function parsePayload(source, text) {
     const end = text.lastIndexOf("}");
     return JSON.parse(text.slice(start, end + 1));
   }
-  if (source.kind === "cisa-kev" || source.kind === "github-releases") return JSON.parse(text);
+  if (source.kind === "cisa-kev" || source.kind === "github-releases" || source.kind === "google-incidents") return JSON.parse(text);
   return text;
 }
 

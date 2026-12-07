@@ -1,6 +1,21 @@
 import feed from "@/data/radar/feed.json";
 
-export type RadarCategory = "cloud" | "network" | "os" | "browser" | "printer" | "security";
+export type RadarCategory =
+  | "ai"
+  | "cloud"
+  | "network"
+  | "os"
+  | "browser"
+  | "mobile"
+  | "printer"
+  | "appliance"
+  | "automotive"
+  | "industrial"
+  | "aviation"
+  | "marine"
+  | "outdoor"
+  | "game"
+  | "security";
 export type RadarStatus = "ongoing" | "scheduled" | "resolved" | "notice";
 
 export type RadarItem = {
@@ -21,8 +36,26 @@ export type RadarItem = {
   updatedAt: string;
 };
 
-// Order is display order: live faults first, advisories last.
-export const radarCategories: RadarCategory[] = ["cloud", "network", "os", "browser", "printer", "security"];
+// Order is display order: live faults first, advisories last. Every category has at
+// least one official feed in data/radar/sources.json; a category with no current
+// entry simply does not render.
+export const radarCategories: RadarCategory[] = [
+  "ai",
+  "cloud",
+  "network",
+  "os",
+  "browser",
+  "mobile",
+  "printer",
+  "appliance",
+  "automotive",
+  "industrial",
+  "aviation",
+  "marine",
+  "outdoor",
+  "game",
+  "security",
+];
 
 type RadarFeed = { generatedAt: string; items: RadarItem[] };
 

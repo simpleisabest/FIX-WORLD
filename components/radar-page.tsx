@@ -1,40 +1,14 @@
 import Link from "next/link";
 import type { Locale } from "@/lib/i18n";
 import type { Messages } from "@/lib/messages";
-import { radarDate, radarGeneratedAt, radarGroups, radarStatusKey, type RadarItem } from "@/lib/radar";
+import { radarCategories, radarDate, radarGeneratedAt, radarItems } from "@/lib/radar";
 import { ContentFooter, ContentHeader } from "./content-shell";
-
-function RadarCard({ item, t }: { item: RadarItem; t: Messages }) {
-  const status = radarStatusKey(item.status);
-  return (
-    <li>
-      <article className="fix-card radar-card">
-        <p className="fix-card__brand">
-          {item.publisher}
-          {item.region ? <span> · {item.region}</span> : null}
-        </p>
-        <h3 className="fix-card__title" lang={item.lang}>
-          {item.title}
-        </h3>
-        <p className="fix-card__meta">
-          {status ? <span className={`fix-chip radar-chip radar-chip--${status}`}>{t.radar.status[status]}</span> : null}
-          <time className="fix-chip" dateTime={item.publishedAt} dir="ltr">
-            {radarDate(item.publishedAt)}
-          </time>
-          {item.identifier ? <span className="fix-chip">{item.identifier}</span> : null}
-        </p>
-        <p className="fix-card__symptom">
-          <a className="radar-link" href={item.url} rel="noopener noreferrer" target="_blank">
-            {t.radar.source} ↗
-          </a>
-        </p>
-      </article>
-    </li>
-  );
-}
+import { RadarExplorer } from "./radar-explorer";
 
 export function RadarPage({ locale, t }: { locale: Locale; t: Messages }) {
-  const groups = radarGroups();
+  const items = radarItems();
+  const categoryNames = radarCategories.map((id) => ({ id, name: t.radar.categories[id] }));
+
   return (
     <div className="site-shell">
       <ContentHeader locale={locale} t={t} />
@@ -58,17 +32,8 @@ export function RadarPage({ locale, t }: { locale: Locale; t: Messages }) {
 
         <section className="section section--tight">
           <div className="container">
-            {groups.length === 0 ? <p className="fixes-hero__notice">{t.radar.empty}</p> : null}
-            {groups.map((group) => (
-              <section className="radar-group" key={group.category}>
-                <h2 className="radar-group__title">{t.radar.categories[group.category]}</h2>
-                <ul className="fix-list">
-                  {group.items.map((item) => (
-                    <RadarCard item={item} key={item.id} t={t} />
-                  ))}
-                </ul>
-              </section>
-            ))}
+            {items.length === 0 ? <p className="fixes-hero__notice">{t.radar.empty}</p> : null}
+            <RadarExplorer items={items} labels={t.radar} categories={categoryNames} />
             <p className="radar-guides">
               <Link className="topic-chip" href={`/${locale}/fixes`}>
                 {t.radar.guide}

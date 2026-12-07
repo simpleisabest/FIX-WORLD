@@ -6,6 +6,7 @@ import { AdsenseScript } from "@/components/adsense-script";
 import { adsenseAccountMeta } from "@/lib/ad-config";
 import { JsonLd } from "@/components/json-ld";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
+import { ServiceWorkerRegistration } from "@/components/service-worker";
 import operatorData from "@/lib/operator.json";
 import "../globals.css";
 
@@ -38,6 +39,7 @@ export default async function LocaleLayout({ children, params }: Readonly<{ chil
         {children}
         <AdsenseScript />
         <PixelTracker />
+        <ServiceWorkerRegistration />
       </body>
     </html>
   );

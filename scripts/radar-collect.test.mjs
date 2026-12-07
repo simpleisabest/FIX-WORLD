@@ -7,6 +7,7 @@ import {
   mapAppleEvents,
   mapAwsEntry,
   mapGithubReleases,
+  mapGoogleIncidents,
   mapKevEntries,
   mapStatusLabel,
   mapStatuspageEntry,
@@ -160,4 +161,35 @@ test("old entries fall out of the retention window", () => {
 test("urls are normalised for dedupe without losing the path", () => {
   assert.equal(normalizeUrl("https://Example.com/Path/?q=1#x"), "https://example.com/Path");
   assert.equal(normalizeUrl("not a url"), "");
+});
+
+test("google cloud incidents JSON becomes dated, linked incidents", () => {
+  const items = mapGoogleIncidents([
+    { id: "Xs2XTHzAVC9YnafnPyzj", created: "2026-10-20T08:35:37+00:00", end: "2026-10-20T12:08:00+00:00", external_desc: "Multiple services were experiencing issues in the europe-west2 region." },
+    { id: "live-1", created: "2026-12-07T01:00:00+00:00", end: null, external_desc: "Elevated error rates in asia-northeast3" },
+    { id: "", created: "2026-12-07T01:00:00+00:00", external_desc: "no id is dropped" },
+  ]);
+  assert.equal(items.length, 2);
+  assert.equal(items[0].status, "resolved");
+  assert.equal(items[1].status, "ongoing");
+  assert.equal(items[1].url, "https://status.cloud.google.com/incidents/live-1");
+  assert.equal(items[1].publishedAt, "2026-12-07T01:00:00.000Z");
+});
+
+test("the radar allowlist covers every machine and software category with a unique id and feed", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const config = JSON.parse(await readFile(new URL("../data/radar/sources.json", import.meta.url), "utf8"));
+  const required = ["ai", "cloud", "network", "os", "browser", "mobile", "printer", "appliance", "automotive", "industrial", "aviation", "marine", "outdoor", "game", "security"];
+  const categories = new Set(config.sources.map((source) => source.category));
+  for (const category of required) assert.ok(categories.has(category), `category ${category} has at least one official source`);
+  assert.equal(new Set(config.sources.map((source) => source.id)).size, config.sources.length, "source ids are unique");
+  for (const source of config.sources) {
+    assert.match(source.url, /^https:\/\//, `${source.id}: https only`);
+    assert.match(source.robots, /^https:\/\//, `${source.id}: robots url`);
+    assert.ok(source.termsNote, `${source.id}: has a terms note`);
+    assert.ok(source.robotsChecked, `${source.id}: robots checked date`);
+    assert.equal(source.enabled, true, `${source.id}: enabled`);
+  }
+  assert.ok(config.sources.length >= 45, "the allowlist widened well beyond printers");
+  assert.ok(config.policy.maxRequestsPerRun >= config.sources.length, "the request budget fits one pass over the allowlist");
 });

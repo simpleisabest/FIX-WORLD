@@ -459,5 +459,58 @@
       "ar",
       "ru"
     ]
+  },
+  {
+    "key": "family.names.8",
+    "value": "KKOTBARO",
+    "locales": [
+      "en",
+      "ko",
+      "ja",
+      "es",
+      "pt",
+      "de",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "hi",
+      "id",
+      "it",
+      "vi",
+      "ar",
+      "ru"
+    ]
+  },
+  {
+    "key": "radar.categories.browser",
+    "value": "Navegadores",
+    "locales": [
+      "es",
+      "pt"
+    ]
+  },
+  {
+    "key": "radar.searchCount",
+    "value": "{count} registros",
+    "locales": [
+      "es",
+      "pt"
+    ]
+  },
+  {
+    "key": "radar.categories.browser",
+    "value": "Browser",
+    "locales": [
+      "de",
+      "it"
+    ]
+  },
+  {
+    "key": "radar.categories.security",
+    "value": "安全公告",
+    "locales": [
+      "zh-CN",
+      "zh-TW"
+    ]
   }
 ]

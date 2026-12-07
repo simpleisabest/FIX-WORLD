@@ -164,7 +164,7 @@
     },
     "radar": {
       "title": "Live service radar",
-      "intro": "Every few hours we check official status pages, release channels and security catalogs for faults, patches and known exploits that affect printers, computers, phones, browsers and the services they depend on.",
+      "intro": "Every few hours we check official status pages, release channels and security catalogues for faults, patches and recalls across machines and software: factory equipment, heavy machinery, home appliances, cars, ships, aircraft, outdoor gear, computers, phones, browsers and the services they depend on.",
       "notice": "Every entry links to the publisher's own page. We store only the headline, state, time and link, never the article text.",
       "updated": "Feed updated",
       "source": "Official page",
@@ -176,13 +176,27 @@
         "resolved": "Resolved"
       },
       "categories": {
+        "ai": "AI and models",
         "cloud": "Cloud and platforms",
         "network": "Network and delivery",
         "os": "Operating systems",
         "browser": "Browsers",
+        "mobile": "Phones and tablets",
         "printer": "Printers and printing",
+        "appliance": "Home appliances and smart home",
+        "automotive": "Cars and mobility",
+        "industrial": "Factory machines and equipment",
+        "aviation": "Aircraft and drones",
+        "marine": "Ships and marine",
+        "outdoor": "Outdoor and off-grid devices",
+        "game": "Games and consoles",
         "security": "Security advisories"
-      }
+      },
+      "searchLabel": "Search the radar",
+      "searchPlaceholder": "Model, error code or keyword",
+      "searchEmpty": "No entry matches that search.",
+      "searchCount": "{count} entries",
+      "allCategories": "All machines and software"
     },
     "partners": {
       "eyebrow": "PAID SERVICES FROM THE SAME TEAM",
@@ -413,7 +427,7 @@
     },
     "radar": {
       "title": "실시간 서비스 레이더",
-      "intro": "몇 시간마다 공식 상태 페이지와 릴리스 채널, 보안 공지를 확인해 프린터, 컴퓨터, 휴대폰, 브라우저와 그 기반 서비스에 영향을 주는 장애, 패치, 알려진 취약점을 모읍니다.",
+      "intro": "몇 시간마다 공식 상태 페이지와 릴리스 채널, 보안 공지를 확인해 공장 기계·중장비·가전·자동차·선박·항공기·아웃도어 장비부터 컴퓨터·휴대폰·브라우저와 그 기반 서비스까지, 기계와 소프트웨어의 장애·패치·리콜을 모읍니다.",
       "notice": "각 항목은 게시한 기관의 원문 페이지로 연결됩니다. 제목, 상태, 시각, 링크만 저장하고 기사 본문은 저장하지 않습니다.",
       "updated": "피드 갱신",
       "source": "공식 페이지",
@@ -425,13 +439,27 @@
         "resolved": "복구됨"
       },
       "categories": {
+        "ai": "AI·모델",
         "cloud": "클라우드·플랫폼",
         "network": "네트워크·전송",
         "os": "운영체제",
         "browser": "브라우저",
+        "mobile": "휴대폰·태블릿",
         "printer": "프린터·인쇄",
+        "appliance": "가전·스마트홈",
+        "automotive": "자동차·모빌리티",
+        "industrial": "공장 기계·중장비",
+        "aviation": "항공기·드론",
+        "marine": "선박·해양",
+        "outdoor": "아웃도어·오프그리드 기기",
+        "game": "게임·콘솔",
         "security": "보안 공지"
-      }
+      },
+      "searchLabel": "레이더 검색",
+      "searchPlaceholder": "모델명, 오류 코드, 키워드",
+      "searchEmpty": "조건에 맞는 항목이 없습니다.",
+      "searchCount": "{count}건",
+      "allCategories": "전체 기계·소프트웨어"
     },
     "partners": {
       "eyebrow": "같은 팀이 운영하는 유료 서비스",
@@ -662,7 +690,7 @@
     },
     "radar": {
       "title": "サービス障害レーダー",
-      "intro": "数時間ごとに公式のステータスページ、リリース情報、セキュリティ告知を確認し、プリンター、パソコン、スマートフォン、ブラウザーとその基盤サービスに影響する障害、修正、既知の脆弱性をまとめます。",
+      "intro": "数時間ごとに公式のステータスページ、リリースチャンネル、セキュリティ情報を確認し、工場機械・重機・家電・自動車・船舶・航空機・アウトドア機器から、パソコン・スマートフォン・ブラウザとその基盤サービスまで、機械とソフトウェアの障害・修正・リコールを集めます。",
       "notice": "各項目は発表元の公式ページにリンクしています。見出し、状態、時刻、リンクのみを保存し、記事本文は保存しません。",
       "updated": "フィード更新",
       "source": "公式ページ",
@@ -674,13 +702,27 @@
         "resolved": "解決済み"
       },
       "categories": {
-        "cloud": "クラウドと基盤",
-        "network": "ネットワークと配信",
+        "ai": "AI・モデル",
+        "cloud": "クラウド・プラットフォーム",
+        "network": "ネットワーク・配信",
         "os": "オペレーティングシステム",
-        "browser": "ブラウザー",
-        "printer": "プリンターと印刷",
+        "browser": "ブラウザ",
+        "mobile": "スマートフォン・タブレット",
+        "printer": "プリンター・印刷",
+        "appliance": "家電・スマートホーム",
+        "automotive": "自動車・モビリティ",
+        "industrial": "工場機械・重機",
+        "aviation": "航空機・ドローン",
+        "marine": "船舶・海洋",
+        "outdoor": "アウトドア・オフグリッド機器",
+        "game": "ゲーム・コンソール",
         "security": "セキュリティ情報"
-      }
+      },
+      "searchLabel": "レーダー検索",
+      "searchPlaceholder": "型番・エラーコード・キーワード",
+      "searchEmpty": "該当する項目はありません。",
+      "searchCount": "{count}件",
+      "allCategories": "すべての機械・ソフトウェア"
     },
     "partners": {
       "eyebrow": "同じチームが運営する有料サービス",
@@ -911,7 +953,7 @@
     },
     "radar": {
       "title": "Radar de servicios en vivo",
-      "intro": "Cada pocas horas revisamos páginas de estado oficiales, canales de versiones y catálogos de seguridad para reunir fallos, parches y vulnerabilidades conocidas que afectan a impresoras, ordenadores, teléfonos, navegadores y los servicios de los que dependen.",
+      "intro": "Cada pocas horas revisamos páginas de estado, canales de versiones y catálogos de seguridad oficiales para reunir fallos, parches y retiradas de máquinas y software: maquinaria industrial, equipos pesados, electrodomésticos, automóviles, buques, aeronaves, equipos de exterior, ordenadores, móviles, navegadores y los servicios de los que dependen.",
       "notice": "Cada entrada enlaza a la página del propio editor. Solo guardamos el titular, el estado, la hora y el enlace, nunca el texto del artículo.",
       "updated": "Boletín actualizado",
       "source": "Página oficial",
@@ -923,13 +965,27 @@
         "resolved": "Resuelto"
       },
       "categories": {
+        "ai": "IA y modelos",
         "cloud": "Nube y plataformas",
         "network": "Red y entrega",
         "os": "Sistemas operativos",
         "browser": "Navegadores",
+        "mobile": "Móviles y tabletas",
         "printer": "Impresoras e impresión",
+        "appliance": "Electrodomésticos y hogar conectado",
+        "automotive": "Automóviles y movilidad",
+        "industrial": "Maquinaria industrial y equipos pesados",
+        "aviation": "Aeronaves y drones",
+        "marine": "Buques y náutica",
+        "outdoor": "Equipos de exterior y fuera de red",
+        "game": "Juegos y consolas",
         "security": "Avisos de seguridad"
-      }
+      },
+      "searchLabel": "Buscar en el radar",
+      "searchPlaceholder": "Modelo, código de error o palabra clave",
+      "searchEmpty": "Ningún registro coincide con la búsqueda.",
+      "searchCount": "{count} registros",
+      "allCategories": "Todas las máquinas y el software"
     },
     "partners": {
       "eyebrow": "SERVICIOS DE PAGO DEL MISMO EQUIPO",
@@ -1160,7 +1216,7 @@
     },
     "radar": {
       "title": "Radar de serviços ao vivo",
-      "intro": "A cada poucas horas verificamos páginas de status oficiais, canais de lançamento e catálogos de segurança para reunir falhas, correções e vulnerabilidades conhecidas que afetam impressoras, computadores, celulares, navegadores e os serviços dos quais dependem.",
+      "intro": "A cada poucas horas verificamos páginas de status, canais de versão e catálogos de segurança oficiais para reunir falhas, correções e recalls de máquinas e software: máquinas industriais, equipamentos pesados, eletrodomésticos, automóveis, navios, aeronaves, equipamentos externos, computadores, celulares, navegadores e os serviços dos quais dependem.",
       "notice": "Cada item leva à página do próprio publicador. Guardamos apenas o título, o estado, o horário e o link, nunca o texto da matéria.",
       "updated": "Feed atualizado",
       "source": "Página oficial do editor",
@@ -1172,13 +1228,27 @@
         "resolved": "Resolvido"
       },
       "categories": {
+        "ai": "IA e modelos",
         "cloud": "Nuvem e plataformas",
         "network": "Rede e entrega",
         "os": "Sistemas operacionais",
-        "browser": "Navegadores web",
+        "browser": "Navegadores",
+        "mobile": "Celulares e tablets",
         "printer": "Impressoras e impressão",
+        "appliance": "Eletrodomésticos e casa conectada",
+        "automotive": "Automóveis e mobilidade",
+        "industrial": "Máquinas industriais e equipamentos pesados",
+        "aviation": "Aeronaves e drones",
+        "marine": "Navios e náutica",
+        "outdoor": "Equipamentos externos e fora da rede",
+        "game": "Jogos e consoles",
         "security": "Avisos de segurança"
-      }
+      },
+      "searchLabel": "Buscar no radar",
+      "searchPlaceholder": "Modelo, código de erro ou palavra-chave",
+      "searchEmpty": "Nenhum registro corresponde à busca.",
+      "searchCount": "{count} registros",
+      "allCategories": "Todas as máquinas e softwares"
     },
     "partners": {
       "eyebrow": "SERVIÇOS PAGOS DA MESMA EQUIPE",
@@ -1409,7 +1479,7 @@
     },
     "radar": {
       "title": "Live-Radar für Dienste",
-      "intro": "Alle paar Stunden prüfen wir offizielle Statusseiten, Release-Kanäle und Sicherheitskataloge auf Störungen, Patches und bekannte Schwachstellen, die Drucker, Computer, Telefone, Browser und die dahinterliegenden Dienste betreffen.",
+      "intro": "Alle paar Stunden prüfen wir offizielle Statusseiten, Release-Kanäle und Sicherheitskataloge auf Störungen, Patches und Rückrufe bei Maschinen und Software: Industriemaschinen, Schwermaschinen, Haushaltsgeräte, Fahrzeuge, Schiffe, Flugzeuge, Outdoor-Geräte, Computer, Smartphones, Browser und die Dienste, von denen sie abhängen.",
       "notice": "Jeder Eintrag verweist auf die Seite des Herausgebers. Gespeichert werden nur Überschrift, Zustand, Zeit und Link, niemals der Artikeltext.",
       "updated": "Feed aktualisiert",
       "source": "Offizielle Seite",
@@ -1421,13 +1491,27 @@
         "resolved": "Behoben"
       },
       "categories": {
+        "ai": "KI und Modelle",
         "cloud": "Cloud und Plattformen",
-        "network": "Netz und Auslieferung",
+        "network": "Netzwerk und Auslieferung",
         "os": "Betriebssysteme",
-        "browser": "Webbrowser",
+        "browser": "Browser",
+        "mobile": "Smartphones und Tablets",
         "printer": "Drucker und Drucken",
+        "appliance": "Haushaltsgeräte und Smart Home",
+        "automotive": "Fahrzeuge und Mobilität",
+        "industrial": "Industriemaschinen und Schwermaschinen",
+        "aviation": "Flugzeuge und Drohnen",
+        "marine": "Schiffe und Seefahrt",
+        "outdoor": "Outdoor- und Inselgeräte",
+        "game": "Spiele und Konsolen",
         "security": "Sicherheitshinweise"
-      }
+      },
+      "searchLabel": "Radar durchsuchen",
+      "searchPlaceholder": "Modell, Fehlercode oder Stichwort",
+      "searchEmpty": "Kein Eintrag passt zur Suche.",
+      "searchCount": "{count} Einträge",
+      "allCategories": "Alle Maschinen und Software"
     },
     "partners": {
       "eyebrow": "KOSTENPFLICHTIGE DIENSTE AUS DEM GLEICHEN TEAM",
@@ -1658,7 +1742,7 @@
     },
     "radar": {
       "title": "Radar des services en direct",
-      "intro": "Toutes les quelques heures, nous consultons les pages d'état officielles, les canaux de version et les catalogues de sécurité pour réunir pannes, correctifs et vulnérabilités connues touchant les imprimantes, les ordinateurs, les téléphones, les navigateurs et les services dont ils dépendent.",
+      "intro": "Toutes les quelques heures, nous consultons les pages d'état, les canaux de publication et les catalogues de sécurité officiels pour réunir pannes, correctifs et rappels de machines et de logiciels : machines industrielles, engins lourds, électroménager, automobiles, navires, aéronefs, équipements d'extérieur, ordinateurs, téléphones, navigateurs et les services dont ils dépendent.",
       "notice": "Chaque entrée renvoie à la page de l'éditeur. Nous ne conservons que le titre, l'état, l'heure et le lien, jamais le texte de l'article.",
       "updated": "Fil mis à jour",
       "source": "Page officielle",
@@ -1670,13 +1754,27 @@
         "resolved": "Résolu"
       },
       "categories": {
+        "ai": "IA et modèles",
         "cloud": "Cloud et plateformes",
         "network": "Réseau et diffusion",
         "os": "Systèmes d'exploitation",
         "browser": "Navigateurs",
+        "mobile": "Téléphones et tablettes",
         "printer": "Imprimantes et impression",
+        "appliance": "Électroménager et maison connectée",
+        "automotive": "Automobiles et mobilité",
+        "industrial": "Machines industrielles et engins lourds",
+        "aviation": "Aéronefs et drones",
+        "marine": "Navires et maritime",
+        "outdoor": "Équipements d'extérieur et hors réseau",
+        "game": "Jeux et consoles",
         "security": "Avis de sécurité"
-      }
+      },
+      "searchLabel": "Rechercher dans le radar",
+      "searchPlaceholder": "Modèle, code d'erreur ou mot-clé",
+      "searchEmpty": "Aucune entrée ne correspond à la recherche.",
+      "searchCount": "{count} entrées",
+      "allCategories": "Toutes les machines et logiciels"
     },
     "partners": {
       "eyebrow": "SERVICES PAYANTS DE LA MÊME ÉQUIPE",
@@ -1907,7 +2005,7 @@
     },
     "radar": {
       "title": "实时服务雷达",
-      "intro": "每隔几小时，我们会检查官方状态页、发布渠道和安全公告，汇集影响打印机、电脑、手机、浏览器及其依赖服务的故障、补丁和已知漏洞。",
+      "intro": "每隔几小时，我们检查官方状态页、发布渠道和安全公告，收集工厂机械、重型设备、家电、汽车、船舶、飞机、户外装备以及电脑、手机、浏览器及其依赖服务的故障、补丁和召回信息。",
       "notice": "每条记录都链接到发布者自己的页面。我们只保存标题、状态、时间和链接，不保存文章正文。",
       "updated": "信息源已更新",
       "source": "官方页面",
@@ -1919,13 +2017,27 @@
         "resolved": "已恢复"
       },
       "categories": {
+        "ai": "AI 与模型",
         "cloud": "云与平台",
         "network": "网络与分发",
         "os": "操作系统",
         "browser": "浏览器",
+        "mobile": "手机与平板",
         "printer": "打印机与打印",
+        "appliance": "家电与智能家居",
+        "automotive": "汽车与出行",
+        "industrial": "工厂机械与重型设备",
+        "aviation": "飞机与无人机",
+        "marine": "船舶与海洋",
+        "outdoor": "户外与离网设备",
+        "game": "游戏与主机",
         "security": "安全公告"
-      }
+      },
+      "searchLabel": "搜索雷达",
+      "searchPlaceholder": "型号、错误代码或关键词",
+      "searchEmpty": "没有符合条件的条目。",
+      "searchCount": "{count} 条",
+      "allCategories": "全部机械与软件"
     },
     "partners": {
       "eyebrow": "同一团队运营的付费服务",
@@ -2156,7 +2268,7 @@
     },
     "radar": {
       "title": "即時服務雷達",
-      "intro": "每隔幾小時，我們會檢查官方狀態頁、發行管道與安全公告，彙整影響印表機、電腦、手機、瀏覽器及其依賴服務的故障、修補程式與已知漏洞。",
+      "intro": "每隔幾小時，我們檢查官方狀態頁、發布管道與安全公告，收集工廠機械、重型設備、家電、汽車、船舶、飛機、戶外裝備以及電腦、手機、瀏覽器及其依賴服務的故障、修補與召回資訊。",
       "notice": "每筆紀錄都連到發布者自己的頁面。我們只保存標題、狀態、時間與連結，不保存文章正文。",
       "updated": "來源已更新",
       "source": "官方頁面",
@@ -2168,13 +2280,27 @@
         "resolved": "已恢復"
       },
       "categories": {
+        "ai": "AI 與模型",
         "cloud": "雲端與平台",
         "network": "網路與傳遞",
         "os": "作業系統",
         "browser": "瀏覽器",
+        "mobile": "手機與平板",
         "printer": "印表機與列印",
-        "security": "安全性公告"
-      }
+        "appliance": "家電與智慧家庭",
+        "automotive": "汽車與移動",
+        "industrial": "工廠機械與重型設備",
+        "aviation": "飛機與無人機",
+        "marine": "船舶與海洋",
+        "outdoor": "戶外與離網裝置",
+        "game": "遊戲與主機",
+        "security": "安全公告"
+      },
+      "searchLabel": "搜尋雷達",
+      "searchPlaceholder": "型號、錯誤代碼或關鍵字",
+      "searchEmpty": "沒有符合條件的項目。",
+      "searchCount": "{count} 筆",
+      "allCategories": "全部機械與軟體"
     },
     "partners": {
       "eyebrow": "同一團隊經營的付費服務",
@@ -2405,7 +2531,7 @@
     },
     "radar": {
       "title": "सेवा स्थिति रडार",
-      "intro": "हर कुछ घंटों में हम आधिकारिक स्टेटस पेज, रिलीज़ चैनल और सुरक्षा सूची देखकर प्रिंटर, कंप्यूटर, फ़ोन, ब्राउज़र और उन पर निर्भर सेवाओं को प्रभावित करने वाली खराबी, पैच और ज्ञात कमज़ोरियाँ इकट्ठा करते हैं।",
+      "intro": "हर कुछ घंटों में हम आधिकारिक स्टेटस पेज, रिलीज़ चैनल और सुरक्षा सूची देखकर मशीनों और सॉफ़्टवेयर की खराबी, पैच और रिकॉल जुटाते हैं: फ़ैक्टरी मशीनें, भारी उपकरण, घरेलू उपकरण, कार, जहाज़, विमान, आउटडोर उपकरण, कंप्यूटर, फ़ोन, ब्राउज़र और वे सेवाएँ जिन पर ये निर्भर हैं.",
       "notice": "हर प्रविष्टि प्रकाशक के अपने पेज से जुड़ी है। हम केवल शीर्षक, स्थिति, समय और लिंक रखते हैं, लेख का पाठ कभी नहीं।",
       "updated": "फ़ीड अपडेट हुआ",
       "source": "आधिकारिक पेज",
@@ -2417,13 +2543,27 @@
         "resolved": "हल हो गया"
       },
       "categories": {
+        "ai": "एआई और मॉडल",
         "cloud": "क्लाउड और प्लेटफ़ॉर्म",
         "network": "नेटवर्क और डिलीवरी",
         "os": "ऑपरेटिंग सिस्टम",
         "browser": "ब्राउज़र",
+        "mobile": "फ़ोन और टैबलेट",
         "printer": "प्रिंटर और प्रिंटिंग",
-        "security": "सुरक्षा चेतावनियाँ"
-      }
+        "appliance": "घरेलू उपकरण और स्मार्ट होम",
+        "automotive": "कार और मोबिलिटी",
+        "industrial": "फ़ैक्टरी मशीनें और भारी उपकरण",
+        "aviation": "विमान और ड्रोन",
+        "marine": "जहाज़ और समुद्री उपकरण",
+        "outdoor": "आउटडोर और ऑफ़-ग्रिड उपकरण",
+        "game": "गेम और कंसोल",
+        "security": "सुरक्षा सूचनाएँ"
+      },
+      "searchLabel": "रेडार खोजें",
+      "searchPlaceholder": "मॉडल, त्रुटि कोड या कीवर्ड",
+      "searchEmpty": "इस खोज से कोई प्रविष्टि मेल नहीं खाती।",
+      "searchCount": "{count} प्रविष्टियाँ",
+      "allCategories": "सभी मशीनें और सॉफ़्टवेयर"
     },
     "partners": {
       "eyebrow": "उसी टीम की सशुल्क सेवाएँ",
@@ -2654,7 +2794,7 @@
     },
     "radar": {
       "title": "Radar layanan langsung",
-      "intro": "Setiap beberapa jam kami memeriksa halaman status resmi, kanal rilis, dan katalog keamanan untuk mengumpulkan gangguan, tambalan, dan kerentanan yang diketahui memengaruhi printer, komputer, ponsel, peramban, serta layanan yang menopangnya.",
+      "intro": "Setiap beberapa jam kami memeriksa halaman status, kanal rilis, dan katalog keamanan resmi untuk mengumpulkan gangguan, patch, dan penarikan pada mesin dan perangkat lunak: mesin pabrik, alat berat, peralatan rumah, mobil, kapal, pesawat, perangkat luar ruang, komputer, ponsel, peramban, dan layanan yang menjadi tumpuannya.",
       "notice": "Setiap entri menautkan ke halaman penerbit sendiri. Kami hanya menyimpan judul, status, waktu, dan tautan, bukan teks artikel.",
       "updated": "Umpan diperbarui",
       "source": "Halaman resmi",
@@ -2666,13 +2806,27 @@
         "resolved": "Selesai"
       },
       "categories": {
-        "cloud": "Awan dan platform",
+        "ai": "AI dan model",
+        "cloud": "Cloud dan platform",
         "network": "Jaringan dan pengiriman",
         "os": "Sistem operasi",
         "browser": "Peramban",
+        "mobile": "Ponsel dan tablet",
         "printer": "Printer dan pencetakan",
+        "appliance": "Peralatan rumah dan rumah pintar",
+        "automotive": "Mobil dan mobilitas",
+        "industrial": "Mesin pabrik dan alat berat",
+        "aviation": "Pesawat dan drone",
+        "marine": "Kapal dan kelautan",
+        "outdoor": "Perangkat luar ruang dan off-grid",
+        "game": "Game dan konsol",
         "security": "Pemberitahuan keamanan"
-      }
+      },
+      "searchLabel": "Cari di radar",
+      "searchPlaceholder": "Model, kode kesalahan, atau kata kunci",
+      "searchEmpty": "Tidak ada entri yang cocok dengan pencarian.",
+      "searchCount": "{count} entri",
+      "allCategories": "Semua mesin dan perangkat lunak"
     },
     "partners": {
       "eyebrow": "LAYANAN BERBAYAR DARI TIM YANG SAMA",
@@ -2903,7 +3057,7 @@
     },
     "radar": {
       "title": "Radar dei servizi in tempo reale",
-      "intro": "Ogni poche ore controlliamo le pagine di stato ufficiali, i canali di rilascio e i cataloghi di sicurezza per raccogliere guasti, correzioni e vulnerabilità note che riguardano stampanti, computer, telefoni, browser e i servizi da cui dipendono.",
+      "intro": "Ogni poche ore controlliamo pagine di stato, canali di rilascio e cataloghi di sicurezza ufficiali per raccogliere guasti, patch e richiami di macchine e software: macchine industriali, mezzi pesanti, elettrodomestici, auto, navi, aeromobili, dispositivi per esterni, computer, telefoni, browser e i servizi da cui dipendono.",
       "notice": "Ogni voce rimanda alla pagina dell'editore. Conserviamo solo titolo, stato, orario e collegamento, mai il testo dell'articolo.",
       "updated": "Feed aggiornato",
       "source": "Pagina ufficiale",
@@ -2915,13 +3069,27 @@
         "resolved": "Risolto"
       },
       "categories": {
+        "ai": "IA e modelli",
         "cloud": "Cloud e piattaforme",
         "network": "Rete e distribuzione",
         "os": "Sistemi operativi",
-        "browser": "Browser web",
+        "browser": "Browser",
+        "mobile": "Telefoni e tablet",
         "printer": "Stampanti e stampa",
+        "appliance": "Elettrodomestici e casa connessa",
+        "automotive": "Auto e mobilità",
+        "industrial": "Macchine industriali e mezzi pesanti",
+        "aviation": "Aeromobili e droni",
+        "marine": "Navi e nautica",
+        "outdoor": "Dispositivi per esterni e off-grid",
+        "game": "Giochi e console",
         "security": "Avvisi di sicurezza"
-      }
+      },
+      "searchLabel": "Cerca nel radar",
+      "searchPlaceholder": "Modello, codice di errore o parola chiave",
+      "searchEmpty": "Nessuna voce corrisponde alla ricerca.",
+      "searchCount": "{count} voci",
+      "allCategories": "Tutte le macchine e i software"
     },
     "partners": {
       "eyebrow": "SERVIZI A PAGAMENTO DELLO STESSO TEAM",
@@ -3152,7 +3320,7 @@
     },
     "radar": {
       "title": "Ra-đa dịch vụ trực tiếp",
-      "intro": "Cứ vài giờ, chúng tôi kiểm tra các trang trạng thái chính thức, kênh phát hành và danh mục bảo mật để tập hợp sự cố, bản vá và lỗ hổng đã biết ảnh hưởng đến máy in, máy tính, điện thoại, trình duyệt và các dịch vụ mà chúng phụ thuộc.",
+      "intro": "Cứ vài giờ, chúng tôi kiểm tra trang trạng thái, kênh phát hành và danh mục bảo mật chính thức để tập hợp sự cố, bản vá và đợt thu hồi của máy móc và phần mềm: máy móc nhà máy, thiết bị hạng nặng, thiết bị gia dụng, ô tô, tàu, máy bay, thiết bị ngoài trời, máy tính, điện thoại, trình duyệt và các dịch vụ phụ thuộc.",
       "notice": "Mỗi mục liên kết tới trang của chính nhà phát hành. Chúng tôi chỉ lưu tiêu đề, trạng thái, thời điểm và liên kết, không lưu nội dung bài viết.",
       "updated": "Nguồn tin đã cập nhật",
       "source": "Trang chính thức",
@@ -3164,13 +3332,27 @@
         "resolved": "Đã khắc phục"
       },
       "categories": {
+        "ai": "AI và mô hình",
         "cloud": "Đám mây và nền tảng",
         "network": "Mạng và phân phối",
         "os": "Hệ điều hành",
         "browser": "Trình duyệt",
+        "mobile": "Điện thoại và máy tính bảng",
         "printer": "Máy in và in ấn",
-        "security": "Khuyến cáo bảo mật"
-      }
+        "appliance": "Thiết bị gia dụng và nhà thông minh",
+        "automotive": "Ô tô và di chuyển",
+        "industrial": "Máy móc nhà máy và thiết bị hạng nặng",
+        "aviation": "Máy bay và drone",
+        "marine": "Tàu và hàng hải",
+        "outdoor": "Thiết bị ngoài trời và ngoài lưới",
+        "game": "Trò chơi và máy chơi game",
+        "security": "Thông báo bảo mật"
+      },
+      "searchLabel": "Tìm trong radar",
+      "searchPlaceholder": "Model, mã lỗi hoặc từ khóa",
+      "searchEmpty": "Không có mục nào khớp với tìm kiếm.",
+      "searchCount": "{count} mục",
+      "allCategories": "Tất cả máy móc và phần mềm"
     },
     "partners": {
       "eyebrow": "DỊCH VỤ TRẢ PHÍ CỦA CÙNG ĐỘI NGŨ",
@@ -3401,7 +3583,7 @@
     },
     "radar": {
       "title": "رادار الخدمات المباشر",
-      "intro": "كل بضع ساعات نراجع صفحات الحالة الرسمية وقنوات الإصدار وفهارس الأمان لجمع الأعطال والتحديثات والثغرات المعروفة التي تؤثر في الطابعات والحواسيب والهواتف والمتصفحات والخدمات التي تعتمد عليها.",
+      "intro": "كل بضع ساعات نتحقق من صفحات الحالة وقنوات الإصدار وكتالوجات الأمان الرسمية لنجمع الأعطال والتحديثات والاستدعاءات في الآلات والبرمجيات: الآلات الصناعية والمعدات الثقيلة والأجهزة المنزلية والسيارات والسفن والطائرات وأجهزة التنزه والحواسيب والهواتف والمتصفحات والخدمات التي تعتمد عليها.",
       "notice": "كل بند يرتبط بصفحة الناشر نفسه. نحفظ العنوان والحالة والوقت والرابط فقط، ولا نحفظ نص المقال.",
       "updated": "تم تحديث التغذية",
       "source": "الصفحة الرسمية",
@@ -3413,13 +3595,27 @@
         "resolved": "تم الحل"
       },
       "categories": {
+        "ai": "الذكاء الاصطناعي والنماذج",
         "cloud": "السحابة والمنصات",
         "network": "الشبكة والتوصيل",
         "os": "أنظمة التشغيل",
         "browser": "المتصفحات",
+        "mobile": "الهواتف والأجهزة اللوحية",
         "printer": "الطابعات والطباعة",
+        "appliance": "الأجهزة المنزلية والمنزل الذكي",
+        "automotive": "السيارات والتنقل",
+        "industrial": "الآلات الصناعية والمعدات الثقيلة",
+        "aviation": "الطائرات والطائرات المسيّرة",
+        "marine": "السفن والبحرية",
+        "outdoor": "أجهزة التنزه والعمل خارج الشبكة",
+        "game": "الألعاب وأجهزة اللعب",
         "security": "تنبيهات الأمان"
-      }
+      },
+      "searchLabel": "البحث في الرادار",
+      "searchPlaceholder": "الطراز أو رمز الخطأ أو الكلمة المفتاحية",
+      "searchEmpty": "لا يوجد سجل يطابق البحث.",
+      "searchCount": "{count} سجلًا",
+      "allCategories": "كل الآلات والبرمجيات"
     },
     "partners": {
       "eyebrow": "خدمات مدفوعة من الفريق نفسه",
@@ -3650,7 +3846,7 @@
     },
     "radar": {
       "title": "Радар сервисов в реальном времени",
-      "intro": "Каждые несколько часов мы проверяем официальные страницы состояния, каналы выпуска и каталоги безопасности, собирая сбои, исправления и известные уязвимости, затрагивающие принтеры, компьютеры, телефоны, браузеры и сервисы, от которых они зависят.",
+      "intro": "Каждые несколько часов мы проверяем официальные страницы статуса, каналы релизов и каталоги уязвимостей, чтобы собрать сбои, патчи и отзывы техники и программ: промышленные машины, тяжёлая техника, бытовая техника, автомобили, суда, самолёты, устройства для улицы, компьютеры, телефоны, браузеры и сервисы, от которых они зависят.",
       "notice": "Каждая запись ведёт на страницу самого издателя. Мы храним только заголовок, состояние, время и ссылку и никогда не сохраняем текст статьи.",
       "updated": "Лента обновлена",
       "source": "Официальная страница",
@@ -3662,13 +3858,27 @@
         "resolved": "Устранено"
       },
       "categories": {
-        "cloud": "Облако и платформы",
+        "ai": "ИИ и модели",
+        "cloud": "Облака и платформы",
         "network": "Сеть и доставка",
         "os": "Операционные системы",
         "browser": "Браузеры",
+        "mobile": "Телефоны и планшеты",
         "printer": "Принтеры и печать",
-        "security": "Уведомления безопасности"
-      }
+        "appliance": "Бытовая техника и умный дом",
+        "automotive": "Автомобили и мобильность",
+        "industrial": "Промышленные машины и тяжёлая техника",
+        "aviation": "Самолёты и дроны",
+        "marine": "Суда и морская техника",
+        "outdoor": "Устройства для улицы и автономной работы",
+        "game": "Игры и консоли",
+        "security": "Уведомления о безопасности"
+      },
+      "searchLabel": "Поиск по радару",
+      "searchPlaceholder": "Модель, код ошибки или ключевое слово",
+      "searchEmpty": "Ни одна запись не соответствует запросу.",
+      "searchCount": "{count} записей",
+      "allCategories": "Все машины и программы"
     },
     "partners": {
       "eyebrow": "ПЛАТНЫЕ СЕРВИСЫ ТОЙ ЖЕ КОМАНДЫ",
