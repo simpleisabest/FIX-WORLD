@@ -31,7 +31,8 @@ const brand = objectConstant('lib/brand-config.ts', 'brandConfig');
 export const contactEmail = brand.properties.find(property => property.name.text === 'contactEmail').initializer.text;
 // The 70-language list comes from the shared engine itself (Node 24 strips the types),
 // so a hand-edited copy cannot drift from packages/global-i18n-70.
-export const catalogue = LOCALES.map(({ code, nativeName, englishName, dir }) => ({ code, nativeName, englishName, direction: dir }));
+// 국기·나라 이름도 같은 레지스트리에서 온 참조 데이터다(화면 문구가 아니라 데이터).
+export const catalogue = LOCALES.map(({ code, nativeName, englishName, dir, countryName, flag }) => ({ code, nativeName, englishName, direction: dir, countryName, flag }));
 export const approvedShared = JSON.parse(readFileSync('scripts/i18n-shared-values.json', 'utf8'));
 export const normalize = value => value.replace(/\s+/gu, ' ').trim();
 export const developerTerminology = /\b(?:frontend|front[- ]end|backend|back[- ]end|MVP|preview|production|placeholder|mock|translation provider|evidence pipeline)\b|미리보기|프런트엔드|프론트엔드|백엔드|플레이스홀더|프로덕션|プレビュー|フロントエンド|バックエンド|vista previa|prévia|Vorschau|aperçu|预览|預覽|前端|后端|後端|पूर्वावलोकन|फ्रंटएंड|pratinjau|anteprima|bản xem trước|معاينة|الواجهة الأمامية|предпросмотр|предварительный просмотр|фронтенд|бэкенд/iu;

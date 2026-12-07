@@ -101,6 +101,10 @@ export function renderedFindings(locale, snapshot) {
     if (item.code && catalogue.some(language => language.code === text)) continue;
     const native = catalogue.find(language => language.code === item.lang && language.nativeName === text);
     if (native && (item.option || item.requested || (item.summary && item.lang === locale))) continue;
+    // 70개 언어 선택기의 나라 이름·국기는 레지스트리의 참조 데이터다(번역할 UI 문구가 아니다).
+    // 같은 표에서 오므로 로케일이 달라도 값이 같고, 여기서 허용하지 않으면 모든 로케일이 실패한다.
+    if (catalogue.some(language => normalize(language.countryName ?? '') === text)) continue;
+    if (catalogue.some(language => normalize(language.flag ?? '') === text)) continue;
     if (item.selectorAria && item.attribute === 'aria-label' && text === `${t.language}: ${localeInfo[locale].name}`) text = t.language;
     if (item.requested && item.lang && text === item.lang && /^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$/.test(text)) continue;
     if (isIdentifier(text)) continue;
