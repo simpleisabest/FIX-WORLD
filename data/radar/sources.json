@@ -5,8 +5,8 @@
   "policy": {
     "maxRequestsPerRun": 96,
     "maxItemsPerSource": 12,
-    "maxItemsPerSourceInFeed": 8,
-    "maxItems": 144,
+    "maxItemsPerSourceInFeed": 6,
+    "maxItems": 260,
     "retentionDays": 180,
     "requestDelayMs": 700,
     "retries": 2,
