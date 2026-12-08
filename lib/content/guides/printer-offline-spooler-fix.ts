@@ -402,7 +402,7 @@ export const printerOfflineSpoolerFix: BlogPost = {
       href: "https://www.bizaito.com/store?utm_source=fixworld&utm_medium=referral&utm_campaign=blog-2026-12-09",
       cta: "상품과 가격 보기 →",
       screenshot: {
-        src: "/blog/bizaito-store-products.png",
+        src: "/blog/bizaito-store-products.webp",
         alt: "비자이토 스토어 자동화·마케팅 화면에 진열된 니오라 쇼핑몰과 프랜차이즈 그룹 패키지 카드",
       },
       logo: { src: "/blog/bizaito-mark.png", alt: "비자이토 로고" },
@@ -415,7 +415,7 @@ export const printerOfflineSpoolerFix: BlogPost = {
       href: "https://play.bizaito.com/?utm_source=fixworld&utm_medium=referral&utm_campaign=blog-2026-12-09",
       cta: "바로 플레이하기 →",
       screenshot: {
-        src: "/blog/challenzia-calc-screen.png",
+        src: "/blog/challenzia-calc-screen.webp",
         alt: "챌린지아 계산력 게임의 실제 플레이 화면 — 9+2 문제와 네 개의 보기",
       },
       logo: { src: "/blog/challenzia-mark.png", alt: "챌린지아 로고" },
