@@ -7,6 +7,17 @@ import { batch2Posts } from "./blog-batch2.ts";
 // ordered steps, a rollback and when to stop and ask the manufacturer. Nothing
 // here replaces a manufacturer's own instructions for a specific model.
 
+export type BlogImage = {
+  src: string;
+  alt: string;
+  /** Shown under the picture. */
+  caption?: string;
+  /** Photographer, platform and licence, when the picture is not ours. */
+  credit?: string;
+  width?: number;
+  height?: number;
+};
+
 export type BlogBlock =
   | { type: "p"; text: string }
   | { type: "h3"; text: string }
@@ -15,7 +26,11 @@ export type BlogBlock =
   | { type: "note"; title: string; text: string }
   | { type: "warning"; text: string }
   | { type: "table"; caption: string; head: string[]; rows: string[][] }
-  | { type: "checklist"; title: string; items: string[] };
+  | { type: "checklist"; title: string; items: string[] }
+  /** A body picture or diagram. Every visible word lives in the data. */
+  | { type: "figure"; image: BlogImage }
+  /** Internal links to this site's other guides and pages. */
+  | { type: "links"; title: string; items: { href: string; label: string; note?: string }[] };
 
 export type BlogSection = { id: string; heading: string; blocks: BlogBlock[] };
 
@@ -51,6 +66,27 @@ export type BlogPost = {
    * satisfied and the card can be changed without touching the layout.
    */
   recommend?: { heading: string; name: string; tagline: string; body: string; href: string; cta: string };
+  /**
+   * Recommendation cards with a real screenshot of the service and its own
+   * transparent logo. Newer guides use these instead of the text-only card.
+   */
+  recommends?: BlogRecommendCard[];
+  /** Heading above the recommendation cards. Required when `recommends` is set. */
+  recommendsHeading?: string;
+};
+
+export type BlogRecommendCard = {
+  name: string;
+  tagline: string;
+  body: string;
+  /** Short facts shown as chips under the body (price, scope, delivery). */
+  points?: string[];
+  href: string;
+  cta: string;
+  /** A screen of the actual service, captured from the live site. */
+  screenshot: BlogImage;
+  /** The service's own logo, transparent PNG. */
+  logo: BlogImage;
 };
 
 /** Chrome labels live here so no page file hard-codes visible text. */

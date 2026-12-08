@@ -25,6 +25,27 @@ for (const post of blogPosts) {
   assert.ok(post.hashtags.length >= 5 && post.hashtags.length <= 8, `${post.slug}: hashtags`);
   const blocks = post.sections.flatMap((section) => section.blocks);
   assert.ok(blocks.some((block) => block.type === "table"), `${post.slug}: table`);
+  for (const block of blocks) {
+    if (block.type === "figure") {
+      assert.ok(existsSync(`public${block.image.src}`), `${post.slug}: figure file ${block.image.src}`);
+      assert.ok(block.image.alt.length > 10, `${post.slug}: figure alt`);
+    }
+    if (block.type === "links") {
+      assert.ok(block.items.length >= 1, `${post.slug}: links block`);
+      for (const item of block.items) assert.ok(item.href.startsWith("/"), `${post.slug}: internal link ${item.href}`);
+    }
+  }
+  if (post.recommends) {
+    assert.ok(post.recommendsHeading, `${post.slug}: recommends heading`);
+    assert.ok(post.recommends.length >= 1, `${post.slug}: recommends empty`);
+    for (const card of post.recommends) {
+      // A card needs the service's real screen and its own logo, not a text box.
+      assert.ok(existsSync(`public${card.screenshot.src}`), `${post.slug}: card screenshot ${card.screenshot.src}`);
+      assert.ok(existsSync(`public${card.logo.src}`), `${post.slug}: card logo ${card.logo.src}`);
+      assert.ok(card.logo.src.endsWith(".png"), `${post.slug}: card logo must be png`);
+    }
+    assert.ok(!JSON.stringify(post.recommends).toLowerCase().includes("ohmyrental"), `${post.slug}: ohmyrental excluded`);
+  }
   const article = JSON.stringify(post);
   for (const banned of ["무조건", "100% 보장", "최저가", "영구 보장"]) assert.ok(!article.includes(banned), `${post.slug}: ${banned}`);
 }
@@ -77,6 +98,13 @@ for (const post of blogPosts) {
   for (const section of post.sections) assert.ok(anchors.includes(section.id), `${post.slug}: TOC ${section.id}`);
   assert.ok(page.includes(blogChrome.disclosure), `${post.slug}: disclosure`);
   assert.ok(page.includes(post.image.src), `${post.slug}: hero image`);
+  for (const block of post.sections.flatMap((section) => section.blocks)) {
+    if (block.type === "figure") assert.ok(page.includes(block.image.src), `${post.slug}: figure ${block.image.src}`);
+  }
+  for (const card of post.recommends ?? []) {
+    assert.ok(page.includes(card.screenshot.src), `${post.slug}: card screenshot rendered`);
+    assert.ok(page.includes(card.logo.src), `${post.slug}: card logo rendered`);
+  }
   for (const tag of post.hashtags) assert.ok(page.includes(tag), `${post.slug}: hashtag ${tag}`);
   assert.ok(page.includes("<table"), `${post.slug}: table markup`);
   assert.ok(page.includes("/en/fixes"), `${post.slug}: link back to fixes`);
