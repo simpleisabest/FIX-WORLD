@@ -9,6 +9,7 @@ import { scanPdfKoreanOcr } from "./guides/scan-pdf-korean-ocr.ts";
 import { windowsPrintSpoolerStuck } from "./guides/windows-print-spooler-stuck.ts";
 import { wifiConnectedNoInternet } from "./guides/wifi-connected-no-internet.ts";
 import { bluetoothEarbudsOneSideSilent } from "./guides/bluetooth-earbuds-one-side-silent.ts";
+import { printerOfflineSpoolerFix } from "./guides/printer-offline-spooler-fix.ts";
 
 export const batch2Posts: BlogPost[] = [
   ...batch2aPosts,
@@ -17,5 +18,6 @@ export const batch2Posts: BlogPost[] = [
   scanPdfKoreanOcr,
   routerChangePrinterOffline,
   wifiConnectedNoInternet,
-  bluetoothEarbudsOneSideSilent
+  bluetoothEarbudsOneSideSilent,
+  printerOfflineSpoolerFix
 ];

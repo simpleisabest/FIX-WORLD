@@ -53,6 +53,8 @@ function readableDate(date: string) {
 function blockKey(block: BlogBlock) {
   if (block.type === "table") return `table:${block.caption}`;
   if (block.type === "checklist") return `checklist:${block.title}`;
+  if (block.type === "figure") return `figure:${block.image.src}`;
+  if (block.type === "links") return `links:${block.title}`;
   return `${block.type}:${"text" in block ? block.text.slice(0, 32) : block.items[0].slice(0, 32)}`;
 }
 
@@ -117,6 +119,39 @@ function Block({ block }: { block: BlogBlock }) {
               ))}
             </tbody>
           </table>
+        </div>
+      );
+    case "figure":
+      return (
+        <figure className="blog-figure">
+          <img
+            src={block.image.src}
+            alt={block.image.alt}
+            width={block.image.width}
+            height={block.image.height}
+            loading="lazy"
+            decoding="async"
+          />
+          {block.image.caption || block.image.credit ? (
+            <figcaption>
+              {block.image.caption}
+              {block.image.credit ? <span className="blog-figure__credit">{block.image.credit}</span> : null}
+            </figcaption>
+          ) : null}
+        </figure>
+      );
+    case "links":
+      return (
+        <div className="blog-links">
+          <strong>{block.title}</strong>
+          <ul>
+            {block.items.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href}>{item.label}</Link>
+                {item.note ? <span className="blog-links__note">{item.note}</span> : null}
+              </li>
+            ))}
+          </ul>
         </div>
       );
     case "checklist":
@@ -259,6 +294,46 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <a href={post.recommend.href} target="_blank" rel="noopener noreferrer">
                   {post.recommend.name} — {post.recommend.tagline} {post.recommend.cta}
                 </a>
+              </div>
+            </section>
+          ) : null}
+
+          {post.recommends?.length ? (
+            <section className="blog-recommend" aria-labelledby="blog-recommend-title">
+              <h2 id="blog-recommend-title">{post.recommendsHeading}</h2>
+              <div className="blog-recommend__grid">
+                {post.recommends.map((card) => (
+                  <article key={card.name} className="blog-recommend-card">
+                    <figure className="blog-recommend-card__shot">
+                      <img src={card.screenshot.src} alt={card.screenshot.alt} loading="lazy" decoding="async" />
+                    </figure>
+                    <div className="blog-recommend-card__head">
+                      <img
+                        className="blog-recommend-card__logo"
+                        src={card.logo.src}
+                        alt={card.logo.alt}
+                        width={44}
+                        height={44}
+                        loading="lazy"
+                      />
+                      <div>
+                        <strong>{card.name}</strong>
+                        <span>{card.tagline}</span>
+                      </div>
+                    </div>
+                    <p>{card.body}</p>
+                    {card.points?.length ? (
+                      <ul className="blog-recommend-card__points">
+                        {card.points.map((point) => (
+                          <li key={point}>{point}</li>
+                        ))}
+                      </ul>
+                    ) : null}
+                    <a className="blog-recommend-card__cta" href={card.href} target="_blank" rel="noopener noreferrer">
+                      {card.cta}
+                    </a>
+                  </article>
+                ))}
               </div>
             </section>
           ) : null}

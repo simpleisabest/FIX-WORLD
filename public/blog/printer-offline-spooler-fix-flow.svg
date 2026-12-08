@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="프린터 오프라인 판별 흐름도">
+  <title>프린터가 오프라인일 때 판별 흐름</title>
+  <desc>상태 페이지 인쇄, 프린터 IP 접속, 대기열과 스풀러, 포트 종류, 방화벽, 드라이버 순서로 확인하는 흐름도</desc>
+  <rect width="1200" height="720" fill="#f6f9fd"/>
+  <text x="60" y="62" font-family="'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="26" font-weight="800" fill="#12264a">오프라인 표시, 이 순서로 가르면 됩니다</text>
+  <text x="60" y="94" font-family="'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" fill="#5a6b80">왼쪽은 확인 항목, 오른쪽은 그 단계에서 원인이 정해질 때의 결론입니다.</text>
+
+  <g font-family="'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+    <!-- step 1 -->
+    <rect x="60" y="126" width="700" height="76" rx="16" fill="#ffffff" stroke="#d5e2f2" stroke-width="2"/>
+    <circle cx="100" cy="164" r="20" fill="#12264a"/>
+    <text x="100" y="171" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="136" y="158" font-size="19" font-weight="700" fill="#12264a">프린터 상태 페이지 인쇄</text>
+    <text x="136" y="184" font-size="15" fill="#5a6b80">프린터 버튼만으로 되는지 확인 — PC를 거치지 않는 시험</text>
+    <text x="790" y="158" font-size="15" font-weight="700" fill="#b4531a">안 나오면 프린터 자체</text>
+    <text x="790" y="182" font-size="14" fill="#5a6b80">토너·용지·제조사 안내로</text>
+
+    <!-- step 2 -->
+    <rect x="60" y="222" width="700" height="76" rx="16" fill="#ffffff" stroke="#d5e2f2" stroke-width="2"/>
+    <circle cx="100" cy="260" r="20" fill="#12264a"/>
+    <text x="100" y="267" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="136" y="254" font-size="19" font-weight="700" fill="#12264a">프린터 IP로 브라우저 접속</text>
+    <text x="136" y="280" font-size="15" fill="#5a6b80">같은 와이파이·같은 랜에서 http://프린터IP 가 열리는지</text>
+    <text x="790" y="254" font-size="15" font-weight="700" fill="#b4531a">안 열리면 네트워크</text>
+    <text x="790" y="278" font-size="14" fill="#5a6b80">공유기 대역·격리 먼저</text>
+
+    <!-- step 3 -->
+    <rect x="60" y="318" width="700" height="76" rx="16" fill="#ffffff" stroke="#d5e2f2" stroke-width="2"/>
+    <circle cx="100" cy="356" r="20" fill="#12264a"/>
+    <text x="100" y="363" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="136" y="350" font-size="19" font-weight="700" fill="#12264a">인쇄 대기열 비우고 스풀러 재시작</text>
+    <text x="136" y="376" font-size="15" fill="#5a6b80">실패한 작업이 남아 있으면 새 작업도 같은 곳에서 멈춥니다</text>
+    <text x="790" y="350" font-size="15" font-weight="700" fill="#1f6b3d">여기서 풀리면 대기열 문제</text>
+    <text x="790" y="374" font-size="14" fill="#5a6b80">반복되면 드라이버 교체</text>
+
+    <!-- step 4 -->
+    <rect x="60" y="414" width="700" height="76" rx="16" fill="#fff7e8" stroke="#f0c078" stroke-width="2"/>
+    <circle cx="100" cy="452" r="20" fill="#b4531a"/>
+    <text x="100" y="459" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="136" y="446" font-size="19" font-weight="700" fill="#7a3c0e">포트 종류 확인 — WSD ↔ TCP/IP</text>
+    <text x="136" y="472" font-size="15" fill="#8a5524">자동 검색(WSD)이 실패하면 9100 포트로 직접 지정합니다</text>
+    <text x="790" y="446" font-size="15" font-weight="700" fill="#b4531a">여기서 풀리면 포트 문제</text>
+    <text x="790" y="470" font-size="14" fill="#5a6b80">사무실·매장은 고정 권장</text>
+
+    <!-- step 5 -->
+    <rect x="60" y="510" width="700" height="76" rx="16" fill="#ffffff" stroke="#d5e2f2" stroke-width="2"/>
+    <circle cx="100" cy="548" r="20" fill="#12264a"/>
+    <text x="100" y="555" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">5</text>
+    <text x="136" y="542" font-size="19" font-weight="700" fill="#12264a">방화벽·보안 프로그램·격리 예외</text>
+    <text x="136" y="568" font-size="15" fill="#5a6b80">프린터 IP와 9100 포트를 한 번만 허용해 시험</text>
+    <text x="790" y="542" font-size="15" font-weight="700" fill="#b4531a">막혀 있으면 방화벽</text>
+    <text x="790" y="566" font-size="14" fill="#5a6b80">규칙은 최소 범위로</text>
+
+    <!-- step 6 -->
+    <rect x="60" y="606" width="700" height="76" rx="16" fill="#ffffff" stroke="#d5e2f2" stroke-width="2"/>
+    <circle cx="100" cy="644" r="20" fill="#5a6b80"/>
+    <text x="100" y="651" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">6</text>
+    <text x="136" y="638" font-size="19" font-weight="700" fill="#12264a">드라이버 제거 후 모델 전용으로 재설치</text>
+    <text x="136" y="664" font-size="15" fill="#5a6b80">마지막 수단 — 설치 전 모델명과 드라이버 버전을 적어 둡니다</text>
+    <text x="790" y="638" font-size="15" font-weight="700" fill="#5a6b80">여기까지 왔으면</text>
+    <text x="790" y="662" font-size="14" fill="#5a6b80">인쇄 서버·정책 확인</text>
+  </g>
+  <text x="60" y="706" font-family="'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#8a9ab0">FIX WORLD · 위에서 아래로 한 단계씩, 결과에 따라 다음 항목이 달라집니다.</text>
+</svg>
