@@ -1,8 +1,9 @@
 name: Frontend I18N QA
+# 수동 실행 전용 (2026-12-09): GitHub Actions 무료 한도(2,000분) 보호를 위해
+# push / pull_request 자동 트리거를 제거했습니다. 검사 항목과 단언은 그대로이며,
+# Actions 탭에서 "Run workflow" 로 실행하거나 아래 명령으로 실행합니다.
+#   gh workflow run frontend-i18n-qa.yml -R simpleisabest/FIX-WORLD
 on:
-  push:
-    branches: [main]
-  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
