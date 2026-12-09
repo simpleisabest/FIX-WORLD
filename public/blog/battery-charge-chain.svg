@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="battery-charge-chain">
+<defs>
+<linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a2a"/><stop offset="1" stop-color="#2d4a6b"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fd7ff"/><stop offset="1" stop-color="#ffd166"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#d)"/>
+<rect x="40" y="40" width="1120" height="595" rx="28" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+<rect x="90" y="200" width="225" height="210" rx="24" fill="#000" fill-opacity="0.28" transform="translate(6 10)"/>
+<rect x="90" y="200" width="225" height="210" rx="24" fill="#ffffff" fill-opacity="0.1" stroke="#7fd7ff" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="202" cy="262" r="26" fill="url(#a)"/>
+<text x="202" y="272" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f1a2a">1</text>
+<text x="202" y="328" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">ADAPTER</text>
+<text x="202" y="368" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">WATTAGE</text>
+<path d="M323 305.0 L347 305.0" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M337 293.0 L349 305.0 L337 317.0" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="355" y="200" width="225" height="210" rx="24" fill="#000" fill-opacity="0.28" transform="translate(6 10)"/>
+<rect x="355" y="200" width="225" height="210" rx="24" fill="#ffffff" fill-opacity="0.1" stroke="#7fd7ff" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="468" cy="262" r="26" fill="url(#a)"/>
+<text x="468" y="272" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f1a2a">2</text>
+<text x="468" y="328" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">PORT</text>
+<text x="468" y="368" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">DEBRIS</text>
+<path d="M588 305.0 L612 305.0" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M602 293.0 L614 305.0 L602 317.0" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="620" y="200" width="225" height="210" rx="24" fill="#000" fill-opacity="0.28" transform="translate(6 10)"/>
+<rect x="620" y="200" width="225" height="210" rx="24" fill="#ffffff" fill-opacity="0.1" stroke="#7fd7ff" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="732" cy="262" r="26" fill="url(#a)"/>
+<text x="732" y="272" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f1a2a">3</text>
+<text x="732" y="328" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">BATTERY</text>
+<text x="732" y="368" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">REPORT</text>
+<path d="M853 305.0 L877 305.0" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M867 293.0 L879 305.0 L867 317.0" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="885" y="200" width="225" height="210" rx="24" fill="#000" fill-opacity="0.28" transform="translate(6 10)"/>
+<rect x="885" y="200" width="225" height="210" rx="24" fill="#ffffff" fill-opacity="0.1" stroke="#7fd7ff" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="998" cy="262" r="26" fill="url(#a)"/>
+<text x="998" y="272" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f1a2a">4</text>
+<text x="998" y="328" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">RESET</text>
+<text x="998" y="368" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">FIRMWARE</text>
+<text x="60" y="110" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="6" fill="#7fd7ff" fill-opacity="0.9">FIX WORLD · CHARGE CHAIN</text>
+</svg>
