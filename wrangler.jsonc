@@ -10,5 +10,7 @@
   },
   "observability": {
     "enabled": true
-  }
+  },
+  // Workers Builds의 PR 미리보기(`npx wrangler preview`)가 이 블록을 요구한다.
+  "previews": {}
 }
