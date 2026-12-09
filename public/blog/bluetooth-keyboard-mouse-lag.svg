@@ -66,7 +66,7 @@
 <ellipse cx="948" cy="1267.0" rx="63.0" ry="16.8" fill="#000" fill-opacity="0.28"/><circle cx="930" cy="1210" r="60" fill="url(#sph_7fd7ff)"/>
 <path d="M0 1500 L1080 1330 L1080 1390 L0 1560 Z" fill="#7fd7ff" fill-opacity="0.14"/>
 <path d="M0 420 L1080 300 L1080 316 L0 436 Z" fill="#ffd166" fill-opacity="0.18"/>
-<g transform="translate(540 700) rotate(-6)">
+<g transform="translate(540 660) rotate(-6)">
 <rect x="-360" y="-360" width="720" height="720" rx="64" fill="#000" fill-opacity="0.35" filter="url(#soft)" transform="translate(24 46)"/>
 <rect x="-360" y="-360" width="720" height="720" rx="64" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
 <rect x="-360" y="-360" width="720" height="26" rx="13" fill="url(#bar)" fill-opacity="0.9"/>
@@ -75,9 +75,9 @@
 <path d="M-110 10 A 110 110 0 0 1 110 10" fill="none" stroke="#7fd7ff" stroke-width="34" stroke-linecap="round" stroke-opacity="0.75"/>
 <ellipse cx="18" cy="119.9" rx="44.1" ry="11.760000000000002" fill="#000" fill-opacity="0.28"/><circle cx="0" cy="80" r="42" fill="url(#sph_ffd166)"/>
 </g>
-<text x="540" y="1090" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" letter-spacing="10" fill="#7fd7ff" fill-opacity="0.95">FIX WORLD · GUIDE</text>
-<text x="540" y="1170" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="150" font-weight="800" letter-spacing="2" fill="#ffffff">BLUETOOTH</text>
-<text x="540" y="1235" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="38" fill="#ffffff" fill-opacity="0.72">lag &amp; drop</text>
+<text x="540" y="1075" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" letter-spacing="10" fill="#7fd7ff" fill-opacity="0.95">FIX WORLD · GUIDE</text>
+<text x="540" y="1160" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="2" fill="#ffffff">BLUETOOTH</text>
+<text x="540" y="1225" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="38" fill="#ffffff" fill-opacity="0.72">lag &amp; drop</text>
 <text x="64" y="110" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" letter-spacing="8" fill="#ffffff" fill-opacity="0.72">FIX WORLD</text>
 <text x="1016" y="110" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="2" fill="#ffd166">01</text>
 <rect x="64" y="1760" width="200" height="12" rx="6" fill="url(#bar)"/>
