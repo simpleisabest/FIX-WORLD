@@ -154,7 +154,7 @@ export const batch3Posts: BlogPost[] = [
               { href: "/blog/wifi-connected-no-internet", label: "와이파이는 잡히는데 인터넷이 안 될 때", note: "공유기·DNS·게이트웨이 순서" },
               { href: "/blog/wifi-printer-keeps-disconnecting", label: "무선 프린터가 자꾸 오프라인으로 바뀔 때", note: "절전과 IP 예약" }
             ]
-          }
+          },
           {
             type: "links",
             title: "같은 운영자의 다른 서비스",
@@ -371,7 +371,7 @@ export const batch3Posts: BlogPost[] = [
               { href: "/blog/windows-update-printer-gone", label: "윈도우 업데이트 후 프린터가 사라졌을 때", note: "드라이버 재설치 순서" },
               { href: "/blog/bluetooth-keyboard-mouse-lag", label: "블루투스 키보드·마우스가 끊길 때", note: "동글 위치와 절전 설정" }
             ]
-          }
+          },
           {
             type: "links",
             title: "같은 운영자의 다른 서비스",
@@ -582,7 +582,7 @@ export const batch3Posts: BlogPost[] = [
               { href: "/blog/wifi-connected-no-internet", label: "와이파이는 잡히는데 인터넷이 안 될 때", note: "IP·DNS·게이트웨이 확인" },
               { href: "/blog/router-change-printer-offline", label: "공유기를 바꾼 뒤 프린터가 오프라인일 때", note: "IP 대역과 포트" }
             ]
-          }
+          },
           {
             type: "links",
             title: "같은 운영자의 다른 서비스",
