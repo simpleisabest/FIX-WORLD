@@ -7,6 +7,8 @@ import { adsenseAccountMeta } from "@/lib/ad-config";
 import { JsonLd } from "@/components/json-ld";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { ServiceWorkerRegistration } from "@/components/service-worker";
+import { TopBanner } from "@/components/top-banner";
+import { bannerLocaleFor } from "@/lib/top-banner-locale";
 import operatorData from "@/lib/operator.json";
 import "../globals.css";
 
@@ -28,6 +30,7 @@ export const metadata: Metadata = {
 export default async function LocaleLayout({ children, params }: Readonly<{ children: React.ReactNode; params: Promise<{ locale: string }> }>) {
   const { locale } = await params;
   if (!isImplementedLocale(locale)) notFound();
+  const bannerLocale = bannerLocaleFor(locale);
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [operatorData.organization, { ...operatorData.website, inLanguage: locale }],
@@ -35,6 +38,7 @@ export default async function LocaleLayout({ children, params }: Readonly<{ chil
   return (
     <html lang={locale} dir={localeInfo[locale].direction} translate="no">
       <body>
+        {bannerLocale ? <TopBanner lang={bannerLocale} /> : null}
         <JsonLd data={structuredData} />
         {children}
         <AdsenseScript />
