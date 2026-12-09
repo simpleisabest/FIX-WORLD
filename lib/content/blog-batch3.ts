@@ -155,6 +155,17 @@ export const batch3Posts: BlogPost[] = [
               { href: "/blog/wifi-printer-keeps-disconnecting", label: "무선 프린터가 자꾸 오프라인으로 바뀔 때", note: "절전과 IP 예약" }
             ]
           }
+          {
+            type: "links",
+            title: "같은 운영자의 다른 서비스",
+            items: [
+              { href: "https://www.bizaito.com", label: "온라인 세일즈맨 365", note: "프랜차이즈·청소·에어컨·전국 지점 전용몰 + 365일 자동 블로그·숏폼" },
+              { href: "https://www.bizaito.com/store", label: "비자이토 스토어", note: "실전 전자책·비즈니스 도구" },
+              { href: "https://neostools.com", label: "NEOS TOOLS", note: "설치 없이 쓰는 문서·이미지 도구" },
+              { href: "https://indexworld.app", label: "INDEX WORLD", note: "지표를 읽는 기초" },
+              { href: "https://play.bizaito.com", label: "챌린지아", note: "가입 없이 하는 두뇌 게임" }
+            ]
+          },
         ]
       }
     ],
@@ -206,7 +217,7 @@ export const batch3Posts: BlogPost[] = [
           "365일 자동 블로그·숏폼 영업 시스템",
           "문의·결제·고객 안내를 한 화면으로 연결"
         ,
-          "문의: simpleisabest@gmail.com"],
+          "문의: asizio@naver.com"],
         href: "https://www.bizaito.com?utm_source=fixworld&utm_medium=referral&utm_campaign=blog-bluetooth",
         cta: "맞춤 제작 안내 보기 →",
         screenshot: { src: "/blog/bizaito-store-products.webp", alt: "비자이토 스토어의 사업자 쇼핑몰과 그룹 패키지 상품 카드가 보이는 실제 화면" },
@@ -361,6 +372,17 @@ export const batch3Posts: BlogPost[] = [
               { href: "/blog/bluetooth-keyboard-mouse-lag", label: "블루투스 키보드·마우스가 끊길 때", note: "동글 위치와 절전 설정" }
             ]
           }
+          {
+            type: "links",
+            title: "같은 운영자의 다른 서비스",
+            items: [
+              { href: "https://www.bizaito.com", label: "온라인 세일즈맨 365", note: "프랜차이즈·청소·에어컨·전국 지점 전용몰 + 365일 자동 블로그·숏폼" },
+              { href: "https://www.bizaito.com/store", label: "비자이토 스토어", note: "실전 전자책·비즈니스 도구" },
+              { href: "https://neostools.com", label: "NEOS TOOLS", note: "설치 없이 쓰는 문서·이미지 도구" },
+              { href: "https://indexworld.app", label: "INDEX WORLD", note: "지표를 읽는 기초" },
+              { href: "https://play.bizaito.com", label: "챌린지아", note: "가입 없이 하는 두뇌 게임" }
+            ]
+          },
         ]
       }
     ],
@@ -401,7 +423,7 @@ export const batch3Posts: BlogPost[] = [
           "365일 자동 블로그·숏폼 영업 시스템",
           "문의·결제·고객 안내를 한 화면으로 연결"
         ,
-          "문의: simpleisabest@gmail.com"],
+          "문의: asizio@naver.com"],
         href: "https://www.bizaito.com?utm_source=fixworld&utm_medium=referral&utm_campaign=blog-battery",
         cta: "맞춤 제작 안내 보기 →",
         screenshot: { src: "/blog/bizaito-store-products.webp", alt: "비자이토 스토어의 사업자 쇼핑몰과 그룹 패키지 상품 카드가 보이는 실제 화면" },
@@ -561,6 +583,17 @@ export const batch3Posts: BlogPost[] = [
               { href: "/blog/router-change-printer-offline", label: "공유기를 바꾼 뒤 프린터가 오프라인일 때", note: "IP 대역과 포트" }
             ]
           }
+          {
+            type: "links",
+            title: "같은 운영자의 다른 서비스",
+            items: [
+              { href: "https://www.bizaito.com", label: "온라인 세일즈맨 365", note: "프랜차이즈·청소·에어컨·전국 지점 전용몰 + 365일 자동 블로그·숏폼" },
+              { href: "https://www.bizaito.com/store", label: "비자이토 스토어", note: "실전 전자책·비즈니스 도구" },
+              { href: "https://neostools.com", label: "NEOS TOOLS", note: "설치 없이 쓰는 문서·이미지 도구" },
+              { href: "https://indexworld.app", label: "INDEX WORLD", note: "지표를 읽는 기초" },
+              { href: "https://play.bizaito.com", label: "챌린지아", note: "가입 없이 하는 두뇌 게임" }
+            ]
+          },
         ]
       }
     ],
@@ -601,7 +634,7 @@ export const batch3Posts: BlogPost[] = [
           "365일 자동 블로그·숏폼 영업 시스템",
           "문의·결제·고객 안내를 한 화면으로 연결"
         ,
-          "문의: simpleisabest@gmail.com"],
+          "문의: asizio@naver.com"],
         href: "https://www.bizaito.com?utm_source=fixworld&utm_medium=referral&utm_campaign=blog-wifi",
         cta: "맞춤 제작 안내 보기 →",
         screenshot: { src: "/blog/bizaito-store-products.webp", alt: "비자이토 스토어의 사업자 쇼핑몰과 그룹 패키지 상품 카드가 보이는 실제 화면" },
