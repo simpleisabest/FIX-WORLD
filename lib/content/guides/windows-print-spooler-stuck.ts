@@ -27,6 +27,17 @@ export const windowsPrintSpoolerStuck: BlogPost = {
       id: "symptom",
       heading: "대기열이 멈춘 상태 구분",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/windows-print-spooler-stuck-photo-1.webp",
+              alt: "인증 실패나 대기열 오류 문구가 뜨면 스풀러를 멈추고 남은 작업을 정리합니다.",
+              caption: "인증 실패나 대기열 오류 문구가 뜨면 스풀러를 멈추고 남은 작업을 정리합니다.",
+              credit: "사진: Markusspiske / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "인쇄를 누르면 작업이 대기열에 들어가고, 스풀러가 이를 프린터로 보냅니다. 프린터가 응답하지 않거나 파일이 손상되면 작업이 ‘인쇄 중’에서 멈춥니다. 뒤에 쌓인 작업도 함께 막히기 때문에, 하나를 취소해도 줄이 풀리지 않습니다."
@@ -70,6 +81,17 @@ export const windowsPrintSpoolerStuck: BlogPost = {
       id: "after",
       heading: "재시작 후에도 남는 문제",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/windows-print-spooler-stuck-photo-2.webp",
+              alt: "대기열이 멈춘 뒤에는 인쇄 작업을 모두 지우고 서비스를 다시 시작하는 순서가 안전합니다.",
+              caption: "대기열이 멈춘 뒤에는 인쇄 작업을 모두 지우고 서비스를 다시 시작하는 순서가 안전합니다.",
+              credit: "사진: Technobulka / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "대기열은 비었는데 인쇄가 안 되면 프린터 포트와 전원을 확인합니다. 프린터가 오프라인이면 대기열이 다시 막힙니다. 프린터를 껐다 켜고, 네트워크 프린터는 IP가 바뀌지 않았는지 봅니다."
@@ -91,6 +113,17 @@ export const windowsPrintSpoolerStuck: BlogPost = {
       id: "repeat",
       heading: "같은 증상이 반복될 때",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/windows-print-spooler-stuck-photo-3.webp",
+              alt: "오류 문구의 코드를 그대로 검색하면 원인이 좁혀지는 경우가 많습니다.",
+              caption: "오류 문구의 코드를 그대로 검색하면 원인이 좁혀지는 경우가 많습니다.",
+              credit: "사진: Markusspiske / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "특정 문서에서만 멈춘다면 그 문서의 글꼴이나 이미지가 원인일 수 있습니다. 다른 문서로 시험해 보고, PDF라면 ‘PDF로 인쇄’ 대신 다른 형식으로 저장해 다시 인쇄하세요. 특정 프로그램에서만 생기면 해당 프로그램의 인쇄 설정을 확인합니다."

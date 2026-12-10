@@ -35,6 +35,17 @@ export const batch2aPosts: BlogPost[] = [
         heading: "업데이트가 프린터에 하는 일",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/windows-update-printer-gone-photo-1.webp",
+              alt: "업데이트 뒤에는 드라이버 서명과 포트가 함께 바뀔 수 있습니다. 장치 목록에서 흔적을 먼저 찾습니다.",
+              caption: "업데이트 뒤에는 드라이버 서명과 포트가 함께 바뀔 수 있습니다. 장치 목록에서 흔적을 먼저 찾습니다.",
+              credit: "사진: Lalorosas / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "윈도우 업데이트는 운영체제만 바꾸지 않습니다. 함께 배포되는 드라이버 목록이 바뀌고, 오래된 프린터 드라이버의 자동 설치를 막는 정책이 켜지기도 합니다. 그래서 어제까지 인쇄되던 프린터가 오늘 목록에서 빠지는 일이 생깁니다."
           },
@@ -76,6 +87,17 @@ export const batch2aPosts: BlogPost[] = [
         id: "reinstall",
         heading: "드라이버를 지우고 다시 넣는 순서",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/windows-update-printer-gone-photo-2.webp",
+              alt: "드라이버를 다시 잡을 때는 제조사 페이지의 모델명과 운영체제 버전을 정확히 맞춥니다.",
+              caption: "드라이버를 다시 잡을 때는 제조사 페이지의 모델명과 운영체제 버전을 정확히 맞춥니다.",
+              credit: "사진: Adam Sondel 381265 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "p",
             text: "재설치가 잘 안 되는 이유는 대부분 이전 드라이버의 찌꺼기입니다. 장치만 지우고 드라이버 패키지는 남기면 윈도우가 같은 드라이버를 다시 물고 옵니다. 아래 순서는 드라이버 패키지까지 정리합니다."
@@ -127,6 +149,17 @@ export const batch2aPosts: BlogPost[] = [
         id: "rollback",
         heading: "그래도 안 되면 업데이트 한 건만 되돌리기",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/windows-update-printer-gone-photo-3.webp",
+              alt: "집에서 쓰는 노트북이라면 업데이트 직후 프린터 목록이 비는 일이 특히 잦습니다.",
+              caption: "집에서 쓰는 노트북이라면 업데이트 직후 프린터 목록이 비는 일이 특히 잦습니다.",
+              credit: "사진: Maumascaro / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "p",
             text: "업데이트 제거는 설정 → Windows 업데이트 → 업데이트 기록 → 업데이트 제거에서 할 수 있습니다. 목록에서 인쇄 문제가 시작된 날짜의 업데이트를 찾아 하나만 제거합니다. 여러 개를 한꺼번에 지우면 원인을 알 수 없게 됩니다."
@@ -208,6 +241,17 @@ export const batch2aPosts: BlogPost[] = [
         heading: "줄의 위치와 색으로 원인을 좁히기",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/scan-vertical-lines-photo-1.webp",
+              alt: "세로 줄은 대개 스캔 유리나 급지 롤러의 먼지에서 시작합니다. 문서를 펼쳐 놓고 원인을 좁힙니다.",
+              caption: "세로 줄은 대개 스캔 유리나 급지 롤러의 먼지에서 시작합니다. 문서를 펼쳐 놓고 원인을 좁힙니다.",
+              credit: "사진: Pavel Danilyuk / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "스캐너는 문서를 한 줄씩 읽어 이미지를 만듭니다. 그래서 센서나 유리에 붙은 먼지는 문서 전체에 같은 세로 줄로 나타납니다. 반대로 줄이 문서마다 위치가 달라지면 먼지보다는 용지 걸림이나 이송 문제일 가능성이 큽니다."
           },
@@ -256,6 +300,17 @@ export const batch2aPosts: BlogPost[] = [
         heading: "ADF 롤러와 분리 패드",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/scan-vertical-lines-photo-2.webp",
+              alt: "스캔 결과와 원본을 나란히 두고 비교하면 줄이 문서 때문인지 기기 때문인지 갈립니다.",
+              caption: "스캔 결과와 원본을 나란히 두고 비교하면 줄이 문서 때문인지 기기 때문인지 갈립니다.",
+              credit: "사진: Vlad Deep 29415806 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "ADF에서만 줄이 생긴다면 롤러에 종이 먼지가 붙었을 가능성이 큽니다. 롤러는 고무 재질이라 알코올을 많이 쓰면 표면이 굳습니다. 마른 천으로 닦고, 제조사가 허용한 세정액이 있으면 소량만 사용하세요."
           },
@@ -290,6 +345,17 @@ export const batch2aPosts: BlogPost[] = [
         id: "when-service",
         heading: "서비스가 필요한 신호",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/scan-vertical-lines-photo-3.webp",
+              alt: "찢어진 종이가 남아 있으면 다음 장부터 줄이 생깁니다. 급지 경로를 한 번 훑어봅니다.",
+              caption: "찢어진 종이가 남아 있으면 다음 장부터 줄이 생깁니다. 급지 경로를 한 번 훑어봅니다.",
+              credit: "사진: Poppythomashill / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "list",
             items: [
@@ -373,6 +439,17 @@ export const batch2aPosts: BlogPost[] = [
         heading: "끊기는 것은 고장이 아니라 절전일 수 있습니다",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/wifi-printer-keeps-disconnecting-photo-1.webp",
+              alt: "무선 프린터는 절전에 들어가면 연결을 놓치는 경우가 있습니다. 절전 설정을 먼저 봅니다.",
+              caption: "무선 프린터는 절전에 들어가면 연결을 놓치는 경우가 있습니다. 절전 설정을 먼저 봅니다.",
+              credit: "사진: Enginakyurt / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "무선 프린터는 사용하지 않을 때 전력을 줄이려고 무선 모듈을 잠시 끕니다. 이때 공유기와의 연결이 정리되고, 다시 인쇄를 보내면 프린터가 깨어나는 동안 PC는 ‘오프라인’으로 표시합니다. 몇 분 뒤 저절로 돌아오기도 하지만, 매번 기다려야 한다면 설정을 바꾸는 편이 낫습니다."
           },
@@ -407,6 +484,17 @@ export const batch2aPosts: BlogPost[] = [
         id: "dhcp",
         heading: "IP를 고정하는 두 가지 방법",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/wifi-printer-keeps-disconnecting-photo-2.webp",
+              alt: "영수증 프린터처럼 작은 기기는 IP가 바뀌면 조용히 끊깁니다. 고정 주소가 답이 됩니다.",
+              caption: "영수증 프린터처럼 작은 기기는 IP가 바뀌면 조용히 끊깁니다. 고정 주소가 답이 됩니다.",
+              credit: "사진: Hook Tell 1947041 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "p",
             text: "프린터 IP를 고정하는 방법은 공유기의 DHCP 예약과 프린터의 수동 IP 설정입니다. 공유기 예약은 프린터 MAC 주소에 항상 같은 주소를 주는 방식이라, 공유기를 바꾸지 않는 한 관리가 쉽습니다. 수동 설정은 공유기 없이도 유지되지만, 주소 충돌을 직접 피해야 합니다."
@@ -534,6 +622,17 @@ export const batch2aPosts: BlogPost[] = [
         heading: "레이저 인쇄를 만드는 네 부품",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/laser-print-smudge-streaks-photo-1.webp",
+              alt: "번짐은 토너가 남은 것인지, 드럼이 긁힌 것인지, 퓨저가 덜 녹인 것인지에 따라 처방이 다릅니다.",
+              caption: "번짐은 토너가 남은 것인지, 드럼이 긁힌 것인지, 퓨저가 덜 녹인 것인지에 따라 처방이 다릅니다.",
+              credit: "사진: Artempodrez / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "레이저 프린터는 드럼 위에 정전기로 글자를 그리고, 토너를 붙인 뒤, 종이로 옮기고, 퓨저에서 열과 압력으로 고정합니다. 이 네 단계 중 어디서 문제가 생겼는지에 따라 증상이 다릅니다."
           },
@@ -574,6 +673,17 @@ export const batch2aPosts: BlogPost[] = [
         heading: "반복되는 세로 줄",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/laser-print-smudge-streaks-photo-2.webp",
+              alt: "같은 문서를 두 번 인쇄해 보면 인쇄할 때마다 생기는 문제인지 아닌지 구분됩니다.",
+              caption: "같은 문서를 두 번 인쇄해 보면 인쇄할 때마다 생기는 문제인지 아닌지 구분됩니다.",
+              credit: "사진: Tima Miroshnichenko / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "세로 줄이 일정한 간격으로 반복되면 드럼 표면의 흠이나 토너 롤러의 오염을 의심합니다. 줄 간격이 드럼 둘레와 비슷하면 드럼, 카트리지 폭과 비슷하면 토너 쪽입니다. 정확한 둘레는 모델 설명서에 나와 있지 않을 수 있으니, 카트리지를 교체해 증상이 바뀌는지로 판단하는 편이 빠릅니다."
           },
@@ -608,6 +718,17 @@ export const batch2aPosts: BlogPost[] = [
         id: "when-service",
         heading: "부품 교체가 필요한 때",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/laser-print-smudge-streaks-photo-3.webp",
+              alt: "글자가 번지고 줄이 겹치면 토너 카트리지를 빼서 상태를 눈으로 확인합니다.",
+              caption: "글자가 번지고 줄이 겹치면 토너 카트리지를 빼서 상태를 눈으로 확인합니다.",
+              credit: "사진:  Rahulshah  / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "list",
             items: [
@@ -691,6 +812,17 @@ export const batch2aPosts: BlogPost[] = [
         heading: "IP가 바뀌면 생기는 일",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/printer-fixed-ip-dhcp-photo-1.webp",
+              alt: "공유기 설정 화면에서 DHCP 예약을 걸면 프린터 주소가 바뀌지 않습니다.",
+              caption: "공유기 설정 화면에서 DHCP 예약을 걸면 프린터 주소가 바뀌지 않습니다.",
+              credit: "사진: Field Engineer 147254 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "PC는 프린터를 이름이 아니라 주소로 기억합니다. 프린터가 새 IP를 받으면 PC의 포트는 없는 주소를 가리키고, 인쇄는 실패하거나 오래 기다린 뒤 오류가 납니다. 프린터 화면에는 정상으로 보이기 때문에 원인을 찾기 어렵습니다."
           },
@@ -726,6 +858,17 @@ export const batch2aPosts: BlogPost[] = [
         id: "dhcp-steps",
         heading: "DHCP 예약으로 고정하는 순서",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/printer-fixed-ip-dhcp-photo-2.webp",
+              alt: "스위치와 케이블이 엉킨 곳에서는 포트 번호를 적어 두는 것만으로 점검이 빨라집니다.",
+              caption: "스위치와 케이블이 엉킨 곳에서는 포트 번호를 적어 두는 것만으로 점검이 빨라집니다.",
+              credit: "사진: Sejio402 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "steps",
             items: [
@@ -769,6 +912,17 @@ export const batch2aPosts: BlogPost[] = [
         id: "verify",
         heading: "설정 후 확인과 되돌리기",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/printer-fixed-ip-dhcp-photo-3.webp",
+              alt: "같은 대역에 여러 기기가 붙어 있으면 충돌이 생깁니다. 주소 목록을 한 번 정리합니다.",
+              caption: "같은 대역에 여러 기기가 붙어 있으면 충돌이 생깁니다. 주소 목록을 한 번 정리합니다.",
+              credit: "사진: Brett Sayles / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "p",
             text: "설정을 바꾼 뒤에는 프린터 전원을 껐다 켜고, PC에서 테스트 페이지를 인쇄합니다. 다른 기기에서도 인쇄해 보세요. 한 기기만 안 된다면 그 기기의 프린터 포트가 예전 주소를 보고 있을 가능성이 큽니다."

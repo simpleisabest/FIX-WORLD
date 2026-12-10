@@ -5,6 +5,7 @@
 .blog-header { border-bottom: 1px solid var(--line); background: rgba(255, 255, 255, 0.97); position: sticky; top: 0; z-index: 20; }
 .blog-header__inner { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 8px; }
 .blog-header .brand { width: min(220px, 52vw); }
+.blog-header__actions { display: flex; align-items: center; gap: 14px; }
 .blog-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.88rem; font-weight: 800; color: #40536c; }
 .blog-nav a:hover { color: var(--blue-700); }
 main { flex: 1; }

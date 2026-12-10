@@ -10,6 +10,8 @@ import { getMessages } from "@/lib/messages";
 import { AdsenseScript } from "@/components/adsense-script";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { adsenseAccountMeta } from "@/lib/ad-config";
+import { ShareButton } from "@/components/share-button";
+import { shareTextFor } from "@/lib/share-copy";
 import { GOOGLE_SITE_VERIFICATION } from "@/lib/brand-metadata";
 
 export const metadata: Metadata = {
@@ -37,13 +39,22 @@ export default function BlogLayout({ children }: Readonly<{ children: React.Reac
               <Link className="brand brand--compact" href={blogChrome.brandHref} aria-label={blogChrome.brandLabel}>
                 <Image src="/brand/fix-world-logo-web.webp" alt={blogChrome.siteName} width={1440} height={480} unoptimized />
               </Link>
-              <nav className="blog-nav" aria-label={blogChrome.navLabel}>
-                {blogChrome.nav.map((item) => (
-                  <Link key={item.href} href={item.href}>
-                    {item.label}
-                  </Link>
-                ))}
-              </nav>
+              <div className="blog-header__actions">
+                <nav className="blog-nav" aria-label={blogChrome.navLabel}>
+                  {blogChrome.nav.map((item) => (
+                    <Link key={item.href} href={item.href}>
+                      {item.label}
+                    </Link>
+                  ))}
+                </nav>
+                <ShareButton
+                  label={getMessages("ko").share.label}
+                  copied={getMessages("ko").share.copied}
+                  failed={getMessages("ko").share.failed}
+                  title={blogChrome.titleDefault}
+                  text={shareTextFor("ko")}
+                />
+              </div>
             </div>
           </header>
           <main id="top" tabIndex={-1}>

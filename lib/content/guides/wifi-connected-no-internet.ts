@@ -28,6 +28,17 @@ export const wifiConnectedNoInternet: BlogPost = {
       id: "what-connected-means",
       heading: "‘연결됨’이 말해 주지 않는 것",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/wifi-connected-no-internet-photo-1.webp",
+              alt: "‘연결됨’은 공유기와 신호가 오갔다는 뜻일 뿐입니다. 카페 와이파이에서도 같은 화면이 뜹니다.",
+              caption: "‘연결됨’은 공유기와 신호가 오갔다는 뜻일 뿐입니다. 카페 와이파이에서도 같은 화면이 뜹니다.",
+              credit: "사진: Stefan Coders 1019774 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "무선 아이콘이 ‘연결됨’으로 바뀌는 것은 기기와 공유기 사이에 신호가 오갔다는 뜻입니다. 공유기에서 인터넷 회선까지 이어졌는지, 주소를 이름으로 바꿔 주는 서버가 응답하는지는 그 아이콘에 담기지 않습니다. 그래서 인터넷이 끊긴 상태에서도 ‘연결됨’은 얼마든지 뜹니다."
@@ -79,6 +90,17 @@ export const wifiConnectedNoInternet: BlogPost = {
       id: "gateway-and-line",
       heading: "게이트웨이나 회선이 문제일 때",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/wifi-connected-no-internet-photo-2.webp",
+              alt: "무선은 연결됐는데 페이지가 안 열리면 숫자 주소와 이름 주소를 나눠서 확인합니다.",
+              caption: "무선은 연결됐는데 페이지가 안 열리면 숫자 주소와 이름 주소를 나눠서 확인합니다.",
+              credit: "사진: Olly / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "게이트웨이 응답이 없으면 공유기와 기기 사이가 끊긴 것입니다. 무선 목록에서 같은 이름의 네트워크가 두 개 보인다면 하나는 예전 공유기, 하나는 새 공유기일 수 있습니다. 비밀번호를 새로 입력해 보고, 공유기 전원을 뽑았다가 30초 뒤 다시 꽂습니다."
@@ -129,6 +151,17 @@ export const wifiConnectedNoInternet: BlogPost = {
       id: "captive-and-proxy",
       heading: "로그인 페이지·프록시·VPN이 끼어들 때",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/wifi-connected-no-internet-photo-3.webp",
+              alt: "노트북에서만 안 되고 휴대폰은 되면 문제는 공유기가 아니라 그 기기 쪽입니다.",
+              caption: "노트북에서만 안 되고 휴대폰은 되면 문제는 공유기가 아니라 그 기기 쪽입니다.",
+              credit: "사진: Cottonbro / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "카페·호텔·기숙사 와이파이는 연결 후 이용 약관 동의 화면을 거쳐야 인터넷이 열립니다. 이 화면이 뜨지 않고 오류만 나오면, 브라우저가 http 주소를 https로 먼저 바꾸면서 안내 페이지를 놓치는 경우가 있습니다. 주소창에 http://를 직접 붙여 보거나, 기기의 ‘로그인’ 알림을 눌러 보세요."
