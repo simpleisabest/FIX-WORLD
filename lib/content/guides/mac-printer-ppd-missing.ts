@@ -27,6 +27,17 @@ export const macPrinterPpdMissing: BlogPost = {
       id: "what-means",
       heading: "‘사용 불가’가 뜻하는 것",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/mac-printer-ppd-missing-photo-1.webp",
+              alt: "맥에 프린터가 추가되지만 ‘사용 불가’로 보이면 대기열을 지우고 다시 잡는 편이 빠릅니다.",
+              caption: "맥에 프린터가 추가되지만 ‘사용 불가’로 보이면 대기열을 지우고 다시 잡는 편이 빠릅니다.",
+              credit: "사진: Tranmautritam / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "맥은 프린터마다 대기열을 만들고 그 안에 연결 방법과 드라이버를 저장합니다. 프린터 주소가 바뀌거나 macOS 업데이트로 드라이버 구성이 달라지면 대기열이 프린터를 찾지 못해 ‘사용 불가’로 표시됩니다. 프린터 자체는 정상일 수 있습니다."
@@ -63,6 +74,17 @@ export const macPrinterPpdMissing: BlogPost = {
       id: "ppd",
       heading: "PPD가 필요한 모델이라면",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/mac-printer-ppd-missing-photo-2.webp",
+              alt: "애플 기기는 같은 네트워크에서 Bonjour로 프린터를 찾습니다. 검색이 안 되면 대역부터 봅니다.",
+              caption: "애플 기기는 같은 네트워크에서 Bonjour로 프린터를 찾습니다. 검색이 안 되면 대역부터 봅니다.",
+              credit: "사진: Pavel Danilyuk / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "AirPrint를 지원하지 않는 프린터는 제조사 드라이버(PPD)가 필요합니다. 제조사 홈페이지에서 모델명과 macOS 버전을 정확히 고른 뒤 설치하세요. 설치 후 ‘프린터 추가’의 ‘소프트웨어 선택’ 목록에 해당 모델이 보이면 정상입니다."
@@ -109,6 +131,17 @@ export const macPrinterPpdMissing: BlogPost = {
       id: "network",
       heading: "프린터가 계속 보이지 않을 때",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/mac-printer-ppd-missing-photo-3.webp",
+              alt: "맥과 프린터를 같은 공유기에 두면 AirPrint와 일반 드라이버 모두 안정적입니다.",
+              caption: "맥과 프린터를 같은 공유기에 두면 AirPrint와 일반 드라이버 모두 안정적입니다.",
+              credit: "사진: Tranmautritam / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "같은 Wi-Fi인데도 목록에 안 나오면 VPN, 개인정보 보호 릴레이, 공유기의 무선 격리를 확인하세요. 맥과 프린터가 다른 대역에 있거나 게스트 네트워크에 있으면 Bonjour 검색이 되지 않습니다."

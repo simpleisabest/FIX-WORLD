@@ -3,6 +3,7 @@
 // 되돌릴 수 있는 조치부터, 제조사에 맡겨야 할 지점을 분명히 적는다.
 
 import type { BlogPost } from "./blog.ts";
+import { sharedPrinterAccessDenied } from "./guides/shared-printer-access-denied.ts";
 
 export const batch3Posts: BlogPost[] = [
   {
@@ -33,6 +34,17 @@ export const batch3Posts: BlogPost[] = [
         id: "three-faces",
         heading: "먼저 증상을 세 갈래로 나눕니다",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/bluetooth-keyboard-mouse-lag-photo-1.webp",
+              alt: "블루투스 키보드와 마우스는 수신기와의 거리, 주변 무선 기기의 간섭에 민감합니다.",
+              caption: "블루투스 키보드와 마우스는 수신기와의 거리, 주변 무선 기기의 간섭에 민감합니다.",
+              credit: "사진: Lucian Petrean 1716046 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "p",
             text: "회의가 시작되고 10분쯤 지나면 키보드가 한 글자씩 밀리기 시작합니다. 마우스 커서는 한 번씩 튀고, 다시 잡으면 괜찮아집니다. 이때 대부분은 '수명이 다했나' 하고 새 기기를 검색합니다. 하지만 세 가지 증상은 원인이 다르고, 그중 두 가지는 돈을 쓰지 않고 끝낼 수 있습니다."
@@ -92,6 +104,17 @@ export const batch3Posts: BlogPost[] = [
         heading: "USB 3.0이 블루투스를 방해하는 이유",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/bluetooth-keyboard-mouse-lag-photo-2.webp",
+              alt: "노트북과 키보드를 가까이 두고 USB 3.0 포트 옆 수신기를 피하면 끊김이 줄어듭니다.",
+              caption: "노트북과 키보드를 가까이 두고 USB 3.0 포트 옆 수신기를 피하면 끊김이 줄어듭니다.",
+              credit: "사진: Pramodtiwari / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "블루투스와 와이파이는 2.4GHz 대역을 함께 씁니다. USB 3.0 케이블과 포트는 데이터를 빠르게 주고받는 과정에서 이 대역에 가까운 잡음을 냅니다. 동글이 그 포트 바로 옆에 꽂혀 있으면 신호가 약해진 것이 아니라 잡음에 묻히는 것입니다."
           },
@@ -143,6 +166,17 @@ export const batch3Posts: BlogPost[] = [
         id: "cta",
         heading: "정리: 순서를 지키면 대부분 돈을 쓰지 않습니다",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/bluetooth-keyboard-mouse-lag-photo-3.webp",
+              alt: "같은 책상 위 기기가 늘면 2.4GHz 대역이 붐빕니다. 하나씩 빼서 확인하는 편이 빠릅니다.",
+              caption: "같은 책상 위 기기가 늘면 2.4GHz 대역이 붐빕니다. 하나씩 빼서 확인하는 편이 빠릅니다.",
+              credit: "사진: Katetrifo / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "p",
             text: "무선 입력기 끊김은 '기기 고장'으로 결론 내리기 전에 확인할 것이 네 가지 남아 있습니다. 다른 PC, 동글 위치, USB 3.0 회피, 절전 해제입니다. 이 네 가지를 먼저 지나가면 새 기기를 사는 판단도 훨씬 정확해집니다."
@@ -264,6 +298,17 @@ export const batch3Posts: BlogPost[] = [
         heading: "어느 날부터 '충전 중 아님'이 떴습니다",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/laptop-battery-not-charging-photo-2.webp",
+              alt: "충전기가 꽂혀 있는데도 충전 표시가 없으면 어댑터 출력과 케이블을 먼저 바꿔 봅니다.",
+              caption: "충전기가 꽂혀 있는데도 충전 표시가 없으면 어댑터 출력과 케이블을 먼저 바꿔 봅니다.",
+              credit: "사진: Karola G / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "재택과 사무실을 오가는 노트북 한 대가 어느 날부터 충전 표시를 붙이지 않았습니다. 전원은 들어오고 화면도 켜지는데, 배터리 아이콘에 '충전 중 아님'만 떠 있었습니다. 사용자는 배터리를 바꿔야 한다고 생각하고 새 노트북까지 알아보고 있었습니다."
           },
@@ -318,6 +363,17 @@ export const batch3Posts: BlogPost[] = [
         heading: "숫자로 확인하는 배터리 상태",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/laptop-battery-not-charging-photo-3.webp",
+              alt: "USB-C 노트북은 어댑터의 와트수가 부족하면 충전 대신 유지에 그칩니다.",
+              caption: "USB-C 노트북은 어댑터의 와트수가 부족하면 충전 대신 유지에 그칩니다.",
+              credit: "사진: Karola G / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "윈도우는 배터리 상태를 리포트 파일로 만들어 줍니다. 명령 프롬프트에서 `powercfg /batteryreport`를 실행하면 HTML 파일이 저장되고, 여기서 '설계 용량(Design Capacity)'과 '현재 최대 용량(Full Charge Capacity)'을 비교할 수 있습니다. 이 비율이 70% 아래면 배터리 교체 시점으로 보는 것이 일반적입니다."
           },
@@ -360,6 +416,17 @@ export const batch3Posts: BlogPost[] = [
         id: "cta",
         heading: "정리: 바꿀 것은 배터리가 아니라 순서입니다",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/laptop-battery-not-charging-photo-1.webp",
+              alt: "허브나 확장 독을 거치면 전력이 나뉘어 충전이 느려질 수 있습니다.",
+              caption: "허브나 확장 독을 거치면 전력이 나뉘어 충전이 느려질 수 있습니다.",
+              credit: "사진: Rann Vijay 677553 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "p",
             text: "충전 문제는 대개 어댑터·케이블·포트 중 하나에서 끝납니다. 그 셋을 지나 배터리 리포트까지 확인하고 나서야 기기 교체를 판단할 수 있습니다. 순서를 건너뛰면 새 노트북에서도 같은 충전기를 쓰다 같은 증상을 만나게 됩니다."
@@ -470,6 +537,17 @@ export const batch3Posts: BlogPost[] = [
         heading: "같은 자리, 세 번의 측정",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/wifi-speed-half-slow-photo-1.webp",
+              alt: "속도가 절반으로 줄면 무선 신호보다 채널과 대역폭을 먼저 확인합니다.",
+              caption: "속도가 절반으로 줄면 무선 신호보다 채널과 대역폭을 먼저 확인합니다.",
+              credit: "사진: Cottonbro / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "먼저 측정값을 나란히 놓고 보겠습니다. 1Gbps 회선을 쓰는 30평 아파트, 공유기는 거실 TV 뒤, 노트북은 안방 책상. 같은 시간대에 세 가지 방법으로 측정했습니다."
           },
@@ -528,6 +606,17 @@ export const batch3Posts: BlogPost[] = [
         heading: "채널은 '겹치지 않는 것'이 먼저",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/wifi-speed-half-slow-photo-2.webp",
+              alt: "같은 자리에서 유선과 무선을 번갈아 재면 문제가 회선인지 공유기인지 갈립니다.",
+              caption: "같은 자리에서 유선과 무선을 번갈아 재면 문제가 회선인지 공유기인지 갈립니다.",
+              credit: "사진: Yaroslav Shuraev / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "2.4GHz는 채널이 1~13번까지 있지만 실제로 겹치지 않는 것은 1·6·11번뿐입니다. 이웃 공유기가 모두 6번을 쓰면 내 공유기가 6번에 있을 이유가 없습니다. 폰의 와이파이 분석 앱이나 공유기 관리 화면에서 주변 채널 분포를 보고 빈 번호를 고릅니다."
           },
@@ -571,6 +660,17 @@ export const batch3Posts: BlogPost[] = [
         id: "cta",
         heading: "정리: 바꾸기 전에 세 번 재 보세요",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/wifi-speed-half-slow-photo-3.webp",
+              alt: "거실과 방의 속도가 다르면 벽과 거리가 원인일 수 있습니다. 위치를 옮겨 비교합니다.",
+              caption: "거실과 방의 속도가 다르면 벽과 거리가 원인일 수 있습니다. 위치를 옮겨 비교합니다.",
+              credit: "사진: Eren Li / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "p",
             text: "와이파이 속도 문제는 대부분 대역 선택, 채널, 위치에서 정리됩니다. 유선 직결로 회선을 확인하고, 5GHz와 2.4GHz를 같은 자리에서 비교하고, 공유기를 눈에 보이는 곳으로 옮기는 세 단계만으로도 판단이 달라집니다. 장비 교체는 그 뒤에 결정해도 늦지 않습니다."
@@ -652,4 +752,6 @@ export const batch3Posts: BlogPost[] = [
       }
     ],
   }
+,
+  sharedPrinterAccessDenied
 ];

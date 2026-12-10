@@ -27,6 +27,17 @@ export const scanPdfKoreanOcr: BlogPost = {
       id: "why-no-text",
       heading: "스캔 PDF에 검색이 안 되는 이유",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/scan-pdf-korean-ocr-photo-1.webp",
+              alt: "종이 문서를 스캔한 뒤 OCR을 돌리면 글자를 복사하고 검색할 수 있는 PDF가 됩니다.",
+              caption: "종이 문서를 스캔한 뒤 OCR을 돌리면 글자를 복사하고 검색할 수 있는 PDF가 됩니다.",
+              credit: "사진: Mikhail Nilov / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "복합기에서 만든 PDF는 각 페이지를 사진처럼 저장합니다. 사람 눈에는 글자로 보이지만 파일 안에는 픽셀만 있어서, 검색 프로그램은 글자를 찾지 못합니다. 이 상태를 ‘이미지 PDF’라고 합니다."
@@ -63,6 +74,17 @@ export const scanPdfKoreanOcr: BlogPost = {
       id: "ocr-steps",
       heading: "OCR을 적용하는 순서",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/scan-pdf-korean-ocr-photo-2.webp",
+              alt: "스캔 품질이 낮으면 인식률도 떨어집니다. 300dpi 안팎의 흑백 스캔이 무난합니다.",
+              caption: "스캔 품질이 낮으면 인식률도 떨어집니다. 300dpi 안팎의 흑백 스캔이 무난합니다.",
+              credit: "사진: Kampus / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "steps",
           items: [
@@ -106,6 +128,17 @@ export const scanPdfKoreanOcr: BlogPost = {
       id: "privacy",
       heading: "민감한 문서를 다룰 때",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/scan-pdf-korean-ocr-photo-3.webp",
+              alt: "서류를 검토하며 스캔하면 어느 부분이 잘못 읽혔는지 바로 확인할 수 있습니다.",
+              caption: "서류를 검토하며 스캔하면 어느 부분이 잘못 읽혔는지 바로 확인할 수 있습니다.",
+              credit: "사진: Pavel Danilyuk / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "OCR은 문서 내용을 읽는 작업이라 개인정보가 그대로 드러납니다. 무료 온라인 도구는 업로드한 파일을 서버에서 처리하는 경우가 많으므로, 계약서·신분증·의료 서류는 기기 안에서 처리되는 도구를 쓰는 편이 안전합니다."

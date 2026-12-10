@@ -27,6 +27,17 @@ export const routerChangePrinterOffline: BlogPost = {
       id: "why",
       heading: "공유기 교체가 프린터를 끊는 이유",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/router-change-printer-offline-photo-4.webp",
+              alt: "공유기를 바꾸면 대역이 달라져 프린터가 목록에서 사라집니다. 새 공유기의 주소 대역을 확인합니다.",
+              caption: "공유기를 바꾸면 대역이 달라져 프린터가 목록에서 사라집니다. 새 공유기의 주소 대역을 확인합니다.",
+              credit: "사진: Derveit / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "공유기는 내부 기기에 주소를 나눠 줍니다. 이전 공유기가 192.168.0.x를 썼는데 새 공유기가 192.168.1.x를 쓰면, 프린터는 예전 주소를 그대로 갖고 있어도 PC는 새 대역에서만 찾습니다. 프린터 화면에는 연결됨으로 보이지만 PC에서는 오프라인입니다."
@@ -63,6 +74,17 @@ export const routerChangePrinterOffline: BlogPost = {
       id: "port",
       heading: "PC의 프린터 포트 고치기",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/router-change-printer-offline-photo-5.webp",
+              alt: "와이파이 이름과 비밀번호가 바뀌면 프린터는 조용히 연결을 잃습니다. 다시 잡아 줍니다.",
+              caption: "와이파이 이름과 비밀번호가 바뀌면 프린터는 조용히 연결을 잃습니다. 다시 잡아 줍니다.",
+              credit: "사진: Image Hunter 281453274 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "프린터는 새 주소를 받았는데 PC는 예전 주소를 보고 있으면 인쇄가 실패합니다. 설정 → 프린터 및 스캐너 → 프린터 속성 → 포트에서 새 IP를 가리키는 포트로 바꾸거나, ‘표준 TCP/IP 포트 추가’로 새로 만듭니다."
@@ -105,6 +127,17 @@ export const routerChangePrinterOffline: BlogPost = {
       id: "prevent",
       heading: "다음 교체 때를 위한 정리",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/router-change-printer-offline-photo-1.webp",
+              alt: "프린터의 무선 설정 화면에서 새 네트워크를 직접 골라 넣는 방법이 가장 확실합니다.",
+              caption: "프린터의 무선 설정 화면에서 새 네트워크를 직접 골라 넣는 방법이 가장 확실합니다.",
+              credit: "사진: Brettjordan / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "공유기를 바꿀 때마다 같은 일이 반복되지 않게 하려면, 기기 목록과 IP를 표로 적어 두세요. 프린터는 DHCP 예약으로 고정하고, 가능하면 유선 LAN 포트에 연결하는 것이 가장 안정적입니다."

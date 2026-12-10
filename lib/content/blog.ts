@@ -172,6 +172,17 @@ const basePosts: BlogPost[] = [
         heading: "왜 무리하게 당기면 안 되나",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/printer-paper-jam-photo-1.webp",
+              alt: "용지가 걸린 상태에서 덮개를 열고 양손으로 천천히 빼냅니다. 한쪽만 당기면 찢어져 안쪽에 남습니다.",
+              caption: "용지가 걸린 상태에서 덮개를 열고 양손으로 천천히 빼냅니다. 한쪽만 당기면 찢어져 안쪽에 남습니다.",
+              credit: "사진: George Milton / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "프린터 내부에는 용지의 위치를 읽는 센서와 용지를 끌어당기는 롤러가 있습니다. 걸린 용지를 반대 방향으로 당기면 센서 플래그가 휘거나 롤러 표면이 벗겨집니다. 이때부터는 용지가 정상적으로 들어가도 특정 위치에서 계속 멈춥니다."
           },
@@ -220,6 +231,17 @@ const basePosts: BlogPost[] = [
         id: "repeat",
         heading: "같은 위치에서 계속 걸릴 때",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/printer-paper-jam-photo-2.webp",
+              alt: "인쇄물과 화면을 함께 두고 보면 어느 단계에서 멈췄는지 금방 드러납니다.",
+              caption: "인쇄물과 화면을 함께 두고 보면 어느 단계에서 멈췄는지 금방 드러납니다.",
+              credit: "사진: Pavel Danilyuk / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           { type: "h3", text: "1. 용지 상태" },
           {
             type: "p",
@@ -271,6 +293,17 @@ const basePosts: BlogPost[] = [
         id: "prevent",
         heading: "재발을 줄이는 습관",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/printer-paper-jam-photo-3.webp",
+              alt: "사무실 공용 프린터라면 옆자리에서 같은 증상이 있었는지 먼저 물어보는 편이 빠릅니다.",
+              caption: "사무실 공용 프린터라면 옆자리에서 같은 증상이 있었는지 먼저 물어보는 편이 빠릅니다.",
+              credit: "사진: Mikhail Nilov / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "list",
             items: [
@@ -352,6 +385,17 @@ const basePosts: BlogPost[] = [
         heading: "'오프라인'이 뜻하는 것",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/windows-printer-offline-photo-1.webp",
+              alt: "프린터 전원과 케이블이 정상인데도 윈도우가 오프라인으로 표시하면 대기열부터 확인합니다.",
+              caption: "프린터 전원과 케이블이 정상인데도 윈도우가 오프라인으로 표시하면 대기열부터 확인합니다.",
+              credit: "사진: Skylar Kang / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "윈도우는 프린터와의 연결을 확인하지 못하면 장치를 오프라인으로 표시합니다. 프린터 화면에 오류가 없고 복사도 된다면 프린터 자체는 정상일 가능성이 큽니다. 문제는 컴퓨터와 프린터 사이, 또는 윈도우의 인쇄 대기열에 있습니다."
           },
@@ -401,6 +445,17 @@ const basePosts: BlogPost[] = [
         id: "port",
         heading: "2단계: 연결 방식별 확인",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/windows-printer-offline-photo-2.webp",
+              alt: "프린터와 PC가 같은 네트워크에 있는지, 포트가 무엇으로 잡혀 있는지가 첫 갈림길입니다.",
+              caption: "프린터와 PC가 같은 네트워크에 있는지, 포트가 무엇으로 잡혀 있는지가 첫 갈림길입니다.",
+              credit: "사진: Tima Miroshnichenko / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           { type: "h3", text: "무선 연결" },
           {
             type: "list",
@@ -452,6 +507,17 @@ const basePosts: BlogPost[] = [
         id: "still",
         heading: "그래도 오프라인이면",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/windows-printer-offline-photo-3.webp",
+              alt: "노트북만 안 되고 다른 PC는 된다면 문제는 프린터가 아니라 그 PC 쪽에 있습니다.",
+              caption: "노트북만 안 되고 다른 PC는 된다면 문제는 프린터가 아니라 그 PC 쪽에 있습니다.",
+              credit: "사진: Pu Ca Adryan 163345030 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "list",
             items: [
@@ -531,6 +597,17 @@ const basePosts: BlogPost[] = [
         heading: "스캔은 인쇄와 다른 경로를 씁니다",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/scanner-not-found-network-photo-3.webp",
+              alt: "복합기는 인쇄가 되는데 스캔만 안 되면 네트워크 검색과 스캔 소프트웨어를 나눠서 봅니다.",
+              caption: "복합기는 인쇄가 되는데 스캔만 안 되면 네트워크 검색과 스캔 소프트웨어를 나눠서 봅니다.",
+              credit: "사진: Olly / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "인쇄는 컴퓨터가 프린터로 데이터를 보내는 단방향 통신입니다. 스캔은 컴퓨터가 스캐너를 찾아 상태를 물어보고 이미지를 받아오는 과정이라, 장치 검색(디스커버리)과 별도의 포트를 사용합니다. 그래서 인쇄가 정상이어도 스캔은 보이지 않을 수 있습니다."
           },
@@ -572,6 +649,17 @@ const basePosts: BlogPost[] = [
         id: "windows",
         heading: "2단계: 윈도우에서 확인",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/scanner-not-found-network-photo-2.webp",
+              alt: "복사는 기기 안에서 끝나는 기능이라, 복사가 되는데 스캔이 안 되면 연결 단계를 의심합니다.",
+              caption: "복사는 기기 안에서 끝나는 기능이라, 복사가 되는데 스캔이 안 되면 연결 단계를 의심합니다.",
+              credit: "사진: Mikhail Nilov / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "steps",
             items: [
@@ -705,6 +793,17 @@ const basePosts: BlogPost[] = [
         heading: "AirPrint가 동작하는 방식",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/mac-airprint-not-working-photo-1.webp",
+              alt: "AirPrint는 같은 와이파이에 있을 때만 보입니다. 프린터와 맥이 같은 대역인지 먼저 확인합니다.",
+              caption: "AirPrint는 같은 와이파이에 있을 때만 보입니다. 프린터와 맥이 같은 대역인지 먼저 확인합니다.",
+              credit: "사진: Olly / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "p",
             text: "AirPrint는 애플 기기와 프린터가 같은 네트워크에서 서로를 찾는 방식입니다. 별도 드라이버 없이 인쇄할 수 있는 대신, 공유기의 설정에 영향을 받습니다. 기기 간 통신 차단, 멀티캐스트 차단, 게스트 네트워크 분리가 대표적인 원인입니다."
           },
@@ -748,6 +847,17 @@ const basePosts: BlogPost[] = [
         heading: "공유기 설정에서 볼 것",
         blocks: [
           {
+            type: "figure",
+            image: {
+              src: "/blog/mac-airprint-not-working-photo-2.webp",
+              alt: "잉크 카트리지나 토너 상태도 인쇄 실패의 흔한 원인입니다. 오류 문구가 없다고 정상은 아닙니다.",
+              caption: "잉크 카트리지나 토너 상태도 인쇄 실패의 흔한 원인입니다. 오류 문구가 없다고 정상은 아닙니다.",
+              credit: "사진: It Services Eu 9278798 / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
+          {
             type: "list",
             items: [
               "무선 격리(AP isolation): 켜져 있으면 기기끼리 통신할 수 없습니다.",
@@ -783,6 +893,17 @@ const basePosts: BlogPost[] = [
         id: "app",
         heading: "제조사 앱을 쓰는 경우",
         blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/mac-airprint-not-working-photo-3.webp",
+              alt: "같은 사무실 다른 기기에서 인쇄가 되면 프린터가 아니라 맥의 대기열 문제입니다.",
+              caption: "같은 사무실 다른 기기에서 인쇄가 되면 프린터가 아니라 맥의 대기열 문제입니다.",
+              credit: "사진: Mikhail Nilov / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
           {
             type: "p",
             text: "AirPrint를 지원하지 않는 프린터는 제조사 앱으로 인쇄합니다. 앱이 프린터를 찾지 못하면 앱의 네트워크 권한이 허용되어 있는지, 프린터가 같은 네트워크에 있는지 확인하세요. 아이폰의 '로컬 네트워크' 권한이 꺼져 있으면 검색이 되지 않습니다."

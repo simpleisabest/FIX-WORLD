@@ -35,6 +35,17 @@ export const bluetoothEarbudsOneSideSilent: BlogPost = {
       id: "one-side-means",
       heading: "한쪽 무음이 뜻하는 세 가지",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/bluetooth-earbuds-one-side-silent-photo-1.webp",
+              alt: "한쪽만 들리지 않으면 케이스에 넣었다 빼서 양쪽을 다시 페어링하는 것이 첫 단계입니다.",
+              caption: "한쪽만 들리지 않으면 케이스에 넣었다 빼서 양쪽을 다시 페어링하는 것이 첫 단계입니다.",
+              credit: "사진: Dario Fernandez Ruz / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "블루투스 이어폰은 두 개의 작은 컴퓨터가 무선으로 연결된 구조입니다. 케이스에서 꺼내면 두 유닛이 서로 연결되고, 그중 한쪽이 휴대폰과 통신하는 경우가 많습니다. 이 구조 때문에 ‘한쪽만 안 들린다’는 증상은 완전히 다른 세 가지 원인에서 똑같이 나타납니다."
@@ -90,6 +101,17 @@ export const bluetoothEarbudsOneSideSilent: BlogPost = {
       id: "pair-reset",
       heading: "페어링 초기화: 좌우를 다시 한 쌍으로",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/bluetooth-earbuds-one-side-silent-photo-2.webp",
+              alt: "이어폰과 케이스의 접점이 더러우면 충전이 안 되고 한쪽만 꺼지기도 합니다.",
+              caption: "이어폰과 케이스의 접점이 더러우면 충전이 안 되고 한쪽만 꺼지기도 합니다.",
+              credit: "사진: Readymade / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "한쪽만 소리가 나는 흔한 원인은 좌우 유닛이 서로 다른 기기처럼 연결된 상태입니다. 휴대폰의 블루투스 목록에 이어폰 이름이 두 개로 보이거나, 하나는 ‘연결됨’ 다른 하나는 ‘연결 안 됨’으로 표시된다면 이 경우입니다."
@@ -155,6 +177,17 @@ export const bluetoothEarbudsOneSideSilent: BlogPost = {
       id: "charge-and-contact",
       heading: "한쪽만 빨리 닳을 때: 접점과 배터리",
       blocks: [
+          {
+            type: "figure",
+            image: {
+              src: "/blog/bluetooth-earbuds-one-side-silent-photo-3.webp",
+              alt: "기기마다 따로 페어링하면 한쪽만 연결되는 경우가 있어, 목록에서 지우고 다시 잡습니다.",
+              caption: "기기마다 따로 페어링하면 한쪽만 연결되는 경우가 있어, 목록에서 지우고 다시 잡습니다.",
+              credit: "사진: Readymade / Pexels",
+              width: 1280,
+              height: 800
+            }
+          },
         {
           type: "p",
           text: "케이스에 넣어도 한쪽만 충전이 되지 않는 경우가 있습니다. 이때는 배터리 표시가 오르지 않거나, 올라도 금방 떨어집니다. 원인의 대부분은 유닛 바닥과 케이스 안쪽의 충전 접점 사이에 먼지나 땀이 굳어 생긴 막입니다."
