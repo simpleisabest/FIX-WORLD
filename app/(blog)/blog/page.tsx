@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { blogChrome, blogIndexJsonLd, postPath, sortedPosts } from "@/lib/content/blog";
+import { blogChrome, blogIndexJsonLd, guideCategoryOfPost, guideCategoryPath, GUIDE_CATEGORIES, postPath, postsInCategory, sortedPosts } from "@/lib/content/blog";
 import { JsonLd } from "@/components/json-ld";
 import { PartnerCta } from "@/components/partner-cta";
 import { getMessages } from "@/lib/messages";
@@ -35,11 +35,20 @@ export default function BlogIndexPage() {
           </div>
         </header>
 
+        <nav className="blog-cat-strip" aria-label="가이드 주제">
+          {GUIDE_CATEGORIES.map((category) => (
+            <Link key={category.slug} className="blog-cat-chip" href={guideCategoryPath(category.slug)}>
+              {category.name}
+              <span>{postsInCategory(category.slug).length}</span>
+            </Link>
+          ))}
+        </nav>
+
         <ul className="blog-grid">
           {posts.map((post) => (
             <li key={post.slug} className="blog-card">
               <img className="blog-card__thumb" src={post.image.src} alt="" width={1200} height={630} loading="lazy" />
-              <span className="blog-card__cat">{post.category}</span>
+              <span className="blog-card__cat">{guideCategoryOfPost(post.slug)?.name ?? post.category}</span>
               <h2>
                 <Link href={postPath(post.slug)}>{post.title}</Link>
               </h2>
