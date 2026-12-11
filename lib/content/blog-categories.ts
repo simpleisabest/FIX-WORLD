@@ -58,7 +58,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "서비스를 끄고 파일을 지우고 다시 켜는 순서를 다뤄요.",
     ],
     keywords: ["인쇄 대기열", "스풀러", "인쇄 안 됨", "Print Spooler"],
-    posts: ["windows-print-spooler-stuck"],
+    posts: ["windows-print-spooler-stuck", "print-cancel-job-stuck"],
   },
   {
     slug: "printer-network",
@@ -84,7 +84,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "대역을 맞추고 프린터를 다시 잡는 순서를 다뤄요.",
     ],
     keywords: ["공유기 교체 프린터", "같은 대역", "서브넷", "프린터 재설정"],
-    posts: ["router-change-printer-offline"],
+    posts: ["router-change-printer-offline", "new-router-printer-nas-gone"],
   },
   {
     slug: "shared-printer",
@@ -175,7 +175,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "닦는 순서와 설정을 다뤄요.",
     ],
     keywords: ["스캔 줄", "스캔 얼룩", "스캐너 유리", "스캔 화질"],
-    posts: ["scan-vertical-lines"],
+    posts: ["scan-vertical-lines", "scan-blurry-skewed"],
   },
   {
     slug: "scan-ocr",
