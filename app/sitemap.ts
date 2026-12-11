@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { locales, siteUrl, languageAlternates } from "@/lib/i18n";
-import { blogPosts, postPath } from "@/lib/content/blog";
+import { blogPosts, guideCategoryPath, GUIDE_CATEGORIES, postPath } from "@/lib/content/blog";
 import { radarGeneratedAt } from "@/lib/radar";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -13,6 +13,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...locales.map((locale) => ({ url: `${siteUrl}/${locale}/radar`, lastModified: new Date(radarGeneratedAt()), changeFrequency: "daily" as const, priority: 0.8, alternates: { languages: Object.fromEntries(Object.entries(languageAlternates).map(([code, path]) => [code, `${siteUrl}${path}/radar`])) } })),
     // The guide section is Korean-only and lives outside the locale registry.
     { url: `${siteUrl}/blog`, lastModified: new Date(`${newest.reviewedAt}T09:00:00+09:00`), changeFrequency: "monthly", priority: 0.7 },
+    ...GUIDE_CATEGORIES.map((category) => ({
+      url: `${siteUrl}${guideCategoryPath(category.slug)}`,
+      lastModified: new Date(`${newest.reviewedAt}T09:00:00+09:00`),
+      changeFrequency: "weekly" as const,
+      priority: 0.5,
+    })),
     ...blogPosts.map((post) => ({
       url: `${siteUrl}${postPath(post.slug)}`,
       lastModified: new Date(`${post.reviewedAt}T09:00:00+09:00`),

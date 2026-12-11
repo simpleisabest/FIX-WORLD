@@ -1,5 +1,7 @@
 import { batch2Posts } from "./blog-batch2.ts";
 import { batch3Posts } from "./blog-batch3.ts";
+import { batch4Posts } from "./blog-batch4.ts";
+import { GUIDE_CATEGORIES } from "./blog-categories.ts";
 
 // Static editorial content for the /blog guide section.
 //
@@ -955,7 +957,7 @@ const basePosts: BlogPost[] = [
  * The published list is the first batch plus the second editorial batch.
  * Keeping the batches separate lets a new guide be reviewed in its own file.
  */
-export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts, ...batch3Posts];
+export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts, ...batch3Posts, ...batch4Posts];
 
 export function blogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
@@ -971,6 +973,27 @@ export function sortedPosts(): BlogPost[] {
 
 export function postPath(slug: string): string {
   return `/blog/${slug}`;
+}
+
+/** 세부 디렉토리 20개 — 글 주소는 그대로 두고 허브만 /blog/category/{slug}로 모은다. */
+export {
+  GUIDE_CATEGORIES,
+  guideCategory,
+  guideCategoryOfPost,
+  guideCategoryPath,
+  emptyGuideCategories,
+  type GuideCategory,
+} from "./blog-categories.ts";
+
+export function postsInCategory(categorySlug: string): BlogPost[] {
+  const category = guideCategoryBySlug(categorySlug);
+  if (!category) return [];
+  const wanted = new Set(category.posts);
+  return sortedPosts().filter((post) => wanted.has(post.slug));
+}
+
+function guideCategoryBySlug(slug: string) {
+  return GUIDE_CATEGORIES.find((category) => category.slug === slug);
 }
 
 export function isoDate(date: string): string {
