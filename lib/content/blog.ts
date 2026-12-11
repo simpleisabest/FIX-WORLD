@@ -1,6 +1,7 @@
 import { batch2Posts } from "./blog-batch2.ts";
 import { batch3Posts } from "./blog-batch3.ts";
 import { batch4Posts } from "./blog-batch4.ts";
+import { batch5Posts } from "./blog-batch5.ts";
 import { GUIDE_CATEGORIES } from "./blog-categories.ts";
 
 // Static editorial content for the /blog guide section.
@@ -957,7 +958,7 @@ const basePosts: BlogPost[] = [
  * The published list is the first batch plus the second editorial batch.
  * Keeping the batches separate lets a new guide be reviewed in its own file.
  */
-export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts, ...batch3Posts, ...batch4Posts];
+export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts, ...batch3Posts, ...batch4Posts, ...batch5Posts];
 
 export function blogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
