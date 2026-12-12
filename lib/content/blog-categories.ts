@@ -162,7 +162,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "같은 대역 확인부터 방화벽 예외까지 순서대로 다뤄요.",
     ],
     keywords: ["스캐너 인식", "네트워크 스캐너", "스캔 프로그램", "방화벽"],
-    posts: ["scanner-not-found-network"],
+    posts: ["scanner-not-found-network", "scan-not-registered-after-printer-change"],
   },
   {
     slug: "scan-quality",
@@ -201,7 +201,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "DNS인지 게이트웨이인지 가르는 순서를 다뤄요.",
     ],
     keywords: ["와이파이 인터넷 안 됨", "DNS", "게이트웨이", "공유기"],
-    posts: ["wifi-connected-no-internet"],
+    posts: ["wifi-connected-no-internet", "wifi-password-changed-devices"],
   },
   {
     slug: "wifi-speed",
@@ -214,7 +214,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "측정하고 원인을 좁히는 순서를 다뤄요.",
     ],
     keywords: ["와이파이 속도", "인터넷 느림", "5GHz", "채널"],
-    posts: ["wifi-speed-half-slow"],
+    posts: ["wifi-speed-half-slow", "wifi-weak-room-signal"],
   },
   {
     slug: "bluetooth",
