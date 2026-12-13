@@ -35,7 +35,7 @@ export default function BlogIndexPage() {
           </div>
         </header>
 
-        <nav className="blog-cat-strip" aria-label="가이드 주제">
+        <nav className="blog-cat-strip" aria-label={blogChrome.topicsLabel}>
           {GUIDE_CATEGORIES.map((category) => (
             <Link key={category.slug} className="blog-cat-chip" href={guideCategoryPath(category.slug)}>
               {category.name}

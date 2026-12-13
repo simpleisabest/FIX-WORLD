@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
-import { blogChrome, blogOrigin, guideCategory, guideCategoryPath, GUIDE_CATEGORIES, postPath, postsInCategory } from "@/lib/content/blog";
+import { blogChrome, blogOrigin, guideCategory, guideCategoryPath, guideCategorySocialTitle, guideCategoryTitle, GUIDE_CATEGORIES, postPath, postsInCategory } from "@/lib/content/blog";
 
 export function generateStaticParams() {
   return GUIDE_CATEGORIES.map((category) => ({ slug: category.slug }));
@@ -13,13 +13,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const category = guideCategory(slug);
   if (!category) return {};
   return {
-    title: `${category.name} 가이드`,
+    title: guideCategoryTitle(category.name),
     description: category.description,
     alternates: { canonical: guideCategoryPath(category.slug) },
     openGraph: {
       type: "website",
       url: `${blogOrigin}${guideCategoryPath(category.slug)}`,
-      title: `${category.name} 가이드 | FIX WORLD™`,
+      title: guideCategorySocialTitle(category.name),
       description: category.description,
       siteName: blogChrome.siteName,
       locale: "ko_KR",
@@ -44,7 +44,7 @@ export default async function GuideCategoryPage({ params }: { params: Promise<{ 
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: `${category.name} 가이드`,
+          name: guideCategoryTitle(category.name),
           description: category.description,
           url: `${blogOrigin}${guideCategoryPath(category.slug)}`,
           inLanguage: "ko-KR",
@@ -58,8 +58,8 @@ export default async function GuideCategoryPage({ params }: { params: Promise<{ 
         }}
       />
       <div className="container blog-index">
-        <nav className="blog-crumb" aria-label="현재 위치">
-          <Link href="/blog">가이드</Link>
+        <nav className="blog-crumb" aria-label={blogChrome.crumbLabel}>
+          <Link href="/blog">{blogChrome.guideLabel}</Link>
           <span aria-hidden="true">/</span>
           <span>{category.name}</span>
         </nav>
@@ -69,7 +69,7 @@ export default async function GuideCategoryPage({ params }: { params: Promise<{ 
           <h1>{category.name}</h1>
           <p>{category.lead}</p>
           <div className="blog-meta">
-            <span>{posts.length}편</span>
+            <span>{posts.length}{blogChrome.indexCountLabel}</span>
             <span>{category.keywords.join(" · ")}</span>
           </div>
         </header>
@@ -98,7 +98,7 @@ export default async function GuideCategoryPage({ params }: { params: Promise<{ 
           ))}
         </ul>
 
-        <nav className="blog-cat-strip" aria-label="다른 주제">
+        <nav className="blog-cat-strip" aria-label={blogChrome.otherTopicsLabel}>
           {GUIDE_CATEGORIES.filter((item) => item.slug !== category.slug).map((item) => (
             <Link key={item.slug} className="blog-cat-chip" href={guideCategoryPath(item.slug)}>{item.name}</Link>
           ))}

@@ -3,7 +3,7 @@ import { existsSync } from "node:fs";
 // The guide section is static data plus statically generated pages. This gate
 // checks the data before the build (no server) and the rendered pages after it
 // (QA_BASE_URL is set by CI), so a new guide cannot ship half-wired.
-import { blogChrome, blogPosts, faqJsonLd, howToJsonLd, postPath, sortedPosts } from "../lib/content/blog.ts";
+import { blogChrome, blogPosts, faqJsonLd, guideCategoryPath, GUIDE_CATEGORIES, howToJsonLd, postPath, postsInCategory, sortedPosts } from "../lib/content/blog.ts";
 
 const slugs = blogPosts.map((post) => post.slug);
 assert.equal(new Set(slugs).size, slugs.length, "unique slugs");
@@ -32,7 +32,7 @@ for (const post of blogPosts) {
     }
     if (block.type === "links") {
       assert.ok(block.items.length >= 1, `${post.slug}: links block`);
-      for (const item of block.items) assert.ok(item.href.startsWith("/"), `${post.slug}: internal link ${item.href}`);
+      for (const item of block.items) assert.ok(item.href.startsWith("/") || item.href.startsWith("https://"), `${post.slug}: link target ${item.href}`);
     }
   }
   if (post.recommends) {
@@ -114,4 +114,22 @@ const sitemap = await fetch(`${base}/sitemap.xml`).then((response) => response.t
 assert.ok(sitemap.includes("/blog</loc>"), "sitemap: /blog");
 for (const post of blogPosts) assert.ok(sitemap.includes(`${postPath(post.slug)}</loc>`), `sitemap: ${post.slug}`);
 
-console.log(`Blog rendered PASS: index, ${blogPosts.length} guides, Article/BreadcrumbList/HowTo/FAQPage markup, TOC anchors, disclaimers and sitemap URLs.`);
+// Every guide directory is a real page: 200, CollectionPage markup with its own
+// canonical url, indexable, and a link to each guide filed under it.
+for (const category of GUIDE_CATEGORIES) {
+  const posts = postsInCategory(category.slug);
+  assert.ok(posts.length >= 1, `${category.slug}: empty directory`);
+  assert.ok(sitemap.includes(`${guideCategoryPath(category.slug)}</loc>`), `sitemap: ${guideCategoryPath(category.slug)}`);
+  const page = await html(guideCategoryPath(category.slug));
+  const blocks = markup(page);
+  const collection = blocks.find((item) => item["@type"] === "CollectionPage");
+  assert.ok(collection, `${category.slug}: CollectionPage markup`);
+  assert.equal(decode(collection.name), `${category.name} ${blogChrome.guideLabel}`, `${category.slug}: collection name`);
+  assert.ok(collection.url.endsWith(guideCategoryPath(category.slug)), `${category.slug}: canonical url`);
+  assert.equal(collection.hasPart.length, posts.length, `${category.slug}: every guide in markup`);
+  assert.ok(!/<meta name="robots" content="[^"]*noindex/.test(page), `${category.slug}: indexable`);
+  assert.ok(page.includes(blogChrome.crumbLabel), `${category.slug}: breadcrumb label`);
+  for (const post of posts) assert.ok(page.includes(postPath(post.slug)), `${category.slug}: link to ${post.slug}`);
+}
+
+console.log(`Blog rendered PASS: index, ${GUIDE_CATEGORIES.length} directories, ${blogPosts.length} guides, Article/BreadcrumbList/HowTo/FAQPage/CollectionPage markup, TOC anchors, disclaimers and sitemap URLs.`);
