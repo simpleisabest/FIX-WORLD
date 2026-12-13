@@ -106,6 +106,10 @@ export const blogChrome = {
     { href: "/blog", label: "가이드" },
     { href: "/ko/fixes", label: "오류 해결 DB" },
   ],
+  crumbLabel: "현재 위치",
+  guideLabel: "가이드",
+  otherTopicsLabel: "다른 주제",
+  topicsLabel: "가이드 주제",
   indexEyebrow: "FIX WORLD · GUIDE",
   indexTitle: "직접 고쳐 본 사람의 순서",
   indexLead:
@@ -139,6 +143,15 @@ export const blogChrome = {
 } as const;
 
 export const blogOrigin = "https://fixworld.app";
+
+/** Category page titles are composed here so no page file hard-codes visible text. */
+export function guideCategoryTitle(name: string) {
+  return `${name} ${blogChrome.guideLabel}`;
+}
+
+export function guideCategorySocialTitle(name: string) {
+  return `${guideCategoryTitle(name)} | ${blogChrome.siteName}`;
+}
 
 /**
  * The guide section is published for search and answer-engine inflow (owner brief, 2026-12-05).
