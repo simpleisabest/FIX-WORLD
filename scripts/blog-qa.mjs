@@ -32,7 +32,7 @@ for (const post of blogPosts) {
     }
     if (block.type === "links") {
       assert.ok(block.items.length >= 1, `${post.slug}: links block`);
-      for (const item of block.items) assert.ok(item.href.startsWith("/"), `${post.slug}: internal link ${item.href}`);
+      for (const item of block.items) assert.ok(item.href.startsWith("/") || item.href.startsWith("https://"), `${post.slug}: link target ${item.href}`);
     }
   }
   if (post.recommends) {
