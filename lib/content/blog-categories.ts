@@ -136,7 +136,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "소모품을 아끼는 설정과, 막힌 헤드를 푸는 순서를 다뤄요.",
     ],
     keywords: ["토너 절약", "잉크젯 헤드 청소", "프린터 보관", "소모품"],
-    posts: ["printer-ink-toner-care"],
+    posts: ["printer-ink-toner-care", "inkjet-long-unused-clog"],
   },
   {
     slug: "mac-print",
@@ -240,7 +240,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "초기화와 코덱 확인 순서를 다뤄요.",
     ],
     keywords: ["블루투스 이어폰 한쪽", "이어폰 초기화", "코덱", "충전 접점"],
-    posts: ["bluetooth-earbuds-one-side-silent"],
+    posts: ["bluetooth-earbuds-one-side-silent", "bluetooth-audio-video-sync"],
   },
   {
     slug: "laptop-power",
@@ -279,7 +279,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "무엇이 바뀌었는지 확인하고 되돌리는 순서를 다뤄요.",
     ],
     keywords: ["윈도우 업데이트 설정", "네트워크 초기화", "프린터 설정 복구", "복원 지점"],
-    posts: ["windows-update-settings-restore"],
+    posts: ["windows-update-settings-restore", "slow-boot-startup-apps"],
   },
 ];
 
