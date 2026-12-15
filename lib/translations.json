@@ -253,6 +253,9 @@
       "copied": "Link copied",
       "failed": "Couldn’t copy the link"
     },
+    "theme": {
+      "label": "Switch between light and dark mode"
+    },
     "reward": {
       "eyebrow": "FIRST-USE REWARD",
       "title": "First paid use — 1+1 reward",
@@ -516,6 +519,9 @@
       "copied": "링크 복사 완료",
       "failed": "복사에 실패했습니다"
     },
+    "theme": {
+      "label": "라이트 모드와 다크 모드 전환"
+    },
     "reward": {
       "eyebrow": "첫 이용 리워드",
       "title": "첫 유상 이용 1+1 리워드",
@@ -566,7 +572,7 @@
     "openMenu": "メニューを開く",
     "closeMenu": "メニューを閉じる",
     "language": "言語",
-    "seoDescription": "機器、ソフトウェア、システムの問題を、根拠に基づく安全な手順で特定します。",
+    "seoDescription": "機器・ソフトウェア・システムの不具合を、メーカー公式資料と検証済みの手順で切り分け、安全な修理の順番を案内します。",
     "nav": [
       "ホーム",
       "診断",
@@ -778,6 +784,9 @@
       "label": "共有",
       "copied": "リンクをコピーしました",
       "failed": "リンクをコピーできませんでした"
+    },
+    "theme": {
+      "label": "ライトモードとダークモードを切り替え"
     },
     "reward": {
       "eyebrow": "初回利用リワード",
@@ -1042,6 +1051,9 @@
       "copied": "Enlace copiado",
       "failed": "No se pudo copiar el enlace"
     },
+    "theme": {
+      "label": "Cambiar entre modo claro y oscuro"
+    },
     "reward": {
       "eyebrow": "RECOMPENSA DE PRIMER USO",
       "title": "Primer uso de pago: recompensa 1+1",
@@ -1304,6 +1316,9 @@
       "label": "Compartilhar",
       "copied": "Link copiado",
       "failed": "Não foi possível copiar o link"
+    },
+    "theme": {
+      "label": "Alternar entre modo claro e escuro"
     },
     "reward": {
       "eyebrow": "RECOMPENSA DE PRIMEIRO USO",
@@ -1568,6 +1583,9 @@
       "copied": "Link kopiert",
       "failed": "Link konnte nicht kopiert werden"
     },
+    "theme": {
+      "label": "Zwischen hellem und dunklem Modus wechseln"
+    },
     "reward": {
       "eyebrow": "ERSTE-NUTZUNG-PRÄMIE",
       "title": "Erste bezahlte Nutzung: 1+1-Prämie",
@@ -1831,6 +1849,9 @@
       "copied": "Lien copié",
       "failed": "Impossible de copier le lien"
     },
+    "theme": {
+      "label": "Basculer entre le mode clair et le mode sombre"
+    },
     "reward": {
       "eyebrow": "RÉCOMPENSE DE PREMIER USAGE",
       "title": "Premier usage payant : récompense 1+1",
@@ -1881,7 +1902,7 @@
     "openMenu": "打开菜单",
     "closeMenu": "关闭菜单",
     "language": "语言",
-    "seoDescription": "通过基于证据的安全解决路径，识别设备、软件和系统问题。",
+    "seoDescription": "通过基于证据的安全排查路径，识别设备、软件和系统问题，并依照制造商官方指南给出可验证的维修顺序与安全提示。",
     "nav": [
       "首页",
       "诊断",
@@ -2094,6 +2115,9 @@
       "copied": "链接已复制",
       "failed": "无法复制链接"
     },
+    "theme": {
+      "label": "切换浅色和深色模式"
+    },
     "reward": {
       "eyebrow": "首次使用奖励",
       "title": "首次付费使用 1+1 奖励",
@@ -2144,7 +2168,7 @@
     "openMenu": "開啟選單",
     "closeMenu": "關閉選單",
     "language": "語言",
-    "seoDescription": "透過以證據為本的安全解決路徑，辨識裝置、軟體和系統問題。",
+    "seoDescription": "透過以證據為本的安全排查路徑，辨識裝置、軟體和系統問題，並依製造商官方指南提供可驗證的維修順序與安全提醒。",
     "nav": [
       "首頁",
       "診斷",
@@ -2356,6 +2380,9 @@
       "label": "分享此頁",
       "copied": "連結已複製",
       "failed": "無法複製連結"
+    },
+    "theme": {
+      "label": "切換淺色與深色模式"
     },
     "reward": {
       "eyebrow": "首次使用回饋",
@@ -2620,6 +2647,9 @@
       "copied": "लिंक कॉपी हुआ",
       "failed": "लिंक कॉपी नहीं हो सका"
     },
+    "theme": {
+      "label": "लाइट और डार्क मोड बदलें"
+    },
     "reward": {
       "eyebrow": "पहले उपयोग का इनाम",
       "title": "पहला सशुल्क उपयोग 1+1 इनाम",
@@ -2882,6 +2912,9 @@
       "label": "Bagikan",
       "copied": "Tautan disalin",
       "failed": "Gagal menyalin tautan"
+    },
+    "theme": {
+      "label": "Beralih antara mode terang dan gelap"
     },
     "reward": {
       "eyebrow": "REWARD PEMAKAIAN PERTAMA",
@@ -3146,6 +3179,9 @@
       "copied": "Link copiato",
       "failed": "Impossibile copiare il link"
     },
+    "theme": {
+      "label": "Passa tra modalità chiara e scura"
+    },
     "reward": {
       "eyebrow": "PREMIO PRIMO UTILIZZO",
       "title": "Primo uso a pagamento: premio 1+1",
@@ -3408,6 +3444,9 @@
       "label": "Chia sẻ",
       "copied": "Đã sao chép liên kết",
       "failed": "Không thể sao chép liên kết"
+    },
+    "theme": {
+      "label": "Chuyển đổi giữa chế độ sáng và tối"
     },
     "reward": {
       "eyebrow": "THƯỞNG LẦN DÙNG ĐẦU",
@@ -3672,6 +3711,9 @@
       "copied": "تم نسخ الرابط",
       "failed": "تعذر نسخ الرابط"
     },
+    "theme": {
+      "label": "التبديل بين الوضع الفاتح والداكن"
+    },
     "reward": {
       "eyebrow": "مكافأة أول استخدام",
       "title": "أول استخدام مدفوع: مكافأة 1+1",
@@ -3934,6 +3976,9 @@
       "label": "Поделиться",
       "copied": "Ссылка скопирована",
       "failed": "Не удалось скопировать ссылку"
+    },
+    "theme": {
+      "label": "Переключение светлой и тёмной темы"
     },
     "reward": {
       "eyebrow": "БОНУС ПЕРВОГО ИСПОЛЬЗОВАНИЯ",

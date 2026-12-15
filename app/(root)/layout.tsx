@@ -7,6 +7,7 @@ import { AdsenseScript } from "@/components/adsense-script";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { ServiceWorkerRegistration } from "@/components/service-worker";
 import { adsenseAccountMeta } from "@/lib/ad-config";
+import { THEME_SCRIPT } from "@/lib/theme-script";
 
 export const metadata: Metadata = {
   ...brandMetadata,
@@ -20,10 +21,12 @@ export const metadata: Metadata = {
 
 export default function RedirectLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" translate="no">
+    <html lang="en" translate="no" suppressHydrationWarning>
       <head>
         {/* 비자이토 통계 허브 — 방문·이탈 집계(stats.bizaito.com). 쿠키·개인정보 없음. */}
         <script async src="https://stats.bizaito.com/t.js" data-site="fix" />
+        {/* biome-ignore lint/security/noDangerouslySetInnerHtml: 저장된 테마를 복원하는 고정 문자열이며 외부 입력이 들어가지 않는다. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body>
         {children}

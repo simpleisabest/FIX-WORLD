@@ -11,8 +11,10 @@ import { AdsenseScript } from "@/components/adsense-script";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { adsenseAccountMeta } from "@/lib/ad-config";
 import { ShareButton } from "@/components/share-button";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { shareTextFor } from "@/lib/share-copy";
 import { GOOGLE_SITE_VERIFICATION } from "@/lib/brand-metadata";
+import { THEME_SCRIPT } from "@/lib/theme-script";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://fixworld.app"),
@@ -31,10 +33,12 @@ export const metadata: Metadata = {
 
 export default function BlogLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="ko">
+    <html lang="ko" suppressHydrationWarning>
       <head>
         {/* 비자이토 통계 허브 — 방문·이탈 집계(stats.bizaito.com). 쿠키·개인정보 없음. */}
         <script async src="https://stats.bizaito.com/t.js" data-site="fix" />
+        {/* biome-ignore lint/security/noDangerouslySetInnerHtml: 저장된 테마를 복원하는 고정 문자열이며 외부 입력이 들어가지 않는다. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body>
         <div className="blog-shell">
@@ -58,6 +62,7 @@ export default function BlogLayout({ children }: Readonly<{ children: React.Reac
                   title={blogChrome.titleDefault}
                   text={shareTextFor("ko")}
                 />
+                <ThemeToggle label={getMessages("ko").theme.label} />
               </div>
             </div>
           </header>
@@ -69,6 +74,10 @@ export default function BlogLayout({ children }: Readonly<{ children: React.Reac
             <div className="container">
               <p>{blogChrome.siteName}</p>
               <p className="blog-footer__note">{blogChrome.disclosure}</p>
+              <nav className="blog-footer__legal" aria-label={blogChrome.legalLabel}>
+                <Link href="/ko/privacy">{getMessages("ko").footer[4]}</Link>
+                <Link href="/ko/terms">{getMessages("ko").footer[5]}</Link>
+              </nav>
               <OperatorLegal locale="ko" className="blog-footer__operator" />
             </div>
           </footer>

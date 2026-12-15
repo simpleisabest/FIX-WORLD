@@ -17,7 +17,7 @@ export const familySites = [
 ] as const satisfies readonly { key: string; iconSrc: string; url: string; icon: FamilyIcon }[];
 
 export const familyBrand = {
-  contactEmail: "simpleisabest@gmail.com",
+  contactEmail: "support@bizaito.com",
   kakaoChannel: "https://pf.kakao.com/_TxhpeX",
 } as const;
 

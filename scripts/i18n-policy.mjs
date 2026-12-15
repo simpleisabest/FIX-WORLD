@@ -95,7 +95,10 @@ export function sourceAudit() {
   const findings = [];
   // The /blog guide pages are Korean-only editorial pages outside the locale registry.
   // Their rendered coverage lives in scripts/blog-qa.mjs, which runs against a built server.
-  const coveredPages = new Set(['app/(root)/page.tsx', 'app/[locale]/page.tsx', 'app/[locale]/fixes/page.tsx', 'app/[locale]/fixes/[slug]/page.tsx', 'app/[locale]/radar/page.tsx', 'app/(blog)/blog/page.tsx', 'app/(blog)/blog/[slug]/page.tsx', 'app/(blog)/blog/category/[slug]/page.tsx']);
+  const coveredPages = new Set(['app/(root)/page.tsx', 'app/[locale]/page.tsx', 'app/[locale]/fixes/page.tsx', 'app/[locale]/fixes/[slug]/page.tsx', 'app/[locale]/radar/page.tsx', 'app/(blog)/blog/page.tsx', 'app/(blog)/blog/[slug]/page.tsx', 'app/(blog)/blog/category/[slug]/page.tsx',
+  // 2026-12-15: 법적 문서는 본문을 lib/legal-docs.ts 데이터로만 그린다. 화면 문구 게이트는
+  // 그 데이터 파일을 검사하고, 두 표준 경로(/(root)/privacy·terms)는 언어별 문서로 넘기는 페이지만 있다.
+  'app/[locale]/privacy/page.tsx', 'app/[locale]/terms/page.tsx', 'app/(root)/privacy/page.tsx', 'app/(root)/terms/page.tsx']);
   for (const file of [...files('app'), ...files('components'), ...files('lib')]) {
     if (file.startsWith('app/') && /\/page\.[jt]sx?$/.test(file) && !coveredPages.has(file)) findings.push({file,cause:'MISSING_UI_COVERAGE',detail:'Add a rendered locale scenario before registering this new page.'});
     const source = ts.createSourceFile(file, readFileSync(file, 'utf8'), ts.ScriptTarget.Latest, true, file.endsWith('.tsx') ? ts.ScriptKind.TSX : file.endsWith('.jsx') ? ts.ScriptKind.JSX : /\.[cm]?ts$/.test(file) ? ts.ScriptKind.TS : ts.ScriptKind.JS);

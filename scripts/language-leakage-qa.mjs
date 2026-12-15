@@ -136,8 +136,10 @@ try {
       }
       await page.locator('.category-card').first().click();
       await check('Categories',[{selector:'#input-notice',key:'categoryPending',expected:t.categoryPending}]);
-      for (const id of ['community-info','privacy','terms']) {
-        await page.locator(`#${id} summary`).click(); await check(id);
+      await page.locator('#community-info summary').click(); await check('community-info');
+      // 2026-12-15: 개인정보·약관은 접히는 안내문이 아니라 문서 페이지 링크다(있음·주소만 확인).
+      for (const key of ['privacy','terms']) {
+        assert.equal(await page.locator(`.footer-navigation a[href$="/${key}"]`).count() > 0, true, `footer ${key} link`);
       }
       const summary=page.locator('.header .language-selector > summary');
       if (!(await summary.evaluate(element=>element.parentElement.open))) await summary.click();

@@ -104,6 +104,7 @@ export const blogChrome = {
   brandHref: "/en",
   brandLabel: "FIX WORLD home",
   navLabel: "가이드 메뉴",
+  legalLabel: "약관과 개인정보",
   nav: [
     { href: "/blog", label: "가이드" },
     { href: "/ko/fixes", label: "오류 해결 DB" },

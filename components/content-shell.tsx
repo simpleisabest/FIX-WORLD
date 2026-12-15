@@ -1,8 +1,10 @@
 import type { Locale } from "@/lib/i18n";
+import Link from "next/link";
 import { brandConfig } from "@/lib/brand-config";
 import type { Messages } from "@/lib/messages";
 import { Brand } from "./brand";
 import { ShareButton } from "./share-button";
+import { ThemeToggle } from "./theme-toggle";
 import { shareTextFor } from "@/lib/share-copy";
 import { FamilyGrid } from "./family-grid";
 import { LanguageSelector } from "./language-selector";
@@ -16,6 +18,7 @@ export function ContentHeader({ locale, t }: { locale: Locale; t: Messages }) {
         <div className="header__actions">
           <LanguageSelector locale={locale} label={t.language} universal={t.universal} sourceTitle={t.title} />
           <ShareButton label={t.share.label} copied={t.share.copied} failed={t.share.failed} title={t.title} text={shareTextFor(locale)} />
+          <ThemeToggle label={t.theme.label} />
         </div>
       </div>
     </header>
@@ -39,14 +42,8 @@ export function ContentFooter({ t, locale }: { t: Messages; locale: string }) {
           </p>
         </div>
         <nav className="footer-navigation" aria-label={t.footerNavigation}>
-          <details id="privacy">
-            <summary>{t.footer[4]}</summary>
-            <p>{t.privacy}</p>
-          </details>
-          <details id="terms">
-            <summary>{t.footer[5]}</summary>
-            <p>{t.terms}</p>
-          </details>
+          <Link href={`/${locale}/privacy`}>{t.footer[4]}</Link>
+          <Link href={`/${locale}/terms`}>{t.footer[5]}</Link>
         </nav>
       </div>
       <div className="container footer__bottom">

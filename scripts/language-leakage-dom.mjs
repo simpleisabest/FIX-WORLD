@@ -14,7 +14,7 @@ export function homepageRules(locale) {
     ['.safety-card__content .section-kicker','safetyEyebrow'], ['.safety-card__content h2','safetyTitle'], ['.safety-card__content .section-description','safetyBody'],
     ['#method .section-kicker','methodEyebrow'], ['#method h2','methodTitle'], ['.success-card .section-kicker','successEyebrow'], ['.success-card h2','successTitle'],
     ['.success-card .section-description','successBody'], ['.success-empty > span','successBadge'], ['.footer__intro','footerIntro'],
-    ['.footer-navigation','footerNavigation'], ['#community-info p','community'], ['#privacy p','privacy'], ['#terms p','terms'],
+    ['.footer-navigation','footerNavigation'], ['#community-info p','community'],
   ]) add(selector, key, key === 'trustLabel' || key === 'footerNavigation' ? 'aria-label' : undefined);
   add('#problem-search', 'placeholder', 'placeholder');
   array('.desktop-nav a', 'nav'); array('.quick-inputs__grid button', 'quick'); array('.category-card', 'categoryNames');
@@ -23,6 +23,9 @@ export function homepageRules(locale) {
     rules.push({selector:'.trust-item h2',index,key:`trust.${index}.0`,expected:heading},{selector:'.trust-item p',index,key:`trust.${index}.1`,expected:body});
   });
   t.footer.slice(0, 6).forEach((text, index) => { rules.push({selector:'.footer-navigation > a, .footer-navigation > details > summary',index,key:`footer.${index}`,expected:text}); });
+  // 약관·개인정보는 접히는 안내문이 아니라 자기 주소를 가진 문서 페이지로 간다(2026-12-15).
+  rules.push({selector:'.footer-navigation a[href$="/privacy"]',key:'footer.4',expected:t.footer[4]},
+    {selector:'.footer-navigation a[href$="/terms"]',key:'footer.5',expected:t.footer[5]});
   rules.push({selector:'.footer__contact',key:'contactLabel',expected:`${t.contactLabel}: ${contactEmail}`},
     {selector:'.footer__contact-link',key:'contactLabel',attribute:'aria-label',expected:`${t.contactLabel}: ${contactEmail}`},
     {selector:'.footer__legal',key:'copyright',expected:`© ${new Date().getFullYear()} ${t.copyright}`});

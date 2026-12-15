@@ -10,6 +10,7 @@ import { ServiceWorkerRegistration } from "@/components/service-worker";
 import { TopBanner } from "@/components/top-banner";
 import { bannerLocaleFor } from "@/lib/top-banner-locale";
 import operatorData from "@/lib/operator.json";
+import { THEME_SCRIPT } from "@/lib/theme-script";
 import "../globals.css";
 
 export const metadata: Metadata = {
@@ -36,10 +37,12 @@ export default async function LocaleLayout({ children, params }: Readonly<{ chil
     "@graph": [operatorData.organization, { ...operatorData.website, inLanguage: locale }],
   };
   return (
-    <html lang={locale} dir={localeInfo[locale].direction} translate="no">
+    <html lang={locale} dir={localeInfo[locale].direction} translate="no" suppressHydrationWarning>
       <head>
         {/* 비자이토 통계 허브 — 방문·이탈 집계(stats.bizaito.com). 쿠키·개인정보 없음. */}
         <script async src="https://stats.bizaito.com/t.js" data-site="fix" />
+        {/* biome-ignore lint/security/noDangerouslySetInnerHtml: 저장된 테마를 복원하는 고정 문자열이며 외부 입력이 들어가지 않는다. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body>
         {bannerLocale ? <TopBanner lang={bannerLocale} /> : null}

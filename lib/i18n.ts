@@ -36,6 +36,17 @@ export const languageAlternates = Object.fromEntries([
   ...locales.map((locale) => [locale, `/${locale}`]),
   ["x-default", `/${defaultLocale}`],
 ]);
+/**
+ * 같은 하위 경로(예: privacy)의 로케일별 주소표. canonical·hreflang을 만들 때 쓴다.
+ * 언어 선택기는 홈(`/{locale}`)으로 가고, 문서는 자기 언어 주소로 간다.
+ */
+export function localePathAlternates(path: string) {
+  return Object.fromEntries([
+    ...locales.map((locale) => [locale, `/${locale}/${path}`] as const),
+    ["x-default", `/${defaultLocale}/${path}`] as const,
+  ]);
+}
+
 export function isImplementedLocale(value: string): value is Locale {
   return Object.hasOwn(localeInfo, value);
 }
