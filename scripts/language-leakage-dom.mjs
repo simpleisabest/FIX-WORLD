@@ -90,7 +90,7 @@ export function renderedFindings(locale, snapshot) {
     const expected = Object.entries(localeInfo).map(([code,info])=>({lang:code,dir:info.direction,href:`/${code}`,text:info.name,current:code===locale?'page':null}));
     if (JSON.stringify(selector.options) !== JSON.stringify(expected)) record('ROUTING_ERROR','','language native name/code/active mapping');
   }
-  for (const [field, expected] of Object.entries({title:`${t.question} | FIX WORLD™`,description:t.seoDescription,ogTitle:`${t.question} | FIX WORLD™`,ogDescription:t.eyebrow})) {
+  for (const [field, expected] of Object.entries({title:`${t.question} | FIX WORLD™`,description:t.seoDescription,ogTitle:`${t.question} | FIX WORLD™`,ogDescription:t.seoDescription})) {
     if (normalize(snapshot[field] ?? '') !== normalize(expected)) record('METADATA_ERROR',snapshot[field],field);
   }
   for (const item of snapshot.bindings) if (normalize(item.actual ?? '') !== normalize(item.expected)) {
@@ -100,6 +100,9 @@ export function renderedFindings(locale, snapshot) {
     // Operator identity (lib/operator.json) is legal disclosure, not translatable UI copy:
     // the Korean form on /ko and the English form elsewhere are both fixed by the representative.
     if (item.locator === 'p.footer__operator-line') continue;
+    // 상단 공지 배너(components/top-banner.tsx + lib/top-banner-locale.ts)는 운영 공지 문장이라
+    // 번역 사전의 UI 문구가 아니다. 로케일마다 검토된 한 문장을 그대로 쓰므로 배너 안쪽은 건너뛴다.
+    if (item.locator.includes('bzt-banner')) continue;
     let text = normalize(item.text);
     if (item.code && catalogue.some(language => language.code === text)) continue;
     const native = catalogue.find(language => language.code === item.lang && language.nativeName === text);
@@ -135,8 +138,8 @@ export async function waitForLocaleRender(page, locale) {
     && document.title === expected.title
     && document.querySelector('meta[name=description]')?.content === expected.description
     && document.querySelector('meta[property="og:title"]')?.content === expected.title
-    && document.querySelector('meta[property="og:description"]')?.content === expected.eyebrow,
-  {locale,title:`${t.question} | FIX WORLD™`,description:t.seoDescription,eyebrow:t.eyebrow}, {timeout:5000});
+    && document.querySelector('meta[property="og:description"]')?.content === expected.description,
+  {locale,title:`${t.question} | FIX WORLD™`,description:t.seoDescription}, {timeout:5000});
 }
 
 // Content routes carry approved knowledge text that is not UI copy. The checks
@@ -209,6 +212,7 @@ export function contentPageFindings(locale, snapshot, { url, allowed = [] }) {
     // Operator identity (lib/operator.json) is legal disclosure, not translatable UI copy:
     // the Korean form on /ko and the English form elsewhere are both fixed by the representative.
     if (item.locator === 'p.footer__operator-line') continue;
+    if (item.locator.includes('bzt-banner')) continue;
     let text = normalize(item.text);
     const native = catalogue.find((language) => language.code === item.lang && language.nativeName === text);
     if (native && (item.option || item.summary && item.lang === locale)) continue;
