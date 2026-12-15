@@ -42,7 +42,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       locale: "ko_KR",
       publishedTime: isoDate(post.publishedAt),
       modifiedTime: isoDate(post.reviewedAt),
+      // 글마다 자기 그림을 공유 카드로 내보낸다(상위 로고 대신 이 글의 주제).
+      images: [{ url: post.image.src, width: 1200, height: 630, alt: post.image.alt || post.title }],
     },
+    twitter: { card: "summary_large_image", title: post.title, description: post.description, images: [post.image.src] },
   };
 }
 

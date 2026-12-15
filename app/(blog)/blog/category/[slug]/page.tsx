@@ -23,7 +23,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: category.description,
       siteName: blogChrome.siteName,
       locale: "ko_KR",
+      images: [{ url: "/brand/og-fixworld.png", width: 1200, height: 630, alt: blogChrome.siteName }],
     },
+    twitter: { card: "summary_large_image", title: guideCategorySocialTitle(category.name), description: category.description, images: ["/brand/og-fixworld.png"] },
   };
 }
 

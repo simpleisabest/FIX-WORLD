@@ -9,7 +9,16 @@ export const metadata: Metadata = {
   title: { absolute: blogChrome.titleDefault },
   description: blogChrome.indexLead,
   alternates: { canonical: "/blog" },
-  openGraph: { type: "website", url: "/blog", title: blogChrome.titleDefault, description: blogChrome.indexLead, siteName: blogChrome.siteName, locale: "ko_KR" },
+  openGraph: {
+    type: "website",
+    url: "/blog",
+    title: blogChrome.titleDefault,
+    description: blogChrome.indexLead,
+    siteName: blogChrome.siteName,
+    locale: "ko_KR",
+    images: [{ url: "/brand/og-fixworld.png", width: 1200, height: 630, alt: blogChrome.siteName }],
+  },
+  twitter: { card: "summary_large_image", title: blogChrome.titleDefault, description: blogChrome.indexLead, images: ["/brand/og-fixworld.png"] },
 };
 
 function readableDate(date: string) {
