@@ -37,6 +37,10 @@ export default async function LocaleLayout({ children, params }: Readonly<{ chil
   };
   return (
     <html lang={locale} dir={localeInfo[locale].direction} translate="no">
+      <head>
+        {/* 비자이토 통계 허브 — 방문·이탈 집계(stats.bizaito.com). 쿠키·개인정보 없음. */}
+        <script async src="https://stats.bizaito.com/t.js" data-site="fix" />
+      </head>
       <body>
         {bannerLocale ? <TopBanner lang={bannerLocale} /> : null}
         <JsonLd data={structuredData} />

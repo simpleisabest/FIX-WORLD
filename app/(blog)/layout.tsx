@@ -32,6 +32,10 @@ export const metadata: Metadata = {
 export default function BlogLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="ko">
+      <head>
+        {/* 비자이토 통계 허브 — 방문·이탈 집계(stats.bizaito.com). 쿠키·개인정보 없음. */}
+        <script async src="https://stats.bizaito.com/t.js" data-site="fix" />
+      </head>
       <body>
         <div className="blog-shell">
           <header className="blog-header">
