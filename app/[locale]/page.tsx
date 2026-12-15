@@ -15,7 +15,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: { absolute: `${t.question} | FIX WORLD™` },
     description: t.seoDescription,
     alternates: { canonical: `/${locale}`, languages: languageAlternates },
-    openGraph: { type: "website", locale: localeInfo[locale].og, alternateLocale: locales.filter((value) => value !== locale).map((value) => localeInfo[value].og), url: `/${locale}`, title: `${t.question} | FIX WORLD™`, description: t.eyebrow, siteName: "FIX WORLD™" },
+    openGraph: { type: "website", locale: localeInfo[locale].og, alternateLocale: locales.filter((value) => value !== locale).map((value) => localeInfo[value].og), url: `/${locale}`, title: `${t.question} | FIX WORLD™`, description: t.seoDescription, siteName: "FIX WORLD™", images: [{ url: "/brand/og-fixworld.png", width: 1200, height: 630, alt: `${t.question} | FIX WORLD™` }] },
+    twitter: { card: "summary_large_image", title: `${t.question} | FIX WORLD™`, description: t.seoDescription, images: ["/brand/og-fixworld.png"] },
   };
 }
 export default async function LocalePage({ params }: PageProps) {

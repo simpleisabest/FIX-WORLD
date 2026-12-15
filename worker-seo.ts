@@ -26,16 +26,15 @@ export default {
     const headers = new Headers(response.headers);
     headers.set("strict-transport-security", HSTS);
 
-    // 공개 HTML 문서만 공용 캐시에 태운다. Next가 no-store/private 를 준 화면은 그대로 둔다.
+    // 공개 HTML 문서만 공용 캐시에 태운다. 로그인·개인화 응답(set-cookie)은 그대로 둔다.
     const contentType = headers.get("content-type") ?? "";
-    const cacheControl = (headers.get("cache-control") ?? "").toLowerCase();
+    const pathname = new URL(request.url).pathname;
     if (
       request.method === "GET" &&
       response.status === 200 &&
       contentType.includes("text/html") &&
       !response.headers.has("set-cookie") &&
-      !cacheControl.includes("no-store") &&
-      !cacheControl.includes("private")
+      !pathname.startsWith("/api")
     ) {
       headers.set("cache-control", PUBLIC_HTML_CACHE);
     }
