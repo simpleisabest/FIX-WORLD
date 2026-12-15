@@ -13,16 +13,28 @@ import { adsenseAccountMeta } from "@/lib/ad-config";
 import { ShareButton } from "@/components/share-button";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { shareTextFor } from "@/lib/share-copy";
-import { GOOGLE_SITE_VERIFICATION } from "@/lib/brand-metadata";
+import { brandMetadata, GOOGLE_SITE_VERIFICATION } from "@/lib/brand-metadata";
 import { THEME_SCRIPT } from "@/lib/theme-script";
 
 export const metadata: Metadata = {
+  ...brandMetadata,
   metadataBase: new URL("https://fixworld.app"),
   title: { default: blogChrome.titleDefault, template: blogChrome.titleTemplate },
   description: blogChrome.indexLead,
   applicationName: blogChrome.siteName,
   formatDetection: { email: false, address: false, telephone: false },
   other: { google: "notranslate", ...adsenseAccountMeta },
+  // 가이드도 카톡·문자로 공유되고 홈 화면에 설치될 수 있어야 한다(로케일 화면과 같은 규격).
+  openGraph: {
+    type: "website",
+    siteName: blogChrome.siteName,
+    locale: "ko_KR",
+    url: "/blog",
+    title: blogChrome.indexTitle,
+    description: blogChrome.indexLead,
+    images: [{ url: "/brand/og-fixworld.png", width: 1200, height: 630, alt: blogChrome.siteName }],
+  },
+  twitter: { card: "summary_large_image", title: blogChrome.indexTitle, description: blogChrome.indexLead, images: ["/brand/og-fixworld.png"] },
   verification: { google: GOOGLE_SITE_VERIFICATION },
   // The guide section is published for search and answer-engine inflow (owner brief, 2026-12-05).
   // The rest of FIX WORLD keeps its existing preview noindex policy; see lib/content/blog.ts.
