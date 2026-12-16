@@ -188,7 +188,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "한글 OCR이 잘 되는 조건과, 결과를 확인하는 순서를 다뤄요.",
     ],
     keywords: ["PDF OCR", "한글 OCR", "스캔 PDF", "검색 가능한 PDF"],
-    posts: ["scan-pdf-korean-ocr"],
+    posts: ["scan-pdf-korean-ocr", "scan-pdf-file-too-large"],
   },
   {
     slug: "wifi-internet",
