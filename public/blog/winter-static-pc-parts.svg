@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t">
+  <title id="t">정전기 방지 작업 순서</title>
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#111827">
+    <text x="80" y="96" font-size="40" font-weight="700">정전기 방지 순서</text>
+    <text x="80" y="140" font-size="22" fill="#4b5563">전원 차단 → 전하 방전 → 같은 전위 유지 → 부품은 봉투 위에서</text>
+    <g font-size="23">
+      <rect x="80" y="210" width="240" height="120" rx="14" fill="#eff6ff" stroke="#bfdbfe"/>
+      <text x="104" y="258">1. 전원 케이블 뽑기</text>
+      <text x="104" y="292" fill="#4b5563" font-size="19">전원 버튼 5초 눌러</text>
+      <text x="104" y="316" fill="#4b5563" font-size="19">잔류 전기 제거</text>
+
+      <rect x="350" y="210" width="240" height="120" rx="14" fill="#eff6ff" stroke="#bfdbfe"/>
+      <text x="374" y="258">2. 금속부 접촉</text>
+      <text x="374" y="292" fill="#4b5563" font-size="19">섀시·수도관에 손</text>
+      <text x="374" y="316" fill="#4b5563" font-size="19">전하 먼저 빼기</text>
+
+      <rect x="620" y="210" width="240" height="120" rx="14" fill="#eff6ff" stroke="#bfdbfe"/>
+      <text x="644" y="258">3. 작업 중 유지</text>
+      <text x="644" y="292" fill="#4b5563" font-size="19">섀시에 자주 손 대기</text>
+      <text x="644" y="316" fill="#4b5563" font-size="19">스트랩은 금속에</text>
+
+      <rect x="890" y="210" width="230" height="120" rx="14" fill="#eff6ff" stroke="#bfdbfe"/>
+      <text x="914" y="258">4. 부품 취급</text>
+      <text x="914" y="292" fill="#4b5563" font-size="19">방지 봉투 위에서</text>
+      <text x="914" y="316" fill="#4b5563" font-size="19">카펫에 두지 않기</text>
+    </g>
+    <text x="80" y="430" font-size="23" fill="#374151">겨울에는 실내 습도가 낮아 같은 동작에서도 전하가 더 많이 쌓입니다.</text>
+    <text x="80" y="470" font-size="23" fill="#374151">작업대는 나무·타일이 안전하고, 합성 소재 바닥은 피하는 편이 좋습니다.</text>
+    <text x="80" y="540" font-size="19" fill="#6b7280">부품별 취급 기준은 제조사 문서를 확인하세요. 이 도해는 일반적인 작업 순서입니다.</text>
+  </g>
+</svg>
