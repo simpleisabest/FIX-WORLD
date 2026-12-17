@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T20:55:03.868Z",
+  "generatedAt": "2026-12-17T20:24:40.043Z",
   "timezone": "UTC",
   "policy": {
     "retentionDays": 180,
@@ -15,7 +15,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:03.886Z",
+      "checkedAt": "2026-12-17T20:24:40.054Z",
       "itemCount": 6
     },
     {
@@ -26,7 +26,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:05.993Z",
+      "checkedAt": "2026-12-17T20:24:41.392Z",
       "itemCount": 6
     },
     {
@@ -37,7 +37,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:07.031Z",
+      "checkedAt": "2026-12-17T20:24:42.363Z",
       "itemCount": 0
     },
     {
@@ -48,7 +48,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:09.225Z",
+      "checkedAt": "2026-12-17T20:24:44.779Z",
       "itemCount": 0
     },
     {
@@ -59,8 +59,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:10.433Z",
-      "itemCount": 5
+      "checkedAt": "2026-12-17T20:24:45.666Z",
+      "itemCount": 6
     },
     {
       "id": "vllm-releases",
@@ -70,7 +70,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:11.466Z",
+      "checkedAt": "2026-12-17T20:24:46.908Z",
       "itemCount": 6
     },
     {
@@ -81,7 +81,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:12.467Z",
+      "checkedAt": "2026-12-17T20:24:47.882Z",
       "itemCount": 6
     },
     {
@@ -92,7 +92,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:15.544Z",
+      "checkedAt": "2026-12-17T20:24:48.743Z",
       "itemCount": 6
     },
     {
@@ -103,7 +103,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:16.481Z",
+      "checkedAt": "2026-12-17T20:24:49.697Z",
       "itemCount": 6
     },
     {
@@ -114,7 +114,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:17.412Z",
+      "checkedAt": "2026-12-17T20:24:50.764Z",
       "itemCount": 2
     },
     {
@@ -125,7 +125,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Apple publishes this status JSON for the system status page; we keep service name, state, start time and the status page permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:18.202Z",
+      "checkedAt": "2026-12-17T20:24:51.790Z",
       "itemCount": 6
     },
     {
@@ -136,7 +136,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:18.981Z",
+      "checkedAt": "2026-12-17T20:24:52.705Z",
       "itemCount": 0
     },
     {
@@ -147,7 +147,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Google publishes this incident JSON for the status dashboard; we keep the incident description, window, state and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:19.831Z",
+      "checkedAt": "2026-12-17T20:24:53.542Z",
       "itemCount": 6
     },
     {
@@ -158,7 +158,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:20.725Z",
+      "checkedAt": "2026-12-17T20:24:54.406Z",
       "itemCount": 6
     },
     {
@@ -169,7 +169,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:21.536Z",
+      "checkedAt": "2026-12-17T20:24:55.393Z",
       "itemCount": 6
     },
     {
@@ -180,7 +180,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:22.587Z",
+      "checkedAt": "2026-12-17T20:24:56.814Z",
       "itemCount": 6
     },
     {
@@ -191,7 +191,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:24.520Z",
+      "checkedAt": "2026-12-17T20:24:59.334Z",
       "itemCount": 6
     },
     {
@@ -202,7 +202,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:25.450Z",
+      "checkedAt": "2026-12-17T20:25:00.263Z",
       "itemCount": 0
     },
     {
@@ -213,7 +213,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:26.370Z",
+      "checkedAt": "2026-12-17T20:25:01.220Z",
       "itemCount": 6
     },
     {
@@ -224,7 +224,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:27.306Z",
+      "checkedAt": "2026-12-17T20:25:04.085Z",
       "itemCount": 6
     },
     {
@@ -235,7 +235,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:28.149Z",
+      "checkedAt": "2026-12-17T20:25:05.276Z",
       "itemCount": 6
     },
     {
@@ -246,7 +246,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:29.010Z",
+      "checkedAt": "2026-12-17T20:25:06.260Z",
       "itemCount": 6
     },
     {
@@ -257,7 +257,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:30.128Z",
+      "checkedAt": "2026-12-17T20:25:07.455Z",
       "itemCount": 6
     },
     {
@@ -268,7 +268,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:31.507Z",
+      "checkedAt": "2026-12-17T20:25:08.785Z",
       "itemCount": 6
     },
     {
@@ -279,7 +279,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "kernel.org publishes this release feed for mirrors and readers; we keep the release name, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:32.959Z",
+      "checkedAt": "2026-12-17T20:25:10.662Z",
       "itemCount": 1
     },
     {
@@ -290,7 +290,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:33.713Z",
+      "checkedAt": "2026-12-17T20:25:11.424Z",
       "itemCount": 3
     },
     {
@@ -301,7 +301,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:34.671Z",
+      "checkedAt": "2026-12-17T20:25:12.410Z",
       "itemCount": 6
     },
     {
@@ -312,7 +312,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official release blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:35.592Z",
+      "checkedAt": "2026-12-17T20:25:13.297Z",
       "itemCount": 6
     },
     {
@@ -323,7 +323,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official project blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:36.714Z",
+      "checkedAt": "2026-12-17T20:25:14.588Z",
       "itemCount": 0
     },
     {
@@ -334,7 +334,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official project blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:38.101Z",
+      "checkedAt": "2026-12-17T20:25:15.646Z",
       "itemCount": 6
     },
     {
@@ -345,7 +345,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official platform blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:39.421Z",
+      "checkedAt": "2026-12-17T20:25:16.972Z",
       "itemCount": 6
     },
     {
@@ -356,7 +356,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official developer news feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:40.809Z",
+      "checkedAt": "2026-12-17T20:25:18.205Z",
       "itemCount": 4
     },
     {
@@ -367,7 +367,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:42.126Z",
+      "checkedAt": "2026-12-17T20:25:19.471Z",
       "itemCount": 2
     },
     {
@@ -378,7 +378,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:43.110Z",
+      "checkedAt": "2026-12-17T20:25:20.396Z",
       "itemCount": 0
     },
     {
@@ -389,7 +389,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:43.953Z",
+      "checkedAt": "2026-12-17T20:25:21.230Z",
       "itemCount": 4
     },
     {
@@ -400,7 +400,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:45.269Z",
+      "checkedAt": "2026-12-17T20:25:22.464Z",
       "itemCount": 3
     },
     {
@@ -411,7 +411,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:46.192Z",
+      "checkedAt": "2026-12-17T20:25:23.389Z",
       "itemCount": 0
     },
     {
@@ -422,8 +422,8 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:47.102Z",
-      "itemCount": 5
+      "checkedAt": "2026-12-17T20:25:24.305Z",
+      "itemCount": 6
     },
     {
       "id": "openpilot-releases",
@@ -433,7 +433,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:47.999Z",
+      "checkedAt": "2026-12-17T20:25:25.183Z",
       "itemCount": 2
     },
     {
@@ -444,7 +444,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:48.926Z",
+      "checkedAt": "2026-12-17T20:25:26.191Z",
       "itemCount": 0
     },
     {
@@ -455,7 +455,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:50.047Z",
+      "checkedAt": "2026-12-17T20:25:27.404Z",
       "itemCount": 6
     },
     {
@@ -466,7 +466,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:51.022Z",
+      "checkedAt": "2026-12-17T20:25:28.342Z",
       "itemCount": 6
     },
     {
@@ -477,7 +477,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:51.804Z",
+      "checkedAt": "2026-12-17T20:25:29.175Z",
       "itemCount": 3
     },
     {
@@ -488,7 +488,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:52.785Z",
+      "checkedAt": "2026-12-17T20:25:30.329Z",
       "itemCount": 0
     },
     {
@@ -499,7 +499,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:54.733Z",
+      "checkedAt": "2026-12-17T20:25:31.352Z",
       "itemCount": 5
     },
     {
@@ -510,7 +510,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text. Pre-release builds are read too because this maker publishes its firmware only as pre-releases.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:55.625Z",
+      "checkedAt": "2026-12-17T20:25:32.346Z",
       "itemCount": 3
     },
     {
@@ -521,7 +521,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text. Pre-release builds are read too because this maker publishes its firmware only as pre-releases.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:57.478Z",
+      "checkedAt": "2026-12-17T20:25:33.970Z",
       "itemCount": 5
     },
     {
@@ -532,7 +532,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:58.374Z",
+      "checkedAt": "2026-12-17T20:25:34.951Z",
       "itemCount": 1
     },
     {
@@ -543,7 +543,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text. Pre-release builds are read too because this maker publishes its firmware only as pre-releases.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:55:59.321Z",
+      "checkedAt": "2026-12-17T20:25:35.874Z",
       "itemCount": 5
     },
     {
@@ -554,7 +554,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:56:00.274Z",
+      "checkedAt": "2026-12-17T20:25:36.890Z",
       "itemCount": 6
     },
     {
@@ -565,7 +565,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:56:01.371Z",
+      "checkedAt": "2026-12-17T20:25:38.159Z",
       "itemCount": 6
     },
     {
@@ -576,7 +576,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:56:02.562Z",
+      "checkedAt": "2026-12-17T20:25:39.349Z",
       "itemCount": 4
     },
     {
@@ -587,25 +587,55 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official exploited-vulnerability catalogue; we keep the CVE id, vendor/product, date added and NVD permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-16T20:56:03.481Z",
+      "checkedAt": "2026-12-17T20:25:40.555Z",
       "itemCount": 6
     }
   ],
   "items": [
     {
-      "id": "33a16c76e4489e8a",
+      "id": "4513ae14c828de8c",
       "source": "cloudflare-status",
       "publisher": "Cloudflare",
       "category": "network",
       "kind": "incident",
-      "title": "HKG (Hong Kong) on 2026-12-16",
-      "url": "https://www.cloudflarestatus.com/incidents/tolvqiao2qz4",
+      "title": "MNL (Manila) on 2026-12-17",
+      "url": "https://www.cloudflarestatus.com/incidents/3j39t7vna3py",
       "status": "ongoing",
       "severity": "incident",
       "lang": "en",
-      "publishedAt": "2026-12-16T16:30:17.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T16:30:17.000Z"
+      "publishedAt": "2026-12-17T18:30:19.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T18:30:19.000Z"
+    },
+    {
+      "id": "1a4bf652b96b3bf2",
+      "source": "cloudflare-status",
+      "publisher": "Cloudflare",
+      "category": "network",
+      "kind": "incident",
+      "title": "Increased HTTP Response Times",
+      "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+      "status": "ongoing",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-12-17T17:15:05.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T17:15:05.000Z"
+    },
+    {
+      "id": "28786d37f47aef35",
+      "source": "cloudflare-status",
+      "publisher": "Cloudflare",
+      "category": "network",
+      "kind": "incident",
+      "title": "Network Performance Issues in Asia Pacific",
+      "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
+      "status": "ongoing",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-12-17T12:52:27.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T12:52:27.000Z"
     },
     {
       "id": "8257dc8149ca77a5",
@@ -615,21 +645,6 @@
       "kind": "incident",
       "title": "ICN (Seoul) on 2026-12-16",
       "url": "https://www.cloudflarestatus.com/incidents/i9658dwv8lvf",
-      "status": "ongoing",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-12-16T16:00:26.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T16:00:26.000Z"
-    },
-    {
-      "id": "968a3212c9836c82",
-      "source": "cloudflare-status",
-      "publisher": "Cloudflare",
-      "category": "network",
-      "kind": "incident",
-      "title": "HKG (Hong Kong) on 2026-12-16",
-      "url": "https://www.cloudflarestatus.com/incidents/m1tpmxrk2vri",
       "status": "ongoing",
       "severity": "incident",
       "lang": "en",
@@ -743,19 +758,49 @@
       "updatedAt": "2026-12-09T00:37:00.000Z"
     },
     {
-      "id": "89d62403e56e869d",
-      "source": "cloudflare-status",
-      "publisher": "Cloudflare",
-      "category": "network",
+      "id": "801675a9862a5d28",
+      "source": "github-status",
+      "publisher": "GitHub",
+      "category": "cloud",
       "kind": "incident",
-      "title": "Elevated write errors for R2 Object Storage",
-      "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
+      "title": "Incident with GitHub Services",
+      "url": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
       "status": "resolved",
       "severity": "incident",
       "lang": "en",
-      "publishedAt": "2026-12-16T19:45:38.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T19:45:38.000Z"
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T16:00:00.000Z"
+    },
+    {
+      "id": "2b9b9a42ab31ec8c",
+      "source": "epic-status",
+      "publisher": "Epic Games",
+      "category": "game",
+      "kind": "incident",
+      "title": "Fortnite: Downtime for v44.10 Update",
+      "url": "https://status.epicgames.com/incidents/c3k5xm2ktddk",
+      "status": "resolved",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-12-17T10:47:17.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T10:47:17.000Z"
+    },
+    {
+      "id": "bc3ff9bd4a5a8792",
+      "source": "github-status",
+      "publisher": "GitHub",
+      "category": "cloud",
+      "kind": "incident",
+      "title": "Disruption with some GitHub services due to Docker outage",
+      "url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
+      "status": "resolved",
+      "severity": "outage",
+      "lang": "en",
+      "publishedAt": "2026-12-16T21:48:33.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-16T21:48:33.000Z"
     },
     {
       "id": "11eba4c3bc44a9ce",
@@ -968,21 +1013,6 @@
       "updatedAt": "2026-12-08T00:33:59.351Z"
     },
     {
-      "id": "32f6bd231ec15e7d",
-      "source": "github-status",
-      "publisher": "GitHub",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Disruption with GitHub Actions",
-      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-      "status": "resolved",
-      "severity": "outage",
-      "lang": "en",
-      "publishedAt": "2026-12-07T20:09:21.000Z",
-      "firstSeen": "2026-12-08",
-      "updatedAt": "2026-12-07T20:09:21.000Z"
-    },
-    {
       "id": "0a68140190e824b5",
       "source": "anthropic-status",
       "publisher": "Anthropic",
@@ -1071,21 +1101,6 @@
       "publishedAt": "2026-12-04T12:30:07.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-12-04T12:30:07.000Z"
-    },
-    {
-      "id": "3acb756042672fe2",
-      "source": "github-status",
-      "publisher": "GitHub",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Incident with Actions",
-      "url": "https://www.githubstatus.com/incidents/v78mpshn6902",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-12-04T02:30:11.000Z",
-      "firstSeen": "2026-12-05",
-      "updatedAt": "2026-12-04T02:30:11.000Z"
     },
     {
       "id": "873ae09a258b0152",
@@ -1311,21 +1326,6 @@
       "publishedAt": "2026-11-17T01:00:31.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-11-17T01:00:31.000Z"
-    },
-    {
-      "id": "ca989b28f9201bb9",
-      "source": "epic-status",
-      "publisher": "Epic Games",
-      "category": "game",
-      "kind": "incident",
-      "title": "EOS Easy Anti-Cheat Issue",
-      "url": "https://status.epicgames.com/incidents/yflbq40410k3",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-11-14T19:00:00.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-11-14T19:00:00.000Z"
     },
     {
       "id": "a85d2254a782d308",
@@ -1733,6 +1733,474 @@
       "updatedAt": "2026-06-24T21:54:59.000Z"
     },
     {
+      "id": "8e71abcb7b8f8fa1",
+      "source": "supabase-status",
+      "publisher": "Supabase",
+      "category": "cloud",
+      "kind": "incident",
+      "title": "Intermittent 526 errors when connecting to projects",
+      "url": "https://status.supabase.com//incidents/01MA2MY02WW2GZ7M24PQFCYJSC",
+      "status": "notice",
+      "severity": "degraded",
+      "lang": "en",
+      "publishedAt": "2026-12-17T19:49:50.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T19:49:50.000Z"
+    },
+    {
+      "id": "cc263dd2b0939a87",
+      "source": "openai-status",
+      "publisher": "OpenAI",
+      "category": "ai",
+      "kind": "incident",
+      "title": "Elevated errors with ChatGPT conversations",
+      "url": "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+      "status": "notice",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-12-17T18:25:41.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T18:25:41.000Z"
+    },
+    {
+      "id": "4bc5612819efd6fb",
+      "source": "supabase-status",
+      "publisher": "Supabase",
+      "category": "cloud",
+      "kind": "incident",
+      "title": "Delayed project operations in EU regions",
+      "url": "https://status.supabase.com//incidents/01MA1W338ZY39240D1MZ6A67RX",
+      "status": "notice",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-12-17T16:29:26.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T16:29:26.000Z"
+    },
+    {
+      "id": "89eb1dbf1d5e348d",
+      "source": "ubuntu-usn",
+      "publisher": "Ubuntu",
+      "category": "os",
+      "kind": "update",
+      "title": "USN-9879-1: Qt vulnerabilities",
+      "url": "https://ubuntu.com/security/notices/USN-9879-1",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T14:51:54.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T14:51:54.000Z"
+    },
+    {
+      "id": "4dc0c3ab1c54d245",
+      "source": "ubuntu-usn",
+      "publisher": "Ubuntu",
+      "category": "os",
+      "kind": "update",
+      "title": "USN-9880-1: Qt vulnerabilities",
+      "url": "https://ubuntu.com/security/notices/USN-9880-1",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T14:30:55.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T14:30:55.000Z"
+    },
+    {
+      "id": "a339664d02873a74",
+      "source": "webkit-blog",
+      "publisher": "WebKit",
+      "category": "browser",
+      "kind": "update",
+      "title": "Threaded Animations in Safari 27.3",
+      "url": "https://webkit.org/blog/18684/threaded-animations-in-safari-27-3",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T13:00:44.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T13:00:44.000Z"
+    },
+    {
+      "id": "15ea5acea7dc0089",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
+      "id": "433d6138e9e96b32",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Tenda Technology Co. HG15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
+      "id": "4afd78842dc65909",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
+      "id": "53db186b000cd98c",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Lantronix Inc. EDS5000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
+      "id": "6936a8bb84e08ad2",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Netis Systems MW5360",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
+      "id": "8065f5d769d42338",
+      "source": "cisa-ics-advisories",
+      "publisher": "CISA ICS-CERT",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
+      "id": "a756d6c5934fbac8",
+      "source": "n8n-releases",
+      "publisher": "n8n",
+      "category": "cloud",
+      "kind": "update",
+      "title": "n8n stable",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T08:51:25.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07T08:19:32.000Z"
+    },
+    {
+      "id": "40c4986c2339b5bf",
+      "source": "n8n-releases",
+      "publisher": "n8n",
+      "category": "cloud",
+      "kind": "update",
+      "title": "n8n n8n@3.6.6",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.6",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T08:51:23.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T08:51:23.000Z"
+    },
+    {
+      "id": "f50aa1285d9d3072",
+      "source": "n8n-releases",
+      "publisher": "n8n",
+      "category": "cloud",
+      "kind": "update",
+      "title": "n8n v2",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T08:18:35.000Z",
+      "firstSeen": "2026-12-07",
+      "updatedAt": "2026-12-07T08:20:55.000Z"
+    },
+    {
+      "id": "b1f50ed4054d90b0",
+      "source": "n8n-releases",
+      "publisher": "n8n",
+      "category": "cloud",
+      "kind": "update",
+      "title": "n8n n8n@2.50.15",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.15",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T08:18:33.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T08:18:33.000Z"
+    },
+    {
+      "id": "9fe38ea1b54beb8e",
+      "source": "ubuntu-usn",
+      "publisher": "Ubuntu",
+      "category": "os",
+      "kind": "update",
+      "title": "USN-9878-1: GStreamer vulnerability",
+      "url": "https://ubuntu.com/security/notices/USN-9878-1",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T02:34:09.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T02:34:09.000Z"
+    },
+    {
+      "id": "941eb91f74871aa5",
+      "source": "ubuntu-usn",
+      "publisher": "Ubuntu",
+      "category": "os",
+      "kind": "update",
+      "title": "USN-9877-1: kdcproxy vulnerabilities",
+      "url": "https://ubuntu.com/security/notices/USN-9877-1",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T01:46:48.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T01:46:48.000Z"
+    },
+    {
+      "id": "e8dbc7c318b666d8",
+      "source": "ubuntu-usn",
+      "publisher": "Ubuntu",
+      "category": "os",
+      "kind": "update",
+      "title": "USN-9876-1: Keystone Middleware vulnerabilities",
+      "url": "https://ubuntu.com/security/notices/USN-9876-1",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T01:37:33.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T01:37:33.000Z"
+    },
+    {
+      "id": "2a5fc33c50b74a63",
+      "source": "ubuntu-usn",
+      "publisher": "Ubuntu",
+      "category": "os",
+      "kind": "update",
+      "title": "USN-9875-1: GNU Chess vulnerabilities",
+      "url": "https://ubuntu.com/security/notices/USN-9875-1",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T01:02:16.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T01:02:16.000Z"
+    },
+    {
+      "id": "09860d5a98e45a6b",
+      "source": "debian-security",
+      "publisher": "Debian",
+      "category": "os",
+      "kind": "update",
+      "title": "DSA-6720-1 php8.4 - security update",
+      "url": "https://lists.debian.org/debian-security-announce/2026/msg00643.html",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "09914dfe84decce9",
+      "source": "cisa-kev",
+      "publisher": "CISA",
+      "category": "security",
+      "kind": "security",
+      "title": "Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "status": "notice",
+      "severity": "advisory",
+      "identifier": "CVE-2026-151754",
+      "lang": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "0f6950dc71ed70a6",
+      "source": "debian-security",
+      "publisher": "Debian",
+      "category": "os",
+      "kind": "update",
+      "title": "DSA-6722-1 dropbear - security update",
+      "url": "https://lists.debian.org/debian-security-announce/2026/msg00645.html",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "2d96abd3639c65af",
+      "source": "debian-security",
+      "publisher": "Debian",
+      "category": "os",
+      "kind": "update",
+      "title": "DSA-6719-1 samba - security update",
+      "url": "https://lists.debian.org/debian-security-announce/2026/msg00642.html",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "3b20814125c97221",
+      "source": "cisa-kev",
+      "publisher": "CISA",
+      "category": "security",
+      "kind": "security",
+      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "status": "notice",
+      "severity": "advisory",
+      "identifier": "CVE-2026-133146",
+      "lang": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "4a061815576008f7",
+      "source": "debian-security",
+      "publisher": "Debian",
+      "category": "os",
+      "kind": "update",
+      "title": "DSA-6721-1 libtomcrypt - security update",
+      "url": "https://lists.debian.org/debian-security-announce/2026/msg00644.html",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "5cd7133d14ad181a",
+      "source": "cisa-kev",
+      "publisher": "CISA",
+      "category": "security",
+      "kind": "security",
+      "title": "Drupal Core Missing Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "status": "notice",
+      "severity": "advisory",
+      "identifier": "CVE-2026-154269",
+      "lang": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "81286d56b77645c1",
+      "source": "android-developers-blog",
+      "publisher": "Android Developers",
+      "category": "mobile",
+      "kind": "update",
+      "title": "How it works: time-based garbage collection triggering",
+      "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "89d34358fde0c65e",
+      "source": "cisa-ics-medical",
+      "publisher": "CISA ICS Medical",
+      "category": "industrial",
+      "kind": "update",
+      "title": "Oxford Instruments Imaris Viewer",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-16T23:20:11.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-16T23:20:11.000Z"
+    },
+    {
+      "id": "848115cbb351dfb1",
+      "source": "cisa-ics-medical",
+      "publisher": "CISA ICS Medical",
+      "category": "industrial",
+      "kind": "update",
+      "title": "OFFIS DCMTK",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-16T23:19:10.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-16T23:19:10.000Z"
+    },
+    {
+      "id": "68d2755656e06638",
+      "source": "esphome-releases",
+      "publisher": "ESPHome",
+      "category": "appliance",
+      "kind": "update",
+      "title": "esphome 2026.12.1",
+      "url": "https://github.com/esphome/esphome/releases/tag/2026.12.1",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-16T22:27:26.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-16T22:27:26.000Z"
+    },
+    {
       "id": "06978070adfcad23",
       "source": "chrome-releases",
       "publisher": "Google Chrome",
@@ -1763,21 +2231,6 @@
       "updatedAt": "2026-12-16T18:51:41.946Z"
     },
     {
-      "id": "9a5d6d00384e92a4",
-      "source": "ubuntu-usn",
-      "publisher": "Ubuntu",
-      "category": "os",
-      "kind": "update",
-      "title": "USN-9854-1: RRDtool vulnerability",
-      "url": "https://ubuntu.com/security/notices/USN-9854-1",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-16T18:33:35.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T18:33:35.000Z"
-    },
-    {
       "id": "49ecffb2aacf79a1",
       "source": "chrome-releases",
       "publisher": "Google Chrome",
@@ -1791,21 +2244,6 @@
       "publishedAt": "2026-12-16T17:58:32.892Z",
       "firstSeen": "2026-12-16",
       "updatedAt": "2026-12-16T17:58:32.892Z"
-    },
-    {
-      "id": "be47780647400fa8",
-      "source": "ubuntu-usn",
-      "publisher": "Ubuntu",
-      "category": "os",
-      "kind": "update",
-      "title": "USN-9853-1: Neat VNC vulnerabilities",
-      "url": "https://ubuntu.com/security/notices/USN-9853-1",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-16T16:36:35.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T16:36:35.000Z"
     },
     {
       "id": "5b01dd0daadda8c2",
@@ -1836,66 +2274,6 @@
       "publishedAt": "2026-12-16T16:00:01.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-12-05T01:12:04.000Z"
-    },
-    {
-      "id": "59186bfab0e46160",
-      "source": "ubuntu-usn",
-      "publisher": "Ubuntu",
-      "category": "os",
-      "kind": "update",
-      "title": "USN-9852-1: pip vulnerabilities",
-      "url": "https://ubuntu.com/security/notices/USN-9852-1",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-16T15:54:47.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T15:54:47.000Z"
-    },
-    {
-      "id": "77635456cdc0d5ee",
-      "source": "ubuntu-usn",
-      "publisher": "Ubuntu",
-      "category": "os",
-      "kind": "update",
-      "title": "USN-8549-2: idna vulnerability",
-      "url": "https://ubuntu.com/security/notices/USN-8549-2",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-16T15:53:44.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T15:53:44.000Z"
-    },
-    {
-      "id": "1ed1dc8e8e9fe4e5",
-      "source": "ubuntu-usn",
-      "publisher": "Ubuntu",
-      "category": "os",
-      "kind": "update",
-      "title": "USN-9851-1: Python vulnerabilities",
-      "url": "https://ubuntu.com/security/notices/USN-9851-1",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-16T15:37:48.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T15:37:48.000Z"
-    },
-    {
-      "id": "2c8dc04470287e54",
-      "source": "ubuntu-usn",
-      "publisher": "Ubuntu",
-      "category": "os",
-      "kind": "update",
-      "title": "USN-9850-1: Linux kernel vulnerabilities",
-      "url": "https://ubuntu.com/security/notices/USN-9850-1",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-16T15:30:51.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T15:30:51.000Z"
     },
     {
       "id": "cc756c317cd78791",
@@ -1943,21 +2321,6 @@
       "updatedAt": "2026-12-16T13:58:32.320Z"
     },
     {
-      "id": "f50aa1285d9d3072",
-      "source": "n8n-releases",
-      "publisher": "n8n",
-      "category": "cloud",
-      "kind": "update",
-      "title": "n8n v2",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-16T09:35:34.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-07T08:20:55.000Z"
-    },
-    {
       "id": "4b8230376db9c424",
       "source": "n8n-releases",
       "publisher": "n8n",
@@ -1973,21 +2336,6 @@
       "updatedAt": "2026-12-16T09:35:32.000Z"
     },
     {
-      "id": "a756d6c5934fbac8",
-      "source": "n8n-releases",
-      "publisher": "n8n",
-      "category": "cloud",
-      "kind": "update",
-      "title": "n8n stable",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-16T08:43:09.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-07T08:19:32.000Z"
-    },
-    {
       "id": "0cd1568e8ab825cd",
       "source": "n8n-releases",
       "publisher": "n8n",
@@ -2001,21 +2349,6 @@
       "publishedAt": "2026-12-16T08:43:07.000Z",
       "firstSeen": "2026-12-16",
       "updatedAt": "2026-12-16T08:43:07.000Z"
-    },
-    {
-      "id": "6616a2ac7ea9267c",
-      "source": "n8n-releases",
-      "publisher": "n8n",
-      "category": "cloud",
-      "kind": "update",
-      "title": "n8n n8n@2.50.13",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.13",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-16T08:20:52.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T08:20:52.000Z"
     },
     {
       "id": "8e298d5078fce8b6",
@@ -2111,22 +2444,6 @@
       "updatedAt": "2026-12-16T00:00:00.000Z"
     },
     {
-      "id": "3f6cbb3de08810eb",
-      "source": "cisa-kev",
-      "publisher": "CISA",
-      "category": "security",
-      "kind": "security",
-      "title": "Google Chromium Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-      "status": "notice",
-      "severity": "advisory",
-      "identifier": "CVE-2024-3157",
-      "lang": "en",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
       "id": "55f28fcc197623a0",
       "source": "debian-security",
       "publisher": "Debian",
@@ -2136,38 +2453,6 @@
       "url": "https://lists.debian.org/debian-security-announce/2026/msg00639.html",
       "status": "notice",
       "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "7fc2296ed00dc24a",
-      "source": "cisa-kev",
-      "publisher": "CISA",
-      "category": "security",
-      "kind": "security",
-      "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-      "status": "notice",
-      "severity": "advisory",
-      "identifier": "CVE-2022-32793",
-      "lang": "en",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "81f87381c3bbce45",
-      "source": "cisa-kev",
-      "publisher": "CISA",
-      "category": "security",
-      "kind": "security",
-      "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-      "status": "notice",
-      "severity": "advisory",
-      "identifier": "CVE-2022-26771",
       "lang": "en",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "firstSeen": "2026-12-16",
@@ -2189,18 +2474,18 @@
       "updatedAt": "2026-12-16T00:00:00.000Z"
     },
     {
-      "id": "bc668d23b084321e",
+      "id": "a183d553ea7da40d",
       "source": "debian-security",
       "publisher": "Debian",
       "category": "os",
       "kind": "update",
-      "title": "DSA-6717-1 puppetserver - security update",
-      "url": "https://lists.debian.org/debian-security-announce/2026/msg00640.html",
+      "title": "DSA-6718-1 ark - security update",
+      "url": "https://lists.debian.org/debian-security-announce/2026/msg00641.html",
       "status": "notice",
       "severity": "update",
       "lang": "en",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "firstSeen": "2026-12-16",
+      "firstSeen": "2026-12-17",
       "updatedAt": "2026-12-16T00:00:00.000Z"
     },
     {
@@ -2279,111 +2564,6 @@
       "updatedAt": "2026-12-15T10:52:01.000Z"
     },
     {
-      "id": "0bad7fb9ed5fc0a3",
-      "source": "cisa-ics-advisories",
-      "publisher": "CISA ICS-CERT",
-      "category": "industrial",
-      "kind": "update",
-      "title": "Siemens Polarion",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "1a4686c8387123ed",
-      "source": "cisa-ics-advisories",
-      "publisher": "CISA ICS-CERT",
-      "category": "industrial",
-      "kind": "update",
-      "title": "Mitsubishi Electric GX Works3",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "firstSeen": "2026-12-15",
-      "updatedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "26a99c234fa62b5c",
-      "source": "cisa-ics-advisories",
-      "publisher": "CISA ICS-CERT",
-      "category": "industrial",
-      "kind": "update",
-      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "firstSeen": "2026-12-15",
-      "updatedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "2db62d47c70fd915",
-      "source": "cisa-ics-advisories",
-      "publisher": "CISA ICS-CERT",
-      "category": "industrial",
-      "kind": "update",
-      "title": "Siemens COMOS",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "423b7062750d7cde",
-      "source": "cisa-ics-advisories",
-      "publisher": "CISA ICS-CERT",
-      "category": "industrial",
-      "kind": "update",
-      "title": "Siemens SIMATIC S7 PLCs Web Server",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "firstSeen": "2026-12-15",
-      "updatedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "43b796d75113262a",
-      "source": "cisa-ics-advisories",
-      "publisher": "CISA ICS-CERT",
-      "category": "industrial",
-      "kind": "update",
-      "title": "Siemens Tecnomatix Plant Simulation",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "firstSeen": "2026-12-15",
-      "updatedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "c05799a609dd3444",
-      "source": "n8n-releases",
-      "publisher": "n8n",
-      "category": "cloud",
-      "kind": "update",
-      "title": "n8n n8n@1.123.109",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.109",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-15T09:02:34.000Z",
-      "firstSeen": "2026-12-15",
-      "updatedAt": "2026-12-15T09:02:34.000Z"
-    },
-    {
       "id": "2c0a2a1e88be2f65",
       "source": "openai-status",
       "publisher": "OpenAI",
@@ -2414,21 +2594,6 @@
       "updatedAt": "2026-12-15T00:08:25.000Z"
     },
     {
-      "id": "0c74d2daf4111cee",
-      "source": "debian-security",
-      "publisher": "Debian",
-      "category": "os",
-      "kind": "update",
-      "title": "DSA-6714-1 shadow - security update",
-      "url": "https://lists.debian.org/debian-security-announce/2026/msg00637.html",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "firstSeen": "2026-12-16",
-      "updatedAt": "2026-12-15T00:00:00.000Z"
-    },
-    {
       "id": "0d1ab2df3a93c04e",
       "source": "android-developers-blog",
       "publisher": "Android Developers",
@@ -2456,21 +2621,6 @@
       "lang": "en",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "firstSeen": "2026-12-15",
-      "updatedAt": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "id": "ddfc5f5d8bd76fd4",
-      "source": "debian-security",
-      "publisher": "Debian",
-      "category": "os",
-      "kind": "update",
-      "title": "DSA-6715-1 wpa - security update",
-      "url": "https://lists.debian.org/debian-security-announce/2026/msg00638.html",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "firstSeen": "2026-12-16",
       "updatedAt": "2026-12-15T00:00:00.000Z"
     },
     {
@@ -2549,6 +2699,21 @@
       "updatedAt": "2026-12-14T22:09:51.000Z"
     },
     {
+      "id": "e79641f8b3ee02ec",
+      "source": "ollama-releases",
+      "publisher": "Ollama",
+      "category": "ai",
+      "kind": "update",
+      "title": "ollama v0.40.23",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-14T20:48:44.000Z",
+      "firstSeen": "2026-12-17",
+      "updatedAt": "2026-12-14T20:48:44.000Z"
+    },
+    {
       "id": "190970871126ac10",
       "source": "webkit-blog",
       "publisher": "WebKit",
@@ -2577,21 +2742,6 @@
       "publishedAt": "2026-12-14T17:31:43.000Z",
       "firstSeen": "2026-12-15",
       "updatedAt": "2026-12-14T17:31:43.000Z"
-    },
-    {
-      "id": "48fbd3ed7b5df502",
-      "source": "openai-status",
-      "publisher": "OpenAI",
-      "category": "ai",
-      "kind": "incident",
-      "title": "Elevated error rates in ChatGPT, Codex",
-      "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R",
-      "status": "notice",
-      "severity": "degraded",
-      "lang": "en",
-      "publishedAt": "2026-12-14T17:27:34.000Z",
-      "firstSeen": "2026-12-15",
-      "updatedAt": "2026-12-14T17:27:34.000Z"
     },
     {
       "id": "de3f3ce544332a2d",
@@ -2637,36 +2787,6 @@
       "publishedAt": "2026-12-14T11:06:52.000Z",
       "firstSeen": "2026-12-15",
       "updatedAt": "2026-12-14T11:06:52.000Z"
-    },
-    {
-      "id": "7c09d25e6b32f87f",
-      "source": "debian-security",
-      "publisher": "Debian",
-      "category": "os",
-      "kind": "update",
-      "title": "DSA-6712-1 network-manager-sstp - security update",
-      "url": "https://lists.debian.org/debian-security-announce/2026/msg00635.html",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "firstSeen": "2026-12-15",
-      "updatedAt": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "id": "ff5c475bb6809606",
-      "source": "debian-security",
-      "publisher": "Debian",
-      "category": "os",
-      "kind": "update",
-      "title": "DSA-6713-1 gst-plugins-bad1.0 - security update",
-      "url": "https://lists.debian.org/debian-security-announce/2026/msg00636.html",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "firstSeen": "2026-12-15",
-      "updatedAt": "2026-12-14T00:00:00.000Z"
     },
     {
       "id": "6749a22525a90e97",
@@ -2849,21 +2969,6 @@
       "updatedAt": "2026-12-09T00:34:31.000Z"
     },
     {
-      "id": "db0f0f7701538047",
-      "source": "android-developers-blog",
-      "publisher": "Android Developers",
-      "category": "mobile",
-      "kind": "update",
-      "title": "Opinionated Build Guidance for Large Projects",
-      "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "firstSeen": "2026-12-15",
-      "updatedAt": "2026-12-09T00:00:00.000Z"
-    },
-    {
       "id": "2e55e887e7882b72",
       "source": "apple-developer-news",
       "publisher": "Apple Developer",
@@ -2969,21 +3074,6 @@
       "updatedAt": "2026-12-02T18:57:16.000Z"
     },
     {
-      "id": "0f0d57b6e7b8278d",
-      "source": "supabase-status",
-      "publisher": "Supabase",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Image Transformation errors in us-east-1",
-      "url": "https://status.supabase.com//incidents/01M8TV6JPZPD1B5X3C7F9CG8YY",
-      "status": "notice",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-12-02T12:38:21.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-02T12:38:21.000Z"
-    },
-    {
       "id": "c5ce92e83b8b0647",
       "source": "esphome-releases",
       "publisher": "ESPHome",
@@ -2997,21 +3087,6 @@
       "publishedAt": "2026-12-02T07:48:11.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-12-02T07:48:11.000Z"
-    },
-    {
-      "id": "d082d8e7418f503d",
-      "source": "supabase-status",
-      "publisher": "Supabase",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Auth Service Not Starting Correctly after Restore Operations",
-      "url": "https://status.supabase.com//incidents/01M8SDGTEFNA0KGTD36RK1MDB7",
-      "status": "notice",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-12-02T02:45:13.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-02T02:45:13.000Z"
     },
     {
       "id": "24a9fbd6a3a3eb23",
@@ -3419,21 +3494,6 @@
       "updatedAt": "2026-11-16T23:22:00.000Z"
     },
     {
-      "id": "bd4522331e1d4d6d",
-      "source": "webkit-blog",
-      "publisher": "WebKit",
-      "category": "browser",
-      "kind": "update",
-      "title": "Safari on Apple HomeView",
-      "url": "https://webkit.org/blog/18608/safari-on-apple-homeview",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-11-13T21:00:25.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-11-13T21:00:25.000Z"
-    },
-    {
       "id": "a94821f82e99cddb",
       "source": "meshtastic-releases",
       "publisher": "Meshtastic",
@@ -3509,21 +3569,6 @@
       "updatedAt": "2026-10-22T18:50:50.000Z"
     },
     {
-      "id": "2cf19f7d40e6a2e6",
-      "source": "cisa-ics-medical",
-      "publisher": "CISA ICS Medical",
-      "category": "industrial",
-      "kind": "update",
-      "title": "InterSystems Corporation InterSystems IRIS for Health",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-295-01",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-10-21T22:12:50.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-10-21T22:12:50.000Z"
-    },
-    {
       "id": "da2ed63288612e72",
       "source": "openwrt-releases",
       "publisher": "OpenWrt",
@@ -3552,21 +3597,6 @@
       "publishedAt": "2026-10-18T06:50:48.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-10-18T06:50:48.000Z"
-    },
-    {
-      "id": "85a600181aa0791e",
-      "source": "cisa-ics-medical",
-      "publisher": "CISA ICS Medical",
-      "category": "industrial",
-      "kind": "update",
-      "title": "J4Care dcm4che",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-288-02",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-10-14T23:01:55.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-10-14T23:01:55.000Z"
     },
     {
       "id": "47593f25bdd33ee8",
