@@ -198,6 +198,17 @@ export const batch11Posts: BlogPost[] = [
             ],
           },
           {
+            type: "links",
+            title: "도움이 필요할 때",
+            items: [
+              { label: "오토액션 — 매일 검색 유입 글이 자동 발행되는 시스템", href: "https://autoaction.site" },
+              { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
+              { label: "온라인 세일즈맨 365 — 지점·사업자 홈페이지 구조", href: "https://www.bizaito.com/salesman365" },
+              { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
+              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
+            ],
+          },
+          {
             type: "p",
             text: "이 글은 일반적인 확인 순서이며, 모델별 분해·수리 방법은 제조사 안내를 따릅니다. 온도 기준은 제조사와 모델에 따라 다를 수 있습니다.",
           },
@@ -411,6 +422,17 @@ export const batch11Posts: BlogPost[] = [
             ],
           },
           {
+            type: "links",
+            title: "도움이 필요할 때",
+            items: [
+              { label: "오토액션 — 매일 검색 유입 글이 자동 발행되는 시스템", href: "https://autoaction.site" },
+              { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
+              { label: "온라인 세일즈맨 365 — 지점·사업자 홈페이지 구조", href: "https://www.bizaito.com/salesman365" },
+              { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
+              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
+            ],
+          },
+          {
             type: "figure",
             image: {
               src: "/blog/windows-screen-record-missing-3.webp",
@@ -621,6 +643,17 @@ export const batch11Posts: BlogPost[] = [
               { href: "/blog/scan-pdf-file-too-large", label: "스캔 PDF 용량이 클 때", note: "해상도와 압축 순서" },
               { href: "/blog/scan-blurry-skewed", label: "스캔이 흐리거나 기울 때", note: "원본 정렬과 해상도" },
               { href: "/blog/windows-screen-record-missing", label: "화면 녹화가 안 될 때", note: "저장 위치와 권한" },
+            ],
+          },
+          {
+            type: "links",
+            title: "도움이 필요할 때",
+            items: [
+              { label: "오토액션 — 매일 검색 유입 글이 자동 발행되는 시스템", href: "https://autoaction.site" },
+              { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
+              { label: "온라인 세일즈맨 365 — 지점·사업자 홈페이지 구조", href: "https://www.bizaito.com/salesman365" },
+              { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
+              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
             ],
           },
           {
