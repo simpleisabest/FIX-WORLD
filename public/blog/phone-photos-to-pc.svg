@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="phone-photos-to-pc">
+<defs><linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a2a"/><stop offset="1" stop-color="#2d4a6b"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fd7ff"/><stop offset="1" stop-color="#ffd166"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#d)"/>
+<rect x="40" y="40" width="1120" height="595" rx="28" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+<rect x="90" y="210" width="225" height="200" rx="24" fill="#000" fill-opacity="0.28"/>
+<rect x="84" y="200" width="225" height="200" rx="24" fill="#ffffff" fill-opacity="0.1" stroke="#7fd7ff" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="196" cy="258" r="26" fill="url(#a)"/>
+<text x="196" y="268" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f1a2a">1</text>
+<text x="196" y="318" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff">COPY</text>
+<text x="196" y="352" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff">NOT MOVE</text>
+<path d="M317 300 L335 300" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M323 288 L335 300 L323 312" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="359" y="210" width="225" height="200" rx="24" fill="#000" fill-opacity="0.28"/>
+<rect x="353" y="200" width="225" height="200" rx="24" fill="#ffffff" fill-opacity="0.1" stroke="#7fd7ff" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="465" cy="258" r="26" fill="url(#a)"/>
+<text x="465" y="268" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f1a2a">2</text>
+<text x="465" y="318" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff">VERIFY</text>
+<text x="465" y="352" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff">COUNT</text>
+<path d="M586 300 L604 300" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M592 288 L604 300 L592 312" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="628" y="210" width="225" height="200" rx="24" fill="#000" fill-opacity="0.28"/>
+<rect x="622" y="200" width="225" height="200" rx="24" fill="#ffffff" fill-opacity="0.1" stroke="#7fd7ff" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="734" cy="258" r="26" fill="url(#a)"/>
+<text x="734" y="268" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f1a2a">3</text>
+<text x="734" y="318" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff">BACKUP</text>
+<text x="734" y="352" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff">SECOND COPY</text>
+<path d="M855 300 L873 300" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M861 288 L873 300 L861 312" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="897" y="210" width="225" height="200" rx="24" fill="#000" fill-opacity="0.28"/>
+<rect x="891" y="200" width="225" height="200" rx="24" fill="#ffffff" fill-opacity="0.1" stroke="#7fd7ff" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="1003" cy="258" r="26" fill="url(#a)"/>
+<text x="1003" y="268" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f1a2a">4</text>
+<text x="1003" y="318" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff">DELETE</text>
+<text x="1003" y="352" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff">LATER</text>
+<text x="600" y="540" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#9fc6e6">phone-photos-to-pc</text>
+</svg>
