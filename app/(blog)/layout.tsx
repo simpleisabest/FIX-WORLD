@@ -96,7 +96,7 @@ export default function BlogLayout({ children }: Readonly<{ children: React.Reac
         </div>
         <AdsenseScript />
         <PixelTracker />
-      </body>
+      <script src="https://autoaction.site/dolphiny.js" data-site="fixworld.app" data-theme="auto" defer /></body>
     </html>
   );
 }

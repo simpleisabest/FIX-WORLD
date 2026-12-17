@@ -33,7 +33,7 @@ export default function RedirectLayout({ children }: Readonly<{ children: React.
         <AdsenseScript />
         <PixelTracker />
         <ServiceWorkerRegistration />
-      </body>
+      <script src="https://autoaction.site/dolphiny.js" data-site="fixworld.app" data-theme="auto" defer /></body>
     </html>
   );
 }

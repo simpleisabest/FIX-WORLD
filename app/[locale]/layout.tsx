@@ -51,7 +51,7 @@ export default async function LocaleLayout({ children, params }: Readonly<{ chil
         <AdsenseScript />
         <PixelTracker />
         <ServiceWorkerRegistration />
-      </body>
+      <script src="https://autoaction.site/dolphiny.js" data-site="fixworld.app" data-theme="auto" defer /></body>
     </html>
   );
 }
