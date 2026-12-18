@@ -316,7 +316,6 @@ export default async function BlogPostPage({ params }: PageProps) {
             accent="var(--link)"
             style={DOCK_STYLE}
             checklist={{
-              title: `${post.category} 자가진단 — 이 글 핵심만 체크`,
               items: dockItems,
             }}
             nextTools={DOCK_NEXT}
