@@ -160,7 +160,9 @@ main { flex: 1; }
 
 @media (max-width:640px){
   .blog-facts div { grid-template-columns: 1fr; gap: 2px; }
-  .blog-header__inner { flex-direction: column; align-items: flex-start; gap: 10px; padding-block: 12px; }
+  .blog-header__inner { flex-direction: column; align-items: stretch; gap: 8px; padding-block: 10px; }
+  .blog-header__actions { width: 100%; justify-content: flex-end; }
+  .blog-nav { margin-right: auto; }
 }
 
 /* 약관·개인정보 링크 (2026-12-15): 가이드 하단에서도 법적 문서로 바로 갈 수 있게 한다. */
