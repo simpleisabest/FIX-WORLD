@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="모니터 신호 없음 — 먼저 확인할 세 가지">
+<rect width="1280" height="800" fill="#f7f9fc"/>
+<rect x="0" y="0" width="1280" height="18" fill="#0b5fff"/>
+<text x="64" y="112" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="46" font-weight="800" fill="#101828">모니터 신호 없음 — 먼저 확인할 세 가지</text>
+<text x="64" y="160" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#475467">전원 · 케이블 · 입력 소스</text>
+<rect x="64" y="260" width="365" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="247" cy="322" r="30" fill="#0b5fff"/>
+<text x="247" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">1</text>
+<text x="247" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">전원 표시등이 켜져 있는가</text>
+<path d="M433 410 H453" stroke="#0b5fff" stroke-width="5"/>
+<path d="M441 399 L453 410 L441 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="457" y="260" width="365" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="640" cy="322" r="30" fill="#0b5fff"/>
+<text x="640" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">2</text>
+<text x="640" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">케이블 양쪽 끝이 꽉</text>
+<text x="640" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">꽂혔는가</text>
+<path d="M827 410 H847" stroke="#0b5fff" stroke-width="5"/>
+<path d="M835 399 L847 410 L835 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="851" y="260" width="365" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="1033" cy="322" r="30" fill="#0b5fff"/>
+<text x="1033" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">3</text>
+<text x="1033" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">꽂은 포트와 같은 입력인가</text>
+</svg>

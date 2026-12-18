@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="본체 뒤 신호 포트 확인">
+<rect width="1280" height="800" fill="#f7f9fc"/>
+<rect x="0" y="0" width="1280" height="18" fill="#0b5fff"/>
+<text x="64" y="112" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="46" font-weight="800" fill="#101828">본체 뒤 신호 포트 확인</text>
+<text x="64" y="160" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#475467">그래픽 카드 포트에 꽂혀 있는지 먼저 봅니다</text>
+<rect x="64" y="260" width="267" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="198" cy="322" r="30" fill="#0b5fff"/>
+<text x="198" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">1</text>
+<text x="198" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">HDMI 포트 확인</text>
+<path d="M335 410 H355" stroke="#0b5fff" stroke-width="5"/>
+<path d="M343 399 L355 410 L343 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="359" y="260" width="267" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="492" cy="322" r="30" fill="#0b5fff"/>
+<text x="492" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">2</text>
+<text x="492" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939"></text>
+<text x="492" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">DisplayPort</text>
+<text x="492" y="498" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">확인</text>
+<path d="M630 410 H650" stroke="#0b5fff" stroke-width="5"/>
+<path d="M638 399 L650 410 L638 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="654" y="260" width="267" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="788" cy="322" r="30" fill="#0b5fff"/>
+<text x="788" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">3</text>
+<text x="788" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">USB-C 영상</text>
+<text x="788" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">지원 확인</text>
+<path d="M925 410 H945" stroke="#0b5fff" stroke-width="5"/>
+<path d="M933 399 L945 410 L933 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="949" y="260" width="267" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="1082" cy="322" r="30" fill="#0b5fff"/>
+<text x="1082" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">4</text>
+<text x="1082" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">연장 어댑터 빼고</text>
+<text x="1082" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">직결</text>
+</svg>
