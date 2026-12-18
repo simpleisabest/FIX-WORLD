@@ -1053,7 +1053,7 @@ export function articleJsonLd(post: BlogPost) {
       "@type": "Organization",
       name: "FIX WORLD",
       url: blogOrigin,
-      logo: { "@type": "ImageObject", url: `${blogOrigin}/brand/icon/icon-512.png` },
+      logo: { "@type": "ImageObject", url: `${blogOrigin}/brand/fix-world-logo-web.webp` },
     },
     articleSection: post.category,
     keywords: post.keywords.join(", "),

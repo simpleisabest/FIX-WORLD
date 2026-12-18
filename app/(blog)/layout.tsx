@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import "../globals.css";
 import "./blog.css";
@@ -14,7 +15,6 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { shareTextFor } from "@/lib/share-copy";
 import { brandMetadata, GOOGLE_SITE_VERIFICATION } from "@/lib/brand-metadata";
 import { THEME_SCRIPT } from "@/lib/theme-script";
-import { Brand } from "@/components/brand";
 
 export const metadata: Metadata = {
   ...brandMetadata,
@@ -56,7 +56,9 @@ export default function BlogLayout({ children }: Readonly<{ children: React.Reac
         <div className="blog-shell">
           <header className="blog-header">
             <div className="container blog-header__inner">
-              <Brand compact href={blogChrome.brandHref} />
+              <Link className="brand brand--compact" href={blogChrome.brandHref} aria-label={blogChrome.brandLabel}>
+                <Image src="/brand/fix-world-logo-web.webp" alt={blogChrome.siteName} width={1440} height={480} unoptimized />
+              </Link>
               <div className="blog-header__actions">
                 <nav className="blog-nav" aria-label={blogChrome.navLabel}>
                   {blogChrome.nav.map((item) => (
