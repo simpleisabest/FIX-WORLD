@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="윈도우에서 소리가 안 날 때 확인 순서">
+<rect width="1280" height="800" fill="#f7f9fc"/>
+<rect x="0" y="0" width="1280" height="18" fill="#0b5fff"/>
+<text x="64" y="112" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="46" font-weight="800" fill="#101828">소리가 안 날 때 확인 순서</text>
+<text x="64" y="160" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#475467">출력 장치 → 음소거·볼륨 → 앱별 볼륨 → 오디오 서비스 → 드라이버</text>
+<rect x="64" y="260" width="208" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="168" cy="322" r="30" fill="#0b5fff"/>
+<text x="168" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">1</text>
+<text x="168" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">출력 장치</text>
+<text x="168" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">확인</text>
+<path d="M276 410 H296" stroke="#0b5fff" stroke-width="5"/>
+<path d="M284 399 L296 410 L284 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="300" y="260" width="208" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="404" cy="322" r="30" fill="#0b5fff"/>
+<text x="404" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">2</text>
+<text x="404" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">음소거·볼륨</text>
+<text x="404" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">확인</text>
+<path d="M512 410 H532" stroke="#0b5fff" stroke-width="5"/>
+<path d="M520 399 L532 410 L520 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="536" y="260" width="208" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="640" cy="322" r="30" fill="#0b5fff"/>
+<text x="640" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">3</text>
+<text x="640" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">볼륨 믹서</text>
+<text x="640" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">앱별 확인</text>
+<path d="M748 410 H768" stroke="#0b5fff" stroke-width="5"/>
+<path d="M756 399 L768 410 L756 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="772" y="260" width="208" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="876" cy="322" r="30" fill="#0b5fff"/>
+<text x="876" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">4</text>
+<text x="876" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">오디오</text>
+<text x="876" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">서비스 확인</text>
+<path d="M984 410 H1004" stroke="#0b5fff" stroke-width="5"/>
+<path d="M992 399 L1004 410 L992 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="1008" y="260" width="208" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="1112" cy="322" r="30" fill="#0b5fff"/>
+<text x="1112" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">5</text>
+<text x="1112" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">드라이버</text>
+<text x="1112" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">재설치</text>
+<rect x="64" y="610" width="1152" height="120" rx="20" fill="#e8f0ff"/>
+<text x="96" y="660" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="700" fill="#0b3d91">앞의 세 단계에서 대부분 해결됩니다.</text>
+<text x="96" y="700" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="22" fill="#344054">모든 앱에서 안 나면 드라이버·하드웨어, 한 앱에서만 안 나면 앱 설정을 먼저 의심합니다.</text>
+</svg>

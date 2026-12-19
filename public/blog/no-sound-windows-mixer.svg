@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="볼륨 믹서에서 확인할 세 가지">
+<rect width="1280" height="800" fill="#f7f9fc"/>
+<rect x="0" y="0" width="1280" height="18" fill="#0b5fff"/>
+<text x="64" y="112" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="46" font-weight="800" fill="#101828">볼륨 믹서에서 확인할 세 가지</text>
+<text x="64" y="160" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#475467">장치 선택 · 앱별 볼륨 · 음소거 표시</text>
+<rect x="64" y="240" width="360" height="380" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="120" cy="300" r="26" fill="#0b5fff"/>
+<text x="120" y="310" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="800" fill="#ffffff">1</text>
+<text x="164" y="310" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#101828">장치 선택</text>
+<text x="96" y="390" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#344054">스피커 아이콘 옆 화살표를 눌러</text>
+<text x="96" y="430" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#344054">지금 쓰는 스피커·헤드셋이</text>
+<text x="96" y="470" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#344054">선택되어 있는지 확인합니다.</text>
+<text x="96" y="560" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" font-weight="700" fill="#0b5fff">HDMI 모니터로 바뀐 경우가 많음</text>
+<rect x="460" y="240" width="360" height="380" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="516" cy="300" r="26" fill="#0b5fff"/>
+<text x="516" y="310" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="800" fill="#ffffff">2</text>
+<text x="560" y="310" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#101828">앱별 볼륨</text>
+<text x="492" y="390" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#344054">설정 → 시스템 → 소리 →</text>
+<text x="492" y="430" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#344054">볼륨 믹서에서 앱마다</text>
+<text x="492" y="470" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#344054">볼륨이 0인지 봅니다.</text>
+<text x="492" y="560" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" font-weight="700" fill="#0b5fff">앱마다 출력 장치도 따로</text>
+<rect x="856" y="240" width="360" height="380" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="912" cy="300" r="26" fill="#0b5fff"/>
+<text x="912" y="310" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="800" fill="#ffffff">3</text>
+<text x="956" y="310" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#101828">음소거 표시</text>
+<text x="888" y="390" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#344054">스피커 아이콘에 사선이</text>
+<text x="888" y="430" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#344054">그어져 있으면 음소거입니다.</text>
+<text x="888" y="470" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#344054">키보드 음소거 키도 함께 봅니다.</text>
+<text x="888" y="560" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" font-weight="700" fill="#0b5fff">모니터 자체 음소거도 확인</text>
+<text x="64" y="700" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#475467">세 가지가 모두 정상인데도 소리가 안 나면 오디오 서비스와 드라이버를 확인합니다.</text>
+</svg>
