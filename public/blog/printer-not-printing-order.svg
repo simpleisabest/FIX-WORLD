@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="프린터가 인쇄하지 않을 때 확인 순서">
+<rect width="1280" height="800" fill="#f7f9fc"/>
+<rect x="0" y="0" width="1280" height="18" fill="#0b5fff"/>
+<text x="64" y="112" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="46" font-weight="800" fill="#101828">프린터가 인쇄하지 않을 때 확인 순서</text>
+<text x="64" y="160" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#475467">대기열 → 기본 프린터·포트 → 스풀러 → 드라이버 → 다른 기기</text>
+<rect x="56" y="250" width="220" height="310" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="166" cy="312" r="30" fill="#0b5fff"/>
+<text x="166" y="322" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">1</text>
+<text x="166" y="404" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" font-weight="600" fill="#1d2939">인쇄 대기열</text>
+<text x="166" y="446" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" font-weight="600" fill="#1d2939">멈춘 작업 삭제</text>
+<rect x="296" y="250" width="220" height="310" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="406" cy="312" r="30" fill="#0b5fff"/>
+<text x="406" y="322" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">2</text>
+<text x="406" y="404" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" font-weight="600" fill="#1d2939">기본 프린터</text>
+<text x="406" y="446" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" font-weight="600" fill="#1d2939">USB·포트 확인</text>
+<rect x="536" y="250" width="220" height="310" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="646" cy="312" r="30" fill="#0b5fff"/>
+<text x="646" y="322" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">3</text>
+<text x="646" y="404" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" font-weight="600" fill="#1d2939">스풀러</text>
+<text x="646" y="446" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" font-weight="600" fill="#1d2939">서비스 다시 시작</text>
+<rect x="776" y="250" width="220" height="310" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="886" cy="312" r="30" fill="#0b5fff"/>
+<text x="886" y="322" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">4</text>
+<text x="886" y="404" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" font-weight="600" fill="#1d2939">드라이버</text>
+<text x="886" y="446" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" font-weight="600" fill="#1d2939">제조사 최신으로</text>
+<rect x="1016" y="250" width="220" height="310" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="1126" cy="312" r="30" fill="#0b5fff"/>
+<text x="1126" y="322" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">5</text>
+<text x="1126" y="404" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" font-weight="600" fill="#1d2939">다른 앱·기기</text>
+<text x="1126" y="446" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" font-weight="600" fill="#1d2939">원인 가려내기</text>
+<path d="M276 405 H296 M516 405 H536 M756 405 H776 M996 405 H1016" stroke="#0b5fff" stroke-width="5"/>
+<path d="M286 394 L296 405 L286 416 M526 394 L536 405 L526 416 M766 394 L776 405 L766 416 M1006 394 L1016 405 L1006 416" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<text x="64" y="650" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">앞의 세 단계에서 대부분 해결됩니다. 각 단계마다 프린터 전원을 한 번 껐다 켜며 확인하세요.</text>
+<text x="64" y="704" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="22" fill="#667085">드라이버 삭제·재설치는 마지막 순서입니다. 제조사 안내를 따르고, 프린터 내부를 분해하지 않습니다.</text>
+</svg>
