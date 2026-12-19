@@ -9,6 +9,7 @@ import { batch9Posts } from "./blog-batch9.ts";
 import { batch10Posts } from "./blog-batch10.ts";
 import { batch11Posts } from "./blog-batch11.ts";
 import { batch12Posts } from "./blog-batch12.ts";
+import { batch13Posts } from "./blog-batch13.ts";
 import { GUIDE_CATEGORIES } from "./blog-categories.ts";
 import { applyUpgradeP3 } from "./blog-upgrade-p3.ts";
 import { applyUpgradeP4 } from "./blog-upgrade-p4.ts";
@@ -982,7 +983,7 @@ const basePosts: BlogPost[] = [
  * The published list is the first batch plus the second editorial batch.
  * Keeping the batches separate lets a new guide be reviewed in its own file.
  */
-export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts, ...batch3Posts, ...batch4Posts, ...batch5Posts, ...batch6Posts, ...batch7Posts, ...batch8Posts, ...batch9Posts, ...batch10Posts, ...batch11Posts, ...batch12Posts].map(applyUpgradeP3).map(applyUpgradeP4).map(applyUpgradeP5);
+export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts, ...batch3Posts, ...batch4Posts, ...batch5Posts, ...batch6Posts, ...batch7Posts, ...batch8Posts, ...batch9Posts, ...batch10Posts, ...batch11Posts, ...batch12Posts, ...batch13Posts].map(applyUpgradeP3).map(applyUpgradeP4).map(applyUpgradeP5);
 
 export function blogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
