@@ -246,8 +246,7 @@
         "Trading APIs and strategy monitoring"
       ]
     },
-    "inquiryNote": "Customer inquiries are handled only by email and the KakaoTalk channel.",
-    "kakaoChannel": "KakaoTalk channel",
+    "inquiryNote": "Customer inquiries are handled only by email.",
     "share": {
       "label": "Share",
       "copied": "Link copied",
@@ -512,8 +511,7 @@
         "트레이딩 API와 전략 모니터링"
       ]
     },
-    "inquiryNote": "고객 문의는 이메일과 카카오톡 채널로만 받습니다.",
-    "kakaoChannel": "카카오톡 채널",
+    "inquiryNote": "고객 문의는 이메일로만 받습니다.",
     "share": {
       "label": "공유",
       "copied": "링크 복사 완료",
@@ -778,8 +776,7 @@
         "取引APIと戦略モニタリング"
       ]
     },
-    "inquiryNote": "お問い合わせはメールとKakaoTalkチャンネルのみで承ります。",
-    "kakaoChannel": "KakaoTalkチャンネル",
+    "inquiryNote": "お問い合わせはメールのみで承ります。",
     "share": {
       "label": "共有",
       "copied": "リンクをコピーしました",
@@ -1044,8 +1041,7 @@
         "APIs de trading y monitoreo de estrategias"
       ]
     },
-    "inquiryNote": "Las consultas se atienden solo por correo electrónico y el canal de KakaoTalk.",
-    "kakaoChannel": "Canal de KakaoTalk",
+    "inquiryNote": "Las consultas se atienden solo por correo electrónico.",
     "share": {
       "label": "Compartir",
       "copied": "Enlace copiado",
@@ -1310,8 +1306,7 @@
         "APIs de trading e monitoramento de estratégias"
       ]
     },
-    "inquiryNote": "Os atendimentos são feitos apenas por e-mail e pelo canal do KakaoTalk.",
-    "kakaoChannel": "Canal do KakaoTalk",
+    "inquiryNote": "Os atendimentos são feitos apenas por e-mail.",
     "share": {
       "label": "Compartilhar",
       "copied": "Link copiado",
@@ -1576,8 +1571,7 @@
         "Trading-APIs und Strategie-Monitoring"
       ]
     },
-    "inquiryNote": "Anfragen bearbeiten wir nur per E-Mail und über den KakaoTalk-Kanal.",
-    "kakaoChannel": "KakaoTalk-Kanal",
+    "inquiryNote": "Anfragen bearbeiten wir nur per E-Mail.",
     "share": {
       "label": "Teilen",
       "copied": "Link kopiert",
@@ -1842,8 +1836,7 @@
         "API de trading et suivi de stratégies"
       ]
     },
-    "inquiryNote": "Les demandes sont traitées uniquement par e-mail et via le canal KakaoTalk.",
-    "kakaoChannel": "Canal KakaoTalk",
+    "inquiryNote": "Les demandes sont traitées uniquement par e-mail.",
     "share": {
       "label": "Partager",
       "copied": "Lien copié",
@@ -2108,8 +2101,7 @@
         "交易 API 与策略监控"
       ]
     },
-    "inquiryNote": "客户咨询仅通过电子邮件和 KakaoTalk 频道受理。",
-    "kakaoChannel": "KakaoTalk 频道",
+    "inquiryNote": "客户咨询仅通过电子邮件受理。",
     "share": {
       "label": "分享",
       "copied": "链接已复制",
@@ -2374,8 +2366,7 @@
         "交易 API 與策略監控"
       ]
     },
-    "inquiryNote": "客戶諮詢僅透過電子郵件與 KakaoTalk 頻道受理。",
-    "kakaoChannel": "KakaoTalk 頻道",
+    "inquiryNote": "客戶諮詢僅透過電子郵件受理。",
     "share": {
       "label": "分享此頁",
       "copied": "連結已複製",
@@ -2640,8 +2631,7 @@
         "ट्रेडिंग API और रणनीति की निगरानी"
       ]
     },
-    "inquiryNote": "ग्राहक पूछताछ केवल ईमेल और KakaoTalk चैनल से ली जाती है।",
-    "kakaoChannel": "KakaoTalk चैनल",
+    "inquiryNote": "ग्राहक पूछताछ केवल ईमेल से ली जाती है।",
     "share": {
       "label": "साझा करें",
       "copied": "लिंक कॉपी हुआ",
@@ -2906,8 +2896,7 @@
         "API trading dan pemantauan strategi"
       ]
     },
-    "inquiryNote": "Pertanyaan pelanggan hanya dilayani lewat email dan kanal KakaoTalk.",
-    "kakaoChannel": "Kanal KakaoTalk",
+    "inquiryNote": "Pertanyaan pelanggan hanya dilayani lewat email.",
     "share": {
       "label": "Bagikan",
       "copied": "Tautan disalin",
@@ -3172,8 +3161,7 @@
         "API di trading e monitoraggio delle strategie"
       ]
     },
-    "inquiryNote": "Le richieste dei clienti sono gestite solo via email e sul canale KakaoTalk.",
-    "kakaoChannel": "Canale KakaoTalk",
+    "inquiryNote": "Le richieste dei clienti sono gestite solo via email.",
     "share": {
       "label": "Condividi",
       "copied": "Link copiato",
@@ -3438,8 +3426,7 @@
         "API giao dịch và giám sát chiến lược"
       ]
     },
-    "inquiryNote": "Yêu cầu của khách hàng chỉ được tiếp nhận qua email và kênh KakaoTalk.",
-    "kakaoChannel": "Kênh KakaoTalk",
+    "inquiryNote": "Yêu cầu của khách hàng chỉ được tiếp nhận qua email.",
     "share": {
       "label": "Chia sẻ",
       "copied": "Đã sao chép liên kết",
@@ -3704,8 +3691,7 @@
         "واجهات برمجية للتداول ومراقبة الاستراتيجيات"
       ]
     },
-    "inquiryNote": "تُستقبل استفسارات العملاء عبر البريد الإلكتروني وقناة KakaoTalk فقط.",
-    "kakaoChannel": "قناة KakaoTalk",
+    "inquiryNote": "تُستقبل استفسارات العملاء عبر البريد الإلكتروني فقط.",
     "share": {
       "label": "مشاركة",
       "copied": "تم نسخ الرابط",
@@ -3970,8 +3956,7 @@
         "API для трейдинга и мониторинг стратегий"
       ]
     },
-    "inquiryNote": "Запросы клиентов принимаются только по электронной почте и в канале KakaoTalk.",
-    "kakaoChannel": "Канал KakaoTalk",
+    "inquiryNote": "Запросы клиентов принимаются только по электронной почте.",
     "share": {
       "label": "Поделиться",
       "copied": "Ссылка скопирована",
