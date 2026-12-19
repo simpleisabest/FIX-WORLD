@@ -18,7 +18,6 @@ export const familySites = [
 
 export const familyBrand = {
   contactEmail: "support@bizaito.com",
-  kakaoChannel: "https://pf.kakao.com/_TxhpeX",
 } as const;
 
 export const familyIcons: Record<FamilyIcon, readonly string[]> = {

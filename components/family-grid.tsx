@@ -3,7 +3,7 @@ import { familyBrand, familySites } from "@/lib/family";
 
 /**
  * BIZAITO family card grid, rendered just above the footer of every page.
- * Copy comes from the locale dictionary (t.family, t.inquiryNote, t.kakaoChannel);
+ * Copy comes from the locale dictionary (t.family, t.inquiryNote);
  * the current site is highlighted instead of linked.
  */
 export function FamilyGrid({ t, current }: { t: Messages; current: string }) {
@@ -39,7 +39,6 @@ export function FamilyGrid({ t, current }: { t: Messages; current: string }) {
         <p className="family__inquiry">
           {t.inquiryNote}
           <a className="family-inquiry-link" href={`mailto:${familyBrand.contactEmail}`}>{familyBrand.contactEmail}</a>
-          <a className="family-inquiry-link" href={familyBrand.kakaoChannel} target="_blank" rel="noopener noreferrer">{t.kakaoChannel}</a>
         </p>
       </div>
     </section>
