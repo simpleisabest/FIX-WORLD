@@ -6,7 +6,7 @@ import type { BlogPost } from "./blog.ts";
 
 export const batch8Posts: BlogPost[] = [
 {
-  "slug": "wifi-connected-no-internet",
+  "slug": "wifi-connected-no-internet-check-order",
   "title": "와이파이는 잡히는데 인터넷이 안 될 때 — 순서대로 확인하는 방법",
   "description": "와이파이 아이콘은 정상인데 페이지가 열리지 않는다면, 공유기와 기기 중 어디가 문제인지부터 가려야 해요. 되돌릴 수 있는 순서로 정리했어요.",
   "category": "네트워크·인터넷",
@@ -273,8 +273,8 @@ export const batch8Posts: BlogPost[] = [
     "wifi-printer-keeps-disconnecting"
   ],
   "image": {
-    "src": "/blog/bluetooth-keyboard-mouse-lag-photo-2.webp",
-    "alt": "공유기와 노트북이 놓인 책상"
+    "src": "/blog/wifi-connected-no-internet-check-order.svg",
+    "alt": "와이파이는 연결됐는데 인터넷이 안 될 때 다른 기기·공유기·DNS·재연결 순으로 확인하는 순서"
   },
   "hashtags": [
     "#와이파이",
