@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="와이파이는 연결됐는데 인터넷이 안 될 때 확인 순서">
+<rect width="1280" height="800" fill="#f7f9fc"/>
+<rect x="0" y="0" width="1280" height="18" fill="#0b5fff"/>
+<text x="64" y="112" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="46" font-weight="800" fill="#101828">와이파이 연결됨, 인터넷이 안 될 때</text>
+<text x="64" y="160" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#475467">한 기기만·전부 구분 → 공유기 → DNS·프록시 → 와이파이 재연결</text>
+<rect x="64" y="260" width="258" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="193" cy="322" r="30" fill="#0b5fff"/>
+<text x="193" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">1</text>
+<text x="193" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">다른 기기</text>
+<text x="193" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">같은 증상인지</text>
+<path d="M326 410 H358" stroke="#0b5fff" stroke-width="5"/>
+<path d="M346 399 L358 410 L346 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="362" y="260" width="258" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="491" cy="322" r="30" fill="#0b5fff"/>
+<text x="491" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">2</text>
+<text x="491" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">공유기</text>
+<text x="491" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">재시작·표시등</text>
+<path d="M624 410 H656" stroke="#0b5fff" stroke-width="5"/>
+<path d="M644 399 L656 410 L644 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="660" y="260" width="258" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="789" cy="322" r="30" fill="#0b5fff"/>
+<text x="789" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">3</text>
+<text x="789" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">DNS·프록시</text>
+<text x="789" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">기기 설정 확인</text>
+<path d="M922 410 H954" stroke="#0b5fff" stroke-width="5"/>
+<path d="M942 399 L954 410 L942 421" fill="none" stroke="#0b5fff" stroke-width="5"/>
+<rect x="958" y="260" width="258" height="300" rx="24" fill="#ffffff" stroke="#0b5fff" stroke-width="3"/>
+<circle cx="1087" cy="322" r="30" fill="#0b5fff"/>
+<text x="1087" y="332" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#ffffff">4</text>
+<text x="1087" y="410" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">와이파이</text>
+<text x="1087" y="454" text-anchor="middle" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="600" fill="#1d2939">지우고 재연결</text>
+<rect x="64" y="610" width="1152" height="120" rx="20" fill="#e8f0ff"/>
+<text x="96" y="660" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="26" font-weight="700" fill="#0b3d91">숫자 주소(8.8.8.8)는 되고 사이트만 안 되면 DNS, 둘 다 안 되면 공유기·회선입니다.</text>
+<text x="96" y="700" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="22" fill="#344054">한 기기만 안 되면 그 기기의 설정을, 모든 기기가 안 되면 공유기를 먼저 봅니다.</text>
+</svg>

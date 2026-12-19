@@ -201,7 +201,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "DNS인지 게이트웨이인지 가르는 순서를 다뤄요.",
     ],
     keywords: ["와이파이 인터넷 안 됨", "DNS", "게이트웨이", "공유기"],
-    posts: ["wifi-connected-no-internet", "wifi-password-changed-devices"],
+    posts: ["wifi-connected-no-internet", "wifi-password-changed-devices", "wifi-connected-no-internet-check-order"],
   },
   {
     slug: "wifi-speed",
