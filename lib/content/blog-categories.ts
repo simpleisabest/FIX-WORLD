@@ -110,7 +110,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "증상별로 확인 순서를 다뤄요.",
     ],
     keywords: ["레이저 프린터 줄", "인쇄 얼룩", "드럼", "토너"],
-    posts: ["laser-print-smudge-streaks", "printer-color-only-grayscale-print"],
+    posts: ["laser-print-smudge-streaks", "printer-color-only-grayscale-print", "printer-duplex-one-side-only"],
   },
   {
     slug: "driver-update",
