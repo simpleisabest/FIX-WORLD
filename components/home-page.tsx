@@ -42,6 +42,8 @@ import { PartnerCta } from "./partner-cta";
 import { brandConfig } from "@/lib/brand-config";
 import { OperatorLegal } from "./operator-legal";
 import { FamilyGrid } from "@/components/family-grid";
+import { B2bPromo } from "./b2b-promo";
+import { SupportMail } from "./support-mail";
 
 
 const quickIcons = [Camera, Monitor, FileSearch, ClipboardPaste, Headphones, PackageSearch];
@@ -212,12 +214,14 @@ export function HomePage({ locale, messages: t, searchEntries, guidesLocale, cat
       <FamilyGrid t={t} current="fix-world" />
       <footer className="footer" id="community">
         <div className="container footer__top">
-          <div><Brand compact /><p className="footer__intro">{t.footerIntro}</p><p className="footer__contact">{t.contactLabel}: <a className="footer__contact-link" href={`mailto:${brandConfig.contactEmail}`} aria-label={`${t.contactLabel}: ${brandConfig.contactEmail}`}><bdi dir="ltr">{brandConfig.contactEmail}</bdi></a></p></div>
+          <div><Brand compact /><p className="footer__intro">{t.footerIntro}</p></div>
           <nav className="footer-navigation" aria-label={t.footerNavigation}>
             <a href="#diagnose">{t.footer[0]}</a><a href="#safety">{t.footer[1]}</a><a href="#method">{t.footer[2]}</a><details id="community-info"><summary>{t.footer[3]}</summary><p>{t.community}</p></details><Link href={`/${locale}/privacy`}>{t.footer[4]}</Link><Link href={`/${locale}/terms`}>{t.footer[5]}</Link><LanguageSelector locale={locale} label={t.language} universal={t.universal} sourceTitle={t.title} />
           </nav>
         </div>
-        <div className="container footer__bottom"><OperatorLegal locale={locale} /><p className="footer__legal">© {new Date().getFullYear()} <BrandText text={t.copyright} /></p></div>
+        {/* 2026-12-20 대표님 최종 확정(`[#133112]`) — 푸터 법적 고지 바로 위, 운영사 안내 박스 1장. */}
+        <div className="container footer__b2b"><B2bPromo /></div>
+        <div className="container footer__bottom"><OperatorLegal locale={locale} /><p className="footer__legal">© {new Date().getFullYear()} <BrandText text={t.copyright} /></p><p className="footer__contact footer__support"><SupportMail email={brandConfig.contactEmail} label={t.contactLabel} /></p></div>
       </footer>
     </div>
   );

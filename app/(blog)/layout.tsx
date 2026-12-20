@@ -5,6 +5,9 @@ import "../globals.css";
 import "./blog.css";
 import { blogChrome, blogIndexingEnabled } from "@/lib/content/blog";
 import { OperatorLegal } from "@/components/operator-legal";
+import { B2bPromo } from "@/components/b2b-promo";
+import { SupportMail } from "@/components/support-mail";
+import { brandConfig } from "@/lib/brand-config";
 import { FamilyGrid } from "@/components/family-grid";
 import { getMessages } from "@/lib/messages";
 import { AdsenseScript } from "@/components/adsense-script";
@@ -90,7 +93,10 @@ export default function BlogLayout({ children }: Readonly<{ children: React.Reac
                 <Link href="/ko/privacy">{getMessages("ko").footer[4]}</Link>
                 <Link href="/ko/terms">{getMessages("ko").footer[5]}</Link>
               </nav>
+              {/* 2026-12-20 대표님 최종 확정(`[#133112]`) — 푸터 법적 고지 바로 위, 운영사 안내 박스 1장. */}
+              <div className="footer__b2b"><B2bPromo /></div>
               <OperatorLegal locale="ko" className="blog-footer__operator" />
+              <p className="footer__contact footer__support"><SupportMail email={brandConfig.contactEmail} label={getMessages("ko").contactLabel} /></p>
             </div>
           </footer>
         </div>
