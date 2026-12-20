@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="USB 인식 문제를 원인별로 구분하는 도해">
+<rect width="1280" height="800" fill="#f7f9fc"/>
+<rect x="0" y="0" width="1280" height="18" fill="#0b5fff"/>
+<text x="64" y="96" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="44" font-weight="800" fill="#101828">USB 인식 문제 — 원인별로 나눠 봅니다</text>
+<text x="64" y="146" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" fill="#475467">증상이 같은 곳에서 원인을 좁히면 시간을 아낄 수 있어요</text>
+<rect x="64" y="220" width="560" height="200" rx="22" fill="#ffffff" stroke="#0b5fff" stroke-width="2"/>
+<text x="96" y="278" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#0b5fff">포트·케이블</text>
+<text x="96" y="332" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" fill="#1d2939">다른 포트에 꽂아 보기</text>
+<text x="96" y="372" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" fill="#1d2939">케이블을 바꿔 보기</text><rect x="656" y="220" width="560" height="200" rx="22" fill="#ffffff" stroke="#0b5fff" stroke-width="2"/>
+<text x="688" y="278" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#0b5fff">허브·확장</text>
+<text x="688" y="332" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" fill="#1d2939">허브를 빼고 본체에</text>
+<text x="688" y="372" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" fill="#1d2939">직접 연결해 보기</text><rect x="64" y="450" width="560" height="200" rx="22" fill="#ffffff" stroke="#0b5fff" stroke-width="2"/>
+<text x="96" y="508" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#0b5fff">장치 관리자</text>
+<text x="96" y="562" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" fill="#1d2939">느낌표·알 수 없는 장치</text>
+<text x="96" y="602" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" fill="#1d2939">숨겨진 장치 표시 켜기</text><rect x="656" y="450" width="560" height="200" rx="22" fill="#ffffff" stroke="#0b5fff" stroke-width="2"/>
+<text x="688" y="508" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="30" font-weight="800" fill="#0b5fff">드라이버·전원</text>
+<text x="688" y="562" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" fill="#1d2939">드라이버 다시 설치</text>
+<text x="688" y="602" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" fill="#1d2939">USB 절전 해제 확인</text>
+<text x="64" y="762" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="22" fill="#667085">USB를 무리해서 힘으로 넣지 말고, 포트 안에 이물질이 없는지도 확인하세요.</text>
+</svg>

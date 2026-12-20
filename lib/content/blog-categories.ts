@@ -279,7 +279,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       "무엇이 바뀌었는지 확인하고 되돌리는 순서를 다뤄요.",
     ],
     keywords: ["윈도우 업데이트 설정", "네트워크 초기화", "프린터 설정 복구", "복원 지점"],
-    posts: ["windows-update-settings-restore", "slow-boot-startup-apps"],
+    posts: ["windows-update-settings-restore", "slow-boot-startup-apps", "usb-device-not-recognized-windows"],
   },
 ];
 
