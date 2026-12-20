@@ -220,7 +220,7 @@ export function HomePage({ locale, messages: t, searchEntries, guidesLocale, cat
           </nav>
         </div>
         {/* 2026-12-20 대표님 최종 확정(`[#133112]`) — 푸터 법적 고지 바로 위, 운영사 안내 박스 1장. */}
-        <div className="container footer__b2b"><B2bPromo /></div>
+        {locale === "ko" ? <div className="container footer__b2b"><B2bPromo /></div> : null}
         <div className="container footer__bottom"><OperatorLegal locale={locale} /><p className="footer__legal">© {new Date().getFullYear()} <BrandText text={t.copyright} /></p><p className="footer__contact footer__support"><SupportMail email={brandConfig.contactEmail} label={t.contactLabel} /></p></div>
       </footer>
     </div>
