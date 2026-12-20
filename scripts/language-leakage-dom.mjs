@@ -26,7 +26,8 @@ export function homepageRules(locale) {
   // 약관·개인정보는 접히는 안내문이 아니라 자기 주소를 가진 문서 페이지로 간다(2026-12-15).
   rules.push({selector:'.footer-navigation a[href$="/privacy"]',key:'footer.4',expected:t.footer[4]},
     {selector:'.footer-navigation a[href$="/terms"]',key:'footer.5',expected:t.footer[5]});
-  rules.push({selector:'.footer__contact',key:'contactLabel',expected:`${t.contactLabel}: ${contactEmail}`},
+  // 2026-12-20: 푸터 최하단은 [편지 SVG] support@… 한 줄(라벨 없음)로 바뀌었다(대표님 지시).
+  rules.push({selector:'.footer__contact',key:'contactLabel',expected:contactEmail},
     {selector:'.footer__contact-link',key:'contactLabel',attribute:'aria-label',expected:`${t.contactLabel}: ${contactEmail}`},
     {selector:'.footer__legal',key:'copyright',expected:`© ${new Date().getFullYear()} ${t.copyright}`});
   for (const scope of ['.header','.footer']) {
@@ -103,6 +104,8 @@ export function renderedFindings(locale, snapshot) {
     // 상단 공지 배너(components/top-banner.tsx + lib/top-banner-locale.ts)는 운영 공지 문장이라
     // 번역 사전의 UI 문구가 아니다. 로케일마다 검토된 한 문장을 그대로 쓰므로 배너 안쪽은 건너뛴다.
     if (item.locator.includes('bzt-banner')) continue;
+    // 2026-12-20: 운영사 안내 포스터(b2b-promo)는 한국어(/ko·한국어 블로그) 전용 고정 박스라 렌더 게이트에서 건너뛴다.
+    if (item.locator.includes('b2b-')) continue;
     let text = normalize(item.text);
     if (item.code && catalogue.some(language => language.code === text)) continue;
     const native = catalogue.find(language => language.code === item.lang && language.nativeName === text);
@@ -213,6 +216,8 @@ export function contentPageFindings(locale, snapshot, { url, allowed = [] }) {
     // the Korean form on /ko and the English form elsewhere are both fixed by the representative.
     if (item.locator === 'p.footer__operator-line') continue;
     if (item.locator.includes('bzt-banner')) continue;
+    // 2026-12-20: 운영사 안내 포스터(b2b-promo)는 한국어(/ko·한국어 블로그) 전용 고정 박스라 렌더 게이트에서 건너뛴다.
+    if (item.locator.includes('b2b-')) continue;
     let text = normalize(item.text);
     const native = catalogue.find((language) => language.code === item.lang && language.nativeName === text);
     if (native && (item.option || item.summary && item.lang === locale)) continue;
