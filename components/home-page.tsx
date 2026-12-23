@@ -39,6 +39,7 @@ import type { Messages } from "@/lib/messages";
 import type { SearchEntry } from "@/lib/content";
 import { AdSlot } from "./ad-slot";
 import { PartnerCta } from "./partner-cta";
+import { KoAeoBlock } from "./ko-aeo-block";
 import { brandConfig } from "@/lib/brand-config";
 import { OperatorLegal } from "./operator-legal";
 import { FamilyGrid } from "@/components/family-grid";
@@ -208,6 +209,8 @@ export function HomePage({ locale, messages: t, searchEntries, guidesLocale, cat
         <section className="section partner-section">
           <PartnerCta t={t} />
         </section>
+
+        {locale === "ko" ? <KoAeoBlock /> : null}
       </main>
 
       <AdSlot placement="after-content" label={t.advertisement} />
