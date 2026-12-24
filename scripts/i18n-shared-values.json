@@ -512,5 +512,27 @@
       "zh-CN",
       "zh-TW"
     ]
+  },
+  {
+    "key": "radar.hub.categories.software",
+    "value": "Software",
+    "locales": [
+      "en",
+      "es",
+      "pt",
+      "de",
+      "it"
+    ]
+  },
+  {
+    "key": "radar.hub.categories.hardware",
+    "value": "Hardware",
+    "locales": [
+      "en",
+      "es",
+      "pt",
+      "de",
+      "it"
+    ]
   }
 ]

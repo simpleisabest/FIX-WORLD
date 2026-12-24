@@ -3,6 +3,7 @@ import type { Locale } from "@/lib/i18n";
 import type { Messages } from "@/lib/messages";
 import { radarCategories, radarDate, radarGeneratedAt, radarItems } from "@/lib/radar";
 import { ContentFooter, ContentHeader } from "./content-shell";
+import { HubTaxonomy } from "./hub-taxonomy";
 import { PartnerCta } from "./partner-cta";
 import { RadarExplorer } from "./radar-explorer";
 
@@ -42,6 +43,7 @@ export function RadarPage({ locale, t }: { locale: Locale; t: Messages }) {
             </p>
           </div>
         </section>
+        <HubTaxonomy t={t} />
         <PartnerCta t={t} id="paid-services-radar" />
       </main>
       <ContentFooter locale={locale} t={t} />
