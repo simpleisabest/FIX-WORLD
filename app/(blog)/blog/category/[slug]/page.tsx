@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
+import { BlogCategoryGuide } from "@/components/blog-category-guide";
 import { blogChrome, blogOrigin, guideCategory, guideCategoryPath, guideCategorySocialTitle, guideCategoryTitle, GUIDE_CATEGORIES, postPath, postsInCategory } from "@/lib/content/blog";
 
 export function generateStaticParams() {
@@ -105,6 +106,8 @@ export default async function GuideCategoryPage({ params }: { params: Promise<{ 
             <Link key={item.slug} className="blog-cat-chip" href={guideCategoryPath(item.slug)}>{item.name}</Link>
           ))}
         </nav>
+
+        <BlogCategoryGuide category={category} posts={posts} />
 
         <p className="blog-note">{blogChrome.disclosure}</p>
       </div>
