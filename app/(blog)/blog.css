@@ -169,3 +169,17 @@ main { flex: 1; }
 .blog-footer__legal { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 10px; font-size: .82rem; font-weight: 700; }
 .blog-footer__legal a { min-height: 44px; display: inline-flex; align-items: center; color: var(--link); }
 .blog-footer__legal a:hover { text-decoration: underline; }
+
+/* 2026-12-24 — 카테고리 페이지 GEO·AEO 보강 블록(FAQ·글 목록 표·안쪽 링크). 기존 토큰만 사용한다. */
+.blog-cat-guide { margin: 36px 0 0; padding: 24px 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: var(--shadow); }
+.blog-cat-guide h2 { margin: 0 0 8px; color: var(--navy-950); font-size: clamp(1.3rem, 2.4vw, 1.6rem); line-height: 1.34; letter-spacing: -0.02em; }
+.blog-cat-guide__lead { margin: 0 0 18px; color: var(--muted); font-size: 0.96rem; line-height: 1.72; }
+.blog-cat-guide__faq { display: grid; gap: 16px; }
+.blog-cat-guide__faq h3 { margin: 0 0 6px; color: var(--navy-900); font-size: 1.04rem; line-height: 1.5; }
+.blog-cat-guide__faq p { margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.76; }
+.blog-cat-guide__table { margin: 22px 0 0; }
+.blog-cat-guide__table a { color: var(--link); font-weight: 800; text-decoration: underline; text-underline-offset: 2px; }
+.blog-cat-guide__links { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+.blog-cat-guide__links a { display: inline-flex; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-soft); color: var(--navy-950); font-size: 0.85rem; font-weight: 800; }
+.blog-cat-guide__links a:hover { border-color: var(--blue-600); color: var(--link); }
+.blog-cat-guide__copy { margin: 18px 0 0; color: var(--muted); font-size: 0.8rem; }
