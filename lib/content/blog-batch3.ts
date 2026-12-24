@@ -251,7 +251,7 @@ export const batch3Posts: BlogPost[] = [
           "365일 자동 블로그·숏폼 영업 시스템",
           "문의·결제·고객 안내를 한 화면으로 연결"
         ,
-          "문의: asizio@naver.com"],
+          "문의: support@bizaito.com"],
         href: "https://www.bizaito.com?utm_source=fixworld&utm_medium=referral&utm_campaign=blog-bluetooth",
         cta: "맞춤 제작 안내 보기 →",
         screenshot: { src: "/blog/bizaito-store-products.webp", alt: "비자이토 스토어의 사업자 쇼핑몰과 그룹 패키지 상품 카드가 보이는 실제 화면" },
@@ -490,7 +490,7 @@ export const batch3Posts: BlogPost[] = [
           "365일 자동 블로그·숏폼 영업 시스템",
           "문의·결제·고객 안내를 한 화면으로 연결"
         ,
-          "문의: asizio@naver.com"],
+          "문의: support@bizaito.com"],
         href: "https://www.bizaito.com?utm_source=fixworld&utm_medium=referral&utm_campaign=blog-battery",
         cta: "맞춤 제작 안내 보기 →",
         screenshot: { src: "/blog/bizaito-store-products.webp", alt: "비자이토 스토어의 사업자 쇼핑몰과 그룹 패키지 상품 카드가 보이는 실제 화면" },
@@ -734,7 +734,7 @@ export const batch3Posts: BlogPost[] = [
           "365일 자동 블로그·숏폼 영업 시스템",
           "문의·결제·고객 안내를 한 화면으로 연결"
         ,
-          "문의: asizio@naver.com"],
+          "문의: support@bizaito.com"],
         href: "https://www.bizaito.com?utm_source=fixworld&utm_medium=referral&utm_campaign=blog-wifi",
         cta: "맞춤 제작 안내 보기 →",
         screenshot: { src: "/blog/bizaito-store-products.webp", alt: "비자이토 스토어의 사업자 쇼핑몰과 그룹 패키지 상품 카드가 보이는 실제 화면" },

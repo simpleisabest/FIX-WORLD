@@ -266,7 +266,7 @@ export const sharedPrinterAccessDenied: BlogPost = {
         "프랜차이즈·청소·에어컨·전국 지점·네트워크 사업자 전용몰 구축",
         "365일 자동 블로그·숏폼 영업 시스템",
         "문의·결제·고객 안내를 한 화면으로 연결",
-        "문의: asizio@naver.com"
+        "문의: support@bizaito.com"
       ],
       href: "https://www.bizaito.com?utm_source=fixworld&utm_medium=referral&utm_campaign=blog-shared-printer",
       cta: "맞춤 제작 안내 보기 →",

@@ -205,7 +205,7 @@ export const batch11Posts: BlogPost[] = [
               { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
               { label: "온라인 세일즈맨 365 — 지점·사업자 홈페이지 구조", href: "https://www.bizaito.com/salesman365" },
               { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
-              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
+              { label: "문의 메일 support@bizaito.com", href: "mailto:support@bizaito.com" },
             ],
           },
           {
@@ -429,7 +429,7 @@ export const batch11Posts: BlogPost[] = [
               { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
               { label: "온라인 세일즈맨 365 — 지점·사업자 홈페이지 구조", href: "https://www.bizaito.com/salesman365" },
               { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
-              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
+              { label: "문의 메일 support@bizaito.com", href: "mailto:support@bizaito.com" },
             ],
           },
           {
@@ -653,7 +653,7 @@ export const batch11Posts: BlogPost[] = [
               { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
               { label: "온라인 세일즈맨 365 — 지점·사업자 홈페이지 구조", href: "https://www.bizaito.com/salesman365" },
               { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
-              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
+              { label: "문의 메일 support@bizaito.com", href: "mailto:support@bizaito.com" },
             ],
           },
           {

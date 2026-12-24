@@ -210,8 +210,8 @@ export const batch8Posts: BlogPost[] = [
               "href": "https://www.daangn.com/kr/group/791226/"
             },
             {
-              "label": "문의 메일 asizio@naver.com",
-              "href": "mailto:asizio@naver.com"
+              "label": "문의 메일 support@bizaito.com",
+              "href": "mailto:support@bizaito.com"
             }
           ]
         }
