@@ -196,7 +196,35 @@
       "searchPlaceholder": "Model, error code or keyword",
       "searchEmpty": "No entry matches that search.",
       "searchCount": "{count} entries",
-      "allCategories": "All machines and software"
+      "allCategories": "All machines and software",
+      "hub": {
+        "title": "Encyclopedia scope: nine device and software domains",
+        "lede": "FIX WORLD covers everything that can break in software and hardware, except living things. The nine domains below are the top-level categories of the encyclopedia, and the live radar feeds that belong to each domain appear on the same card.",
+        "exclude": "Diseases, diagnosis and prescriptions for people or animals are outside our scope. We cover only the faults and fixes of machines, software and devices.",
+        "connected": "Live radar feeds",
+        "categories": {
+          "software": "Software",
+          "hardware": "Hardware",
+          "machineTool": "Machine tools",
+          "factoryMachine": "Factory machines",
+          "electronics": "Electronics",
+          "appliance": "Home appliances",
+          "automotive": "Automotive",
+          "discontinued": "Discontinued products archive",
+          "petDevice": "Pet devices"
+        },
+        "sub": {
+          "software": "Operating systems · browsers · apps · drivers · updates",
+          "hardware": "PCs · laptops · peripherals · printers · storage",
+          "machineTool": "CNC · lathes · milling · PLC · industrial robots",
+          "factoryMachine": "Compressors · pumps · boilers · chillers · injection moulders · presses",
+          "electronics": "Chargers · batteries · sensors · measuring instruments",
+          "appliance": "Refrigerators · washers · air conditioners · cooking · smart home",
+          "automotive": "OBD2 · warning lights · EVs · charging · 12V batteries",
+          "discontinued": "End-of-life parts · legacy firmware · manuals · replacements",
+          "petDevice": "Auto feeders · water fountains · smart collars · pet cameras"
+        }
+      }
     },
     "partners": {
       "eyebrow": "PAID SERVICES FROM THE SAME TEAM",
@@ -461,7 +489,35 @@
       "searchPlaceholder": "모델명, 오류 코드, 키워드",
       "searchEmpty": "조건에 맞는 항목이 없습니다.",
       "searchCount": "{count}건",
-      "allCategories": "전체 기계·소프트웨어"
+      "allCategories": "전체 기계·소프트웨어",
+      "hub": {
+        "title": "백과 범위 — 기계·소프트웨어 9개 분야",
+        "lede": "픽스월드는 소프트웨어와 하드웨어에서 고장 날 수 있는 모든 것을 다룹니다. 단, 생물은 제외합니다. 아래 9개 분야가 백과의 최상위 분류이며, 분야에 속한 실시간 레이더 피드가 같은 카드에 표시됩니다.",
+        "exclude": "사람·동물의 질환·진료·처방은 다루지 않습니다. 기계·소프트웨어·기기의 고장 증상과 해결 방법만 다룹니다.",
+        "connected": "실시간 레이더 연결",
+        "categories": {
+          "software": "소프트웨어",
+          "hardware": "하드웨어",
+          "machineTool": "공작기계",
+          "factoryMachine": "공장기계",
+          "electronics": "전자제품",
+          "appliance": "가전",
+          "automotive": "자동차",
+          "discontinued": "단종 제품 아카이브",
+          "petDevice": "펫 기기"
+        },
+        "sub": {
+          "software": "운영체제 · 브라우저 · 앱 · 드라이버 · 업데이트",
+          "hardware": "PC · 노트북 · 주변기기 · 프린터 · 저장장치",
+          "machineTool": "CNC · 선반 · 밀링 · PLC · 산업용 로봇",
+          "factoryMachine": "컴프레서 · 펌프 · 보일러 · 칠러 · 사출기 · 프레스",
+          "electronics": "충전기 · 배터리 · 센서 · 계측기",
+          "appliance": "냉장고 · 세탁기 · 에어컨 · 조리기기 · 스마트홈",
+          "automotive": "OBD2 · 경고등 · 전기차 · 충전 · 12V 배터리",
+          "discontinued": "단종 부품 · 옛 펌웨어 · 매뉴얼 · 대체품",
+          "petDevice": "자동 급식기 · 정수기 · 스마트 목걸이 · 펫 카메라"
+        }
+      }
     },
     "partners": {
       "eyebrow": "같은 팀이 운영하는 유료 서비스",
@@ -726,7 +782,35 @@
       "searchPlaceholder": "型番・エラーコード・キーワード",
       "searchEmpty": "該当する項目はありません。",
       "searchCount": "{count}件",
-      "allCategories": "すべての機械・ソフトウェア"
+      "allCategories": "すべての機械・ソフトウェア",
+      "hub": {
+        "title": "百科の範囲 — 機械・ソフトウェア9分野",
+        "lede": "FIX WORLDはソフトウェアとハードウェアで壊れうるものをすべて扱います。ただし生き物は除きます。下の9分野が百科の最上位分類で、その分野のライブレーダーフィードを同じカードに表示します。",
+        "exclude": "人や動物の疾患・診断・処方は扱いません。機械・ソフトウェア・機器の故障症状と解決方法のみを扱います。",
+        "connected": "ライブレーダー連携",
+        "categories": {
+          "software": "ソフトウェア",
+          "hardware": "ハードウェア",
+          "machineTool": "工作機械",
+          "factoryMachine": "工場機械",
+          "electronics": "電子機器",
+          "appliance": "家電",
+          "automotive": "自動車",
+          "discontinued": "廃番製品アーカイブ",
+          "petDevice": "ペット機器"
+        },
+        "sub": {
+          "software": "OS・ブラウザ・アプリ・ドライバー・アップデート",
+          "hardware": "PC・ノートPC・周辺機器・プリンター・ストレージ",
+          "machineTool": "CNC・旋盤・フライス盤・PLC・産業用ロボット",
+          "factoryMachine": "コンプレッサー・ポンプ・ボイラー・チラー・射出成形機・プレス機",
+          "electronics": "充電器・バッテリー・センサー・計測器",
+          "appliance": "冷蔵庫・洗濯機・エアコン・調理機器・スマートホーム",
+          "automotive": "OBD2・警告灯・電気自動車・充電・12Vバッテリー",
+          "discontinued": "廃番部品・旧ファームウェア・マニュアル・代替品",
+          "petDevice": "自動給餌器・給水器・スマート首輪・ペットカメラ"
+        }
+      }
     },
     "partners": {
       "eyebrow": "同じチームが運営する有料サービス",
@@ -991,7 +1075,35 @@
       "searchPlaceholder": "Modelo, código de error o palabra clave",
       "searchEmpty": "Ningún registro coincide con la búsqueda.",
       "searchCount": "{count} registros",
-      "allCategories": "Todas las máquinas y el software"
+      "allCategories": "Todas las máquinas y el software",
+      "hub": {
+        "title": "Alcance de la enciclopedia: nueve dominios de máquinas y software",
+        "lede": "FIX WORLD cubre todo lo que puede averiarse en software y hardware, salvo los seres vivos. Los nueve dominios de abajo son las categorías principales de la enciclopedia y en cada tarjeta se muestran los canales del radar en directo que le corresponden.",
+        "exclude": "Las enfermedades, el diagnóstico y las recetas de personas o animales quedan fuera de nuestro alcance. Solo cubrimos las averías y soluciones de máquinas, software y dispositivos.",
+        "connected": "Canales del radar en directo",
+        "categories": {
+          "software": "Software",
+          "hardware": "Hardware",
+          "machineTool": "Máquinas herramienta",
+          "factoryMachine": "Máquinas de fábrica",
+          "electronics": "Electrónica",
+          "appliance": "Electrodomésticos",
+          "automotive": "Automoción",
+          "discontinued": "Archivo de productos descatalogados",
+          "petDevice": "Dispositivos para mascotas"
+        },
+        "sub": {
+          "software": "Sistemas operativos · navegadores · apps · controladores · actualizaciones",
+          "hardware": "PC · portátiles · periféricos · impresoras · almacenamiento",
+          "machineTool": "CNC · tornos · fresadoras · PLC · robots industriales",
+          "factoryMachine": "Compresores · bombas · calderas · enfriadoras · inyectoras · prensas",
+          "electronics": "Cargadores · baterías · sensores · instrumentos de medida",
+          "appliance": "Frigoríficos · lavadoras · aires acondicionados · cocina · hogar inteligente",
+          "automotive": "OBD2 · testigos · coches eléctricos · carga · baterías de 12 V",
+          "discontinued": "Piezas descatalogadas · firmware antiguo · manuales · recambios",
+          "petDevice": "Comederos automáticos · fuentes · collares inteligentes · cámaras para mascotas"
+        }
+      }
     },
     "partners": {
       "eyebrow": "SERVICIOS DE PAGO DEL MISMO EQUIPO",
@@ -1256,7 +1368,35 @@
       "searchPlaceholder": "Modelo, código de erro ou palavra-chave",
       "searchEmpty": "Nenhum registro corresponde à busca.",
       "searchCount": "{count} registros",
-      "allCategories": "Todas as máquinas e softwares"
+      "allCategories": "Todas as máquinas e softwares",
+      "hub": {
+        "title": "Âmbito da enciclopédia: nove domínios de máquinas e software",
+        "lede": "O FIX WORLD cobre tudo o que pode avariar em software e hardware, exceto seres vivos. Os nove domínios abaixo são as categorias principais da enciclopédia e, em cada cartão, aparecem os canais do radar em direto que lhe pertencem.",
+        "exclude": "Doenças, diagnóstico e receitas de pessoas ou animais estão fora do nosso âmbito. Cobrimos apenas avarias e soluções de máquinas, software e dispositivos.",
+        "connected": "Canais do radar em direto",
+        "categories": {
+          "software": "Software",
+          "hardware": "Hardware",
+          "machineTool": "Máquinas-ferramenta",
+          "factoryMachine": "Máquinas fabris",
+          "electronics": "Eletrónica",
+          "appliance": "Eletrodomésticos",
+          "automotive": "Automóvel",
+          "discontinued": "Arquivo de produtos descontinuados",
+          "petDevice": "Dispositivos para animais de estimação"
+        },
+        "sub": {
+          "software": "Sistemas operativos · navegadores · apps · controladores · atualizações",
+          "hardware": "PC · portáteis · periféricos · impressoras · armazenamento",
+          "machineTool": "CNC · tornos · fresadoras · PLC · robôs industriais",
+          "factoryMachine": "Compressores · bombas · caldeiras · chillers · injetoras · prensas",
+          "electronics": "Carregadores · baterias · sensores · instrumentos de medição",
+          "appliance": "Frigoríficos · máquinas de lavar · ar condicionado · cozinha · casa inteligente",
+          "automotive": "OBD2 · luzes de aviso · elétricos · carregamento · baterias de 12 V",
+          "discontinued": "Peças descontinuadas · firmware antigo · manuais · substituições",
+          "petDevice": "Comedouros automáticos · bebedouros · coleiras inteligentes · câmaras para animais"
+        }
+      }
     },
     "partners": {
       "eyebrow": "SERVIÇOS PAGOS DA MESMA EQUIPE",
@@ -1521,7 +1661,35 @@
       "searchPlaceholder": "Modell, Fehlercode oder Stichwort",
       "searchEmpty": "Kein Eintrag passt zur Suche.",
       "searchCount": "{count} Einträge",
-      "allCategories": "Alle Maschinen und Software"
+      "allCategories": "Alle Maschinen und Software",
+      "hub": {
+        "title": "Lexikon-Umfang: neun Bereiche für Maschinen und Software",
+        "lede": "FIX WORLD behandelt alles, was an Software und Hardware kaputtgehen kann – außer Lebewesen. Die neun Bereiche unten sind die obersten Kategorien des Lexikons; die zugehörigen Live-Radar-Feeds stehen auf derselben Karte.",
+        "exclude": "Krankheiten, Diagnosen und Verordnungen für Menschen oder Tiere liegen außerhalb unseres Bereichs. Wir behandeln nur Störungen und Lösungen von Maschinen, Software und Geräten.",
+        "connected": "Live-Radar-Feeds",
+        "categories": {
+          "software": "Software",
+          "hardware": "Hardware",
+          "machineTool": "Werkzeugmaschinen",
+          "factoryMachine": "Fabrikmaschinen",
+          "electronics": "Elektronik",
+          "appliance": "Haushaltsgeräte",
+          "automotive": "Fahrzeuge",
+          "discontinued": "Archiv abgekündigter Produkte",
+          "petDevice": "Tiergeräte"
+        },
+        "sub": {
+          "software": "Betriebssysteme · Browser · Apps · Treiber · Updates",
+          "hardware": "PCs · Notebooks · Peripherie · Drucker · Speicher",
+          "machineTool": "CNC · Drehmaschinen · Fräsen · SPS · Industrieroboter",
+          "factoryMachine": "Kompressoren · Pumpen · Kessel · Kältemaschinen · Spritzguss · Pressen",
+          "electronics": "Ladegeräte · Akkus · Sensoren · Messgeräte",
+          "appliance": "Kühlschränke · Waschmaschinen · Klimaanlagen · Küchengeräte · Smart Home",
+          "automotive": "OBD2 · Warnleuchten · Elektroautos · Laden · 12-V-Batterien",
+          "discontinued": "Abgekündigte Teile · alte Firmware · Handbücher · Ersatz",
+          "petDevice": "Futterautomaten · Tränken · Smart-Halsbänder · Tierkameras"
+        }
+      }
     },
     "partners": {
       "eyebrow": "KOSTENPFLICHTIGE DIENSTE AUS DEM GLEICHEN TEAM",
@@ -1786,7 +1954,35 @@
       "searchPlaceholder": "Modèle, code d'erreur ou mot-clé",
       "searchEmpty": "Aucune entrée ne correspond à la recherche.",
       "searchCount": "{count} entrées",
-      "allCategories": "Toutes les machines et logiciels"
+      "allCategories": "Toutes les machines et logiciels",
+      "hub": {
+        "title": "Périmètre de l'encyclopédie : neuf domaines machines et logiciels",
+        "lede": "FIX WORLD couvre tout ce qui peut tomber en panne dans les logiciels et le matériel, sauf les êtres vivants. Les neuf domaines ci-dessous sont les catégories principales de l'encyclopédie ; les flux du radar en direct qui leur correspondent figurent sur la même fiche.",
+        "exclude": "Les maladies, diagnostics et ordonnances pour les personnes ou les animaux sont hors de notre périmètre. Nous ne couvrons que les pannes et solutions des machines, logiciels et appareils.",
+        "connected": "Flux du radar en direct",
+        "categories": {
+          "software": "Logiciels",
+          "hardware": "Matériel",
+          "machineTool": "Machines-outils",
+          "factoryMachine": "Machines d'usine",
+          "electronics": "Électronique",
+          "appliance": "Électroménager",
+          "automotive": "Automobile",
+          "discontinued": "Archive des produits arrêtés",
+          "petDevice": "Appareils pour animaux"
+        },
+        "sub": {
+          "software": "Systèmes d'exploitation · navigateurs · applications · pilotes · mises à jour",
+          "hardware": "PC · portables · périphériques · imprimantes · stockage",
+          "machineTool": "CNC · tours · fraiseuses · automate programmable · robots industriels",
+          "factoryMachine": "Compresseurs · pompes · chaudières · groupes de froid · presses à injecter · presses",
+          "electronics": "Chargeurs · batteries · capteurs · instruments de mesure",
+          "appliance": "Réfrigérateurs · lave-linge · climatiseurs · cuisine · maison connectée",
+          "automotive": "OBD2 · voyants · voitures électriques · recharge · batteries 12 V",
+          "discontinued": "Pièces arrêtées · anciens firmwares · manuels · remplacements",
+          "petDevice": "Distributeurs automatiques · fontaines · colliers connectés · caméras pour animaux"
+        }
+      }
     },
     "partners": {
       "eyebrow": "SERVICES PAYANTS DE LA MÊME ÉQUIPE",
@@ -2051,7 +2247,35 @@
       "searchPlaceholder": "型号、错误代码或关键词",
       "searchEmpty": "没有符合条件的条目。",
       "searchCount": "{count} 条",
-      "allCategories": "全部机械与软件"
+      "allCategories": "全部机械与软件",
+      "hub": {
+        "title": "百科范围：九大机械与软件领域",
+        "lede": "FIX WORLD 涵盖软件和硬件中一切可能发生故障的事物，但不包括生物。以下九个领域是百科的顶层分类，每个卡片上会显示属于该领域的实时雷达信息源。",
+        "exclude": "人和动物的疾病、诊断与处方不在我们的范围内。我们只介绍机器、软件和设备的故障现象与解决方法。",
+        "connected": "实时雷达信息源",
+        "categories": {
+          "software": "软件",
+          "hardware": "硬件",
+          "machineTool": "机床",
+          "factoryMachine": "工厂机械",
+          "electronics": "电子产品",
+          "appliance": "家用电器",
+          "automotive": "汽车",
+          "discontinued": "停产产品档案",
+          "petDevice": "宠物设备"
+        },
+        "sub": {
+          "software": "操作系统 · 浏览器 · 应用 · 驱动 · 更新",
+          "hardware": "台式机 · 笔记本 · 外设 · 打印机 · 存储",
+          "machineTool": "数控 · 车床 · 铣床 · PLC · 工业机器人",
+          "factoryMachine": "压缩机 · 泵 · 锅炉 · 冷水机 · 注塑机 · 压力机",
+          "electronics": "充电器 · 电池 · 传感器 · 测量仪器",
+          "appliance": "冰箱 · 洗衣机 · 空调 · 厨房电器 · 智能家居",
+          "automotive": "OBD2 · 故障灯 · 电动车 · 充电 · 12V 电池",
+          "discontinued": "停产零件 · 旧固件 · 手册 · 替代品",
+          "petDevice": "自动喂食器 · 饮水机 · 智能项圈 · 宠物摄像头"
+        }
+      }
     },
     "partners": {
       "eyebrow": "同一团队运营的付费服务",
@@ -2316,7 +2540,35 @@
       "searchPlaceholder": "型號、錯誤代碼或關鍵字",
       "searchEmpty": "沒有符合條件的項目。",
       "searchCount": "{count} 筆",
-      "allCategories": "全部機械與軟體"
+      "allCategories": "全部機械與軟體",
+      "hub": {
+        "title": "百科範圍：九大機械與軟體領域",
+        "lede": "FIX WORLD 涵蓋軟體與硬體中一切可能故障的事物，但不包括生物。以下九個領域是百科的頂層分類，每張卡片會顯示屬於該領域的即時雷達資訊源。",
+        "exclude": "人與動物的疾病、診斷與處方不在我們的範圍內。我們只介紹機器、軟體與裝置的故障現象與解決方法。",
+        "connected": "即時雷達資訊源",
+        "categories": {
+          "software": "軟體",
+          "hardware": "硬體",
+          "machineTool": "工具機",
+          "factoryMachine": "工廠機械",
+          "electronics": "電子產品",
+          "appliance": "家用電器",
+          "automotive": "汽車",
+          "discontinued": "停產產品檔案",
+          "petDevice": "寵物裝置"
+        },
+        "sub": {
+          "software": "作業系統 · 瀏覽器 · 應用 · 驅動 · 更新",
+          "hardware": "桌機 · 筆電 · 周邊 · 印表機 · 儲存",
+          "machineTool": "數控 · 車床 · 銑床 · PLC · 工業機器人",
+          "factoryMachine": "壓縮機 · 泵浦 · 鍋爐 · 冰水機 · 射出機 · 沖壓機",
+          "electronics": "充電器 · 電池 · 感測器 · 量測儀器",
+          "appliance": "冰箱 · 洗衣機 · 冷氣 · 廚房家電 · 智慧家庭",
+          "automotive": "OBD2 · 故障燈 · 電動車 · 充電 · 12V 電池",
+          "discontinued": "停產零件 · 舊韌體 · 手冊 · 替代品",
+          "petDevice": "自動餵食器 · 飲水機 · 智慧項圈 · 寵物攝影機"
+        }
+      }
     },
     "partners": {
       "eyebrow": "同一團隊經營的付費服務",
@@ -2581,7 +2833,35 @@
       "searchPlaceholder": "मॉडल, त्रुटि कोड या कीवर्ड",
       "searchEmpty": "इस खोज से कोई प्रविष्टि मेल नहीं खाती।",
       "searchCount": "{count} प्रविष्टियाँ",
-      "allCategories": "सभी मशीनें और सॉफ़्टवेयर"
+      "allCategories": "सभी मशीनें और सॉफ़्टवेयर",
+      "hub": {
+        "title": "विश्वकोश का दायरा: मशीन और सॉफ़्टवेयर के नौ क्षेत्र",
+        "lede": "FIX WORLD सॉफ़्टवेयर और हार्डवेयर की हर उस चीज़ को कवर करता है जो खराब हो सकती है, सिवाय जीवों के। नीचे दिए नौ क्षेत्र विश्वकोश की शीर्ष श्रेणियाँ हैं; हर कार्ड पर उसी क्षेत्र के लाइव रडार फ़ीड दिखते हैं।",
+        "exclude": "मनुष्यों या जानवरों की बीमारियाँ, जाँच और दवाएँ हमारे दायरे से बाहर हैं। हम केवल मशीनों, सॉफ़्टवेयर और उपकरणों की खराबी और समाधान बताते हैं।",
+        "connected": "लाइव रडार फ़ीड",
+        "categories": {
+          "software": "सॉफ़्टवेयर",
+          "hardware": "हार्डवेयर",
+          "machineTool": "मशीन टूल",
+          "factoryMachine": "फ़ैक्टरी मशीनें",
+          "electronics": "इलेक्ट्रॉनिक्स",
+          "appliance": "घरेलू उपकरण",
+          "automotive": "वाहन",
+          "discontinued": "बंद हुए उत्पादों का संग्रह",
+          "petDevice": "पालतू उपकरण"
+        },
+        "sub": {
+          "software": "ऑपरेटिंग सिस्टम · ब्राउज़र · ऐप · ड्राइवर · अपडेट",
+          "hardware": "पीसी · लैपटॉप · परिधीय उपकरण · प्रिंटर · स्टोरेज",
+          "machineTool": "CNC · लेथ · मिलिंग · PLC · औद्योगिक रोबोट",
+          "factoryMachine": "कंप्रेसर · पंप · बॉयलर · चिलर · इंजेक्शन मोल्डर · प्रेस",
+          "electronics": "चार्जर · बैटरी · सेंसर · माप उपकरण",
+          "appliance": "फ्रिज · वॉशिंग मशीन · एसी · रसोई उपकरण · स्मार्ट होम",
+          "automotive": "OBD2 · चेतावनी लाइट · इलेक्ट्रिक कार · चार्जिंग · 12V बैटरी",
+          "discontinued": "बंद पुर्जे · पुराना फ़र्मवेयर · मैनुअल · विकल्प",
+          "petDevice": "ऑटो फ़ीडर · पानी का फ़व्वारा · स्मार्ट कॉलर · पालतू कैमरा"
+        }
+      }
     },
     "partners": {
       "eyebrow": "उसी टीम की सशुल्क सेवाएँ",
@@ -2846,7 +3126,35 @@
       "searchPlaceholder": "Model, kode kesalahan, atau kata kunci",
       "searchEmpty": "Tidak ada entri yang cocok dengan pencarian.",
       "searchCount": "{count} entri",
-      "allCategories": "Semua mesin dan perangkat lunak"
+      "allCategories": "Semua mesin dan perangkat lunak",
+      "hub": {
+        "title": "Cakupan ensiklopedia: sembilan domain mesin dan perangkat lunak",
+        "lede": "FIX WORLD mencakup semua yang bisa rusak pada perangkat lunak dan perangkat keras, kecuali makhluk hidup. Sembilan domain di bawah ini adalah kategori utama ensiklopedia; feed radar langsung yang termasuk di dalamnya tampil pada kartu yang sama.",
+        "exclude": "Penyakit, diagnosis, dan resep untuk manusia atau hewan berada di luar cakupan kami. Kami hanya membahas gangguan dan solusi mesin, perangkat lunak, dan perangkat.",
+        "connected": "Feed radar langsung",
+        "categories": {
+          "software": "Perangkat lunak",
+          "hardware": "Perangkat keras",
+          "machineTool": "Mesin perkakas",
+          "factoryMachine": "Mesin pabrik",
+          "electronics": "Perangkat elektronik",
+          "appliance": "Peralatan rumah",
+          "automotive": "Otomotif",
+          "discontinued": "Arsip produk diskontinu",
+          "petDevice": "Perangkat hewan peliharaan"
+        },
+        "sub": {
+          "software": "Sistem operasi · peramban · aplikasi · driver · pembaruan",
+          "hardware": "PC · laptop · periferal · printer · penyimpanan",
+          "machineTool": "CNC · bubut · frais · PLC · robot industri",
+          "factoryMachine": "Kompresor · pompa · boiler · chiller · mesin suntik · press",
+          "electronics": "Pengisi daya · baterai · sensor · alat ukur",
+          "appliance": "Kulkas · mesin cuci · AC · alat masak · rumah pintar",
+          "automotive": "OBD2 · lampu peringatan · mobil listrik · pengisian daya · baterai 12V",
+          "discontinued": "Suku cadang diskontinu · firmware lama · manual · pengganti",
+          "petDevice": "Pemberi makan otomatis · air mancur · kalung pintar · kamera hewan"
+        }
+      }
     },
     "partners": {
       "eyebrow": "LAYANAN BERBAYAR DARI TIM YANG SAMA",
@@ -3111,7 +3419,35 @@
       "searchPlaceholder": "Modello, codice di errore o parola chiave",
       "searchEmpty": "Nessuna voce corrisponde alla ricerca.",
       "searchCount": "{count} voci",
-      "allCategories": "Tutte le macchine e i software"
+      "allCategories": "Tutte le macchine e i software",
+      "hub": {
+        "title": "Ambito dell'enciclopedia: nove domini di macchine e software",
+        "lede": "FIX WORLD copre tutto ciò che può guastarsi in software e hardware, tranne gli esseri viventi. I nove domini qui sotto sono le categorie principali dell'enciclopedia; in ogni scheda compaiono i feed del radar in diretta che vi appartengono.",
+        "exclude": "Malattie, diagnosi e prescrizioni per persone o animali sono fuori dal nostro ambito. Trattiamo solo guasti e soluzioni di macchine, software e dispositivi.",
+        "connected": "Feed del radar in diretta",
+        "categories": {
+          "software": "Software",
+          "hardware": "Hardware",
+          "machineTool": "Macchine utensili",
+          "factoryMachine": "Macchine industriali",
+          "electronics": "Elettronica",
+          "appliance": "Elettrodomestici",
+          "automotive": "Automobili",
+          "discontinued": "Archivio prodotti fuori produzione",
+          "petDevice": "Dispositivi per animali"
+        },
+        "sub": {
+          "software": "Sistemi operativi · browser · app · driver · aggiornamenti",
+          "hardware": "PC · portatili · periferiche · stampanti · memoria",
+          "machineTool": "CNC · torni · fresatrici · PLC · robot industriali",
+          "factoryMachine": "Compressori · pompe · caldaie · refrigeratori · presse a iniezione · presse",
+          "electronics": "Caricabatterie · batterie · sensori · strumenti di misura",
+          "appliance": "Frigoriferi · lavatrici · condizionatori · cottura · casa intelligente",
+          "automotive": "OBD2 · spie di avviso · auto elettriche · ricarica · batterie 12V",
+          "discontinued": "Ricambi fuori produzione · vecchi firmware · manuali · sostituti",
+          "petDevice": "Mangiatoie automatiche · fontanelle · collari intelligenti · telecamere per animali"
+        }
+      }
     },
     "partners": {
       "eyebrow": "SERVIZI A PAGAMENTO DELLO STESSO TEAM",
@@ -3376,7 +3712,35 @@
       "searchPlaceholder": "Model, mã lỗi hoặc từ khóa",
       "searchEmpty": "Không có mục nào khớp với tìm kiếm.",
       "searchCount": "{count} mục",
-      "allCategories": "Tất cả máy móc và phần mềm"
+      "allCategories": "Tất cả máy móc và phần mềm",
+      "hub": {
+        "title": "Phạm vi bách khoa: chín lĩnh vực máy móc và phần mềm",
+        "lede": "FIX WORLD bao quát mọi thứ có thể hỏng trong phần mềm và phần cứng, trừ sinh vật. Chín lĩnh vực dưới đây là các nhóm cấp cao nhất của bách khoa; nguồn radar trực tiếp thuộc lĩnh vực nào sẽ hiện trên cùng thẻ đó.",
+        "exclude": "Bệnh tật, chẩn đoán và đơn thuốc cho người hay động vật nằm ngoài phạm vi của chúng tôi. Chúng tôi chỉ trình bày sự cố và cách khắc phục của máy móc, phần mềm và thiết bị.",
+        "connected": "Nguồn radar trực tiếp",
+        "categories": {
+          "software": "Phần mềm",
+          "hardware": "Phần cứng",
+          "machineTool": "Máy công cụ",
+          "factoryMachine": "Máy nhà xưởng",
+          "electronics": "Điện tử",
+          "appliance": "Đồ gia dụng",
+          "automotive": "Ô tô",
+          "discontinued": "Lưu trữ sản phẩm ngừng sản xuất",
+          "petDevice": "Thiết bị thú cưng"
+        },
+        "sub": {
+          "software": "Hệ điều hành · trình duyệt · ứng dụng · trình điều khiển · cập nhật",
+          "hardware": "PC · laptop · thiết bị ngoại vi · máy in · lưu trữ",
+          "machineTool": "CNC · máy tiện · phay · PLC · robot công nghiệp",
+          "factoryMachine": "Máy nén · bơm · nồi hơi · máy làm lạnh · máy ép phun · máy dập",
+          "electronics": "Sạc · pin · cảm biến · thiết bị đo",
+          "appliance": "Tủ lạnh · máy giặt · điều hòa · bếp · nhà thông minh",
+          "automotive": "OBD2 · đèn cảnh báo · xe điện · sạc · ắc quy 12V",
+          "discontinued": "Linh kiện ngừng sản xuất · firmware cũ · tài liệu · hàng thay thế",
+          "petDevice": "Máy cho ăn tự động · máy lọc nước · vòng cổ thông minh · camera thú cưng"
+        }
+      }
     },
     "partners": {
       "eyebrow": "DỊCH VỤ TRẢ PHÍ CỦA CÙNG ĐỘI NGŨ",
@@ -3641,7 +4005,35 @@
       "searchPlaceholder": "الطراز أو رمز الخطأ أو الكلمة المفتاحية",
       "searchEmpty": "لا يوجد سجل يطابق البحث.",
       "searchCount": "{count} سجلًا",
-      "allCategories": "كل الآلات والبرمجيات"
+      "allCategories": "كل الآلات والبرمجيات",
+      "hub": {
+        "title": "نطاق الموسوعة: تسعة مجالات للآلات والبرمجيات",
+        "lede": "تغطي FIX WORLD كل ما يمكن أن يتعطل في البرمجيات والعتاد، باستثناء الكائنات الحية. المجالات التسعة أدناه هي الفئات العليا للموسوعة، وتظهر على كل بطاقة مصادر الرادار المباشر التي تنتمي إليها.",
+        "exclude": "الأمراض والتشخيص والوصفات الطبية للإنسان أو الحيوان خارج نطاقنا. نحن نغطي فقط أعطال الآلات والبرمجيات والأجهزة وطرق إصلاحها.",
+        "connected": "مصادر الرادار المباشر",
+        "categories": {
+          "software": "البرمجيات",
+          "hardware": "العتاد",
+          "machineTool": "آلات التشغيل",
+          "factoryMachine": "آلات المصانع",
+          "electronics": "الإلكترونيات",
+          "appliance": "الأجهزة المنزلية",
+          "automotive": "السيارات",
+          "discontinued": "أرشيف المنتجات المتوقفة",
+          "petDevice": "أجهزة الحيوانات الأليفة"
+        },
+        "sub": {
+          "software": "أنظمة التشغيل · المتصفحات · التطبيقات · التعريفات · التحديثات",
+          "hardware": "الحواسيب · الحواسيب المحمولة · الملحقات · الطابعات · التخزين",
+          "machineTool": "CNC · المخارط · التفريز · PLC · الروبوتات الصناعية",
+          "factoryMachine": "الضواغط · المضخات · الغلايات · المبردات · ماكينات الحقن · المكابس",
+          "electronics": "الشواحن · البطاريات · المستشعرات · أجهزة القياس",
+          "appliance": "الثلاجات · الغسالات · المكيفات · أجهزة الطهي · المنزل الذكي",
+          "automotive": "OBD2 · أضواء التحذير · السيارات الكهربائية · الشحن · بطاريات 12V",
+          "discontinued": "قطع متوقفة · برامج ثابتة قديمة · أدلة · بدائل",
+          "petDevice": "مغذيات تلقائية · نوافير شرب · أطواق ذكية · كاميرات للحيوانات"
+        }
+      }
     },
     "partners": {
       "eyebrow": "خدمات مدفوعة من الفريق نفسه",
@@ -3906,7 +4298,35 @@
       "searchPlaceholder": "Модель, код ошибки или ключевое слово",
       "searchEmpty": "Ни одна запись не соответствует запросу.",
       "searchCount": "{count} записей",
-      "allCategories": "Все машины и программы"
+      "allCategories": "Все машины и программы",
+      "hub": {
+        "title": "Охват энциклопедии: девять разделов машин и программ",
+        "lede": "FIX WORLD охватывает всё, что может сломаться в программном обеспечении и технике, кроме живых существ. Девять разделов ниже — основные категории энциклопедии; на каждой карточке показаны относящиеся к ней ленты живого радара.",
+        "exclude": "Болезни, диагностика и назначения для людей и животных вне нашей сферы. Мы рассматриваем только неисправности и способы устранения для машин, программ и устройств.",
+        "connected": "Ленты живого радара",
+        "categories": {
+          "software": "Программное обеспечение",
+          "hardware": "Оборудование",
+          "machineTool": "Станки",
+          "factoryMachine": "Машины для производства",
+          "electronics": "Электроника",
+          "appliance": "Бытовая техника",
+          "automotive": "Автомобили",
+          "discontinued": "Архив снятых с производства товаров",
+          "petDevice": "Устройства для питомцев"
+        },
+        "sub": {
+          "software": "Операционные системы · браузеры · приложения · драйверы · обновления",
+          "hardware": "ПК · ноутбуки · периферия · принтеры · накопители",
+          "machineTool": "CNC · токарные · фрезерные · ПЛК · промышленные роботы",
+          "factoryMachine": "Компрессоры · насосы · котлы · чиллеры · термопластавтоматы · прессы",
+          "electronics": "Зарядные устройства · аккумуляторы · датчики · измерители",
+          "appliance": "Холодильники · стиральные машины · кондиционеры · кухня · умный дом",
+          "automotive": "OBD2 · сигнальные лампы · электромобили · зарядка · АКБ 12 В",
+          "discontinued": "Снятые с производства детали · старая прошивка · руководства · замены",
+          "petDevice": "Автокормушки · поилки · умные ошейники · камеры для питомцев"
+        }
+      }
     },
     "partners": {
       "eyebrow": "ПЛАТНЫЕ СЕРВИСЫ ТОЙ ЖЕ КОМАНДЫ",

@@ -85,12 +85,21 @@ Deferred, with the reason, in `data/radar/sources.json`: Fastly, FAA airworthine
 (403), Mozilla security advisories (no working feed path), NHTSA recalls (the free API needs a
 make/model query, so there is no rolling feed), nodejs.org (robots.txt disallows `/dist`).
 
-### Schedule
+### Schedule (verified 2026-12-24)
 
-`.github/workflows/fix-world-radar.yml` runs every four hours (`0 */4 * * *`, 6 runs a day),
-runs the unit tests, collects, and pushes the refreshed feed. If another commit lands between
-checkout and push, the job rebases onto `origin/main` and retries up to three times instead of
-failing. `workflow_dispatch` allows a manual run.
+`.github/workflows/fix-world-radar.yml` is the in-repo automated collector: daily cron
+`0 22 * * *` (07:00 KST), unit tests → collect → commit `data/radar/feed.json`, with rebase and
+up to three push retries, plus `workflow_dispatch`.
+
+**It is currently disabled.** The repository is private, so GitHub Actions draws on the free
+monthly minutes; those ran out and the workflow ended in 0-step failures on 2026-12-09..12-12,
+then was disabled (`disabled_manually`). Re-enabling it needs either available Actions minutes
+or a public repository — an owner decision, not something the site changes on its own.
+
+Until then the daily refresh is run by the workspace scheduled action
+`📡-멈춤-없는-레이더-3종-매일-갱신` (daily 05:20 KST). It runs `scripts/radar-collect.mjs`, commits
+only `data/radar/feed.json`, pushes to `main` and lets Cloudflare Workers Builds deploy it.
+Manual run: `npm run radar:collect`.
 
 ### Page
 
@@ -113,10 +122,21 @@ starts failing is visible in the feed's `sources[].status` rather than by silent
 
 ### Schedule
 
-`.github/workflows/fix-world-radar.yml` runs at 03:00 and 15:00 UTC (00:00 and 12:00 KST) and on
-manual dispatch: unit tests → collect → commit `data/radar/feed.json` with `contents: write`.
-If the GitHub App cannot create files under `.github/workflows/`, the same definition is stored
-at `docs/radar-workflow.yml` for the owner to copy in.
+See the Schedule section above: the in-repo workflow definition is `.github/workflows/fix-world-radar.yml`
+(disabled on 2026-12-12 after the private-repo Actions minutes ran out). The feed has been
+refreshed daily since 2026-12-15 by the workspace scheduled action instead.
+
+### Encyclopedia scope — 2026-12-24
+
+The owner fixed the scope: every fault in software, hardware, machine tools (CNC, lathe, milling,
+PLC, industrial robots), factory machines (compressor, pump, boiler, chiller, injection moulder,
+press), electronics, home appliances, cars (OBD2, warning lights, EVs), discontinued products and
+pet devices — and **not living things** (no human or animal disease, diagnosis or prescription).
+
+`lib/hub/taxonomy.ts` holds the nine top-level domains and maps each to the radar feed categories
+(`data/radar/feed.json`) and guide directories (`lib/content/blog-categories.ts`).
+`components/hub-taxonomy.tsx` renders the scope hub on `/[locale]/radar` and `/[locale]/fixes`;
+all visible text lives under `radar.hub.*` in `lib/translations.json` for the 15 locales.
 
 ### Adding a source
 
