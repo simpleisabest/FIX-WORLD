@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-27T01:11:03.840Z",
+  "generatedAt": "2026-12-27T20:45:18.866Z",
   "timezone": "UTC",
   "policy": {
     "retentionDays": 180,
@@ -15,7 +15,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:03.842Z",
+      "checkedAt": "2026-12-27T20:45:18.885Z",
       "itemCount": 6
     },
     {
@@ -26,7 +26,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:05.191Z",
+      "checkedAt": "2026-12-27T20:45:20.659Z",
       "itemCount": 6
     },
     {
@@ -37,7 +37,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:06.016Z",
+      "checkedAt": "2026-12-27T20:45:21.605Z",
       "itemCount": 0
     },
     {
@@ -48,7 +48,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:07.733Z",
+      "checkedAt": "2026-12-27T20:45:23.725Z",
       "itemCount": 0
     },
     {
@@ -59,7 +59,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:08.886Z",
+      "checkedAt": "2026-12-27T20:45:24.575Z",
       "itemCount": 6
     },
     {
@@ -70,7 +70,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:10.064Z",
+      "checkedAt": "2026-12-27T20:45:25.581Z",
       "itemCount": 6
     },
     {
@@ -81,7 +81,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:11.106Z",
+      "checkedAt": "2026-12-27T20:45:26.505Z",
       "itemCount": 6
     },
     {
@@ -92,7 +92,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:12.012Z",
+      "checkedAt": "2026-12-27T20:45:27.348Z",
       "itemCount": 6
     },
     {
@@ -103,7 +103,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:12.889Z",
+      "checkedAt": "2026-12-27T20:45:28.285Z",
       "itemCount": 6
     },
     {
@@ -114,7 +114,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:13.720Z",
+      "checkedAt": "2026-12-27T20:45:29.271Z",
       "itemCount": 2
     },
     {
@@ -125,7 +125,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Apple publishes this status JSON for the system status page; we keep service name, state, start time and the status page permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:14.770Z",
+      "checkedAt": "2026-12-27T20:45:30.037Z",
       "itemCount": 6
     },
     {
@@ -136,7 +136,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:15.536Z",
+      "checkedAt": "2026-12-27T20:45:30.972Z",
       "itemCount": 0
     },
     {
@@ -147,7 +147,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Google publishes this incident JSON for the status dashboard; we keep the incident description, window, state and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:16.313Z",
+      "checkedAt": "2026-12-27T20:45:31.800Z",
       "itemCount": 6
     },
     {
@@ -158,7 +158,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:17.090Z",
+      "checkedAt": "2026-12-27T20:45:32.630Z",
       "itemCount": 6
     },
     {
@@ -169,7 +169,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:17.973Z",
+      "checkedAt": "2026-12-27T20:45:33.461Z",
       "itemCount": 6
     },
     {
@@ -180,7 +180,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:18.904Z",
+      "checkedAt": "2026-12-27T20:45:34.510Z",
       "itemCount": 6
     },
     {
@@ -191,7 +191,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:20.310Z",
+      "checkedAt": "2026-12-27T20:45:36.349Z",
       "itemCount": 6
     },
     {
@@ -202,7 +202,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:21.326Z",
+      "checkedAt": "2026-12-27T20:45:37.297Z",
       "itemCount": 0
     },
     {
@@ -213,7 +213,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:22.190Z",
+      "checkedAt": "2026-12-27T20:45:38.303Z",
       "itemCount": 6
     },
     {
@@ -224,7 +224,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:23.261Z",
+      "checkedAt": "2026-12-27T20:45:39.256Z",
       "itemCount": 6
     },
     {
@@ -235,7 +235,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:24.088Z",
+      "checkedAt": "2026-12-27T20:45:40.399Z",
       "itemCount": 6
     },
     {
@@ -246,7 +246,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:24.988Z",
+      "checkedAt": "2026-12-27T20:45:41.321Z",
       "itemCount": 6
     },
     {
@@ -257,7 +257,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:26.130Z",
+      "checkedAt": "2026-12-27T20:45:42.412Z",
       "itemCount": 6
     },
     {
@@ -268,7 +268,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:27.389Z",
+      "checkedAt": "2026-12-27T20:45:43.761Z",
       "itemCount": 6
     },
     {
@@ -279,7 +279,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "kernel.org publishes this release feed for mirrors and readers; we keep the release name, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:28.538Z",
+      "checkedAt": "2026-12-27T20:45:45.533Z",
       "itemCount": 1
     },
     {
@@ -290,7 +290,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:29.310Z",
+      "checkedAt": "2026-12-27T20:45:46.305Z",
       "itemCount": 4
     },
     {
@@ -301,7 +301,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:30.348Z",
+      "checkedAt": "2026-12-27T20:45:47.264Z",
       "itemCount": 6
     },
     {
@@ -312,7 +312,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official release blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:31.279Z",
+      "checkedAt": "2026-12-27T20:45:48.128Z",
       "itemCount": 6
     },
     {
@@ -323,7 +323,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official project blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:32.833Z",
+      "checkedAt": "2026-12-27T20:45:49.437Z",
       "itemCount": 0
     },
     {
@@ -334,7 +334,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official project blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:34.342Z",
+      "checkedAt": "2026-12-27T20:45:50.421Z",
       "itemCount": 6
     },
     {
@@ -345,7 +345,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official platform blog feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:36.152Z",
+      "checkedAt": "2026-12-27T20:45:51.788Z",
       "itemCount": 6
     },
     {
@@ -356,7 +356,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official developer news feed; we keep the post title, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:37.576Z",
+      "checkedAt": "2026-12-27T20:45:53.143Z",
       "itemCount": 6
     },
     {
@@ -367,7 +367,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:39.084Z",
+      "checkedAt": "2026-12-27T20:45:54.380Z",
       "itemCount": 2
     },
     {
@@ -378,7 +378,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:40.086Z",
+      "checkedAt": "2026-12-27T20:45:55.411Z",
       "itemCount": 0
     },
     {
@@ -389,7 +389,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:40.971Z",
+      "checkedAt": "2026-12-27T20:45:56.235Z",
       "itemCount": 3
     },
     {
@@ -400,7 +400,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:42.067Z",
+      "checkedAt": "2026-12-27T20:45:57.424Z",
       "itemCount": 4
     },
     {
@@ -411,7 +411,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:43.033Z",
+      "checkedAt": "2026-12-27T20:45:58.321Z",
       "itemCount": 0
     },
     {
@@ -422,7 +422,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:43.962Z",
+      "checkedAt": "2026-12-27T20:45:59.197Z",
       "itemCount": 6
     },
     {
@@ -433,7 +433,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:44.932Z",
+      "checkedAt": "2026-12-27T20:46:00.049Z",
       "itemCount": 2
     },
     {
@@ -444,7 +444,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:45.847Z",
+      "checkedAt": "2026-12-27T20:46:00.998Z",
       "itemCount": 0
     },
     {
@@ -455,7 +455,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:47.046Z",
+      "checkedAt": "2026-12-27T20:46:02.081Z",
       "itemCount": 6
     },
     {
@@ -466,7 +466,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official government advisory feed; we keep the advisory title, identifier, date and permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:47.808Z",
+      "checkedAt": "2026-12-27T20:46:02.943Z",
       "itemCount": 6
     },
     {
@@ -477,7 +477,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:48.549Z",
+      "checkedAt": "2026-12-27T20:46:03.680Z",
       "itemCount": 2
     },
     {
@@ -488,7 +488,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:49.642Z",
+      "checkedAt": "2026-12-27T20:46:04.607Z",
       "itemCount": 0
     },
     {
@@ -499,7 +499,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:50.639Z",
+      "checkedAt": "2026-12-27T20:46:05.552Z",
       "itemCount": 5
     },
     {
@@ -510,7 +510,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text. Pre-release builds are read too because this maker publishes its firmware only as pre-releases.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:51.571Z",
+      "checkedAt": "2026-12-27T20:46:06.410Z",
       "itemCount": 3
     },
     {
@@ -521,7 +521,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text. Pre-release builds are read too because this maker publishes its firmware only as pre-releases.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:53.319Z",
+      "checkedAt": "2026-12-27T20:46:07.902Z",
       "itemCount": 5
     },
     {
@@ -532,7 +532,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:54.281Z",
+      "checkedAt": "2026-12-27T20:46:08.834Z",
       "itemCount": 1
     },
     {
@@ -543,7 +543,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text. Pre-release builds are read too because this maker publishes its firmware only as pre-releases.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:55.337Z",
+      "checkedAt": "2026-12-27T20:46:09.708Z",
       "itemCount": 6
     },
     {
@@ -554,7 +554,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:56.296Z",
+      "checkedAt": "2026-12-27T20:46:10.699Z",
       "itemCount": 6
     },
     {
@@ -565,7 +565,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Status page feed is published for readers and RSS clients; we keep the headline, state, time and permalink only, never the body.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:57.225Z",
+      "checkedAt": "2026-12-27T20:46:11.672Z",
       "itemCount": 6
     },
     {
@@ -576,7 +576,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Public release channel on the GitHub API; we keep the release title, tag date and HTML permalink only, never release notes text.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:58.439Z",
+      "checkedAt": "2026-12-27T20:46:12.816Z",
       "itemCount": 4
     },
     {
@@ -587,7 +587,7 @@
       "robotsResult": "robots.txt checked with the collector's user agent on 2026-12-08; the feed URL is allowed.",
       "termsNote": "Official exploited-vulnerability catalogue; we keep the CVE id, vendor/product, date added and NVD permalink only.",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:11:59.477Z",
+      "checkedAt": "2026-12-27T20:46:13.740Z",
       "itemCount": 6
     }
   ],
@@ -741,6 +741,21 @@
       "publishedAt": "2026-12-09T00:37:00.000Z",
       "firstSeen": "2026-12-09",
       "updatedAt": "2026-12-09T00:37:00.000Z"
+    },
+    {
+      "id": "4952b10b6118695e",
+      "source": "anthropic-status",
+      "publisher": "Anthropic",
+      "category": "ai",
+      "kind": "incident",
+      "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+      "status": "resolved",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-12-27T13:14:16.000Z",
+      "firstSeen": "2026-12-27",
+      "updatedAt": "2026-12-27T13:14:16.000Z"
     },
     {
       "id": "7d85ff02ce2cb625",
@@ -1238,21 +1253,6 @@
       "updatedAt": "2026-12-02T18:58:27.000Z"
     },
     {
-      "id": "3c2c33711cec3dff",
-      "source": "anthropic-status",
-      "publisher": "Anthropic",
-      "category": "ai",
-      "kind": "incident",
-      "title": "Delays in the arrival of purchased Claude credits",
-      "url": "https://status.claude.com/incidents/fm226sc92blq",
-      "status": "resolved",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-12-02T05:10:19.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-12-02T05:10:19.000Z"
-    },
-    {
       "id": "dd14959f03153ab4",
       "source": "vercel-status",
       "publisher": "Vercel",
@@ -1718,6 +1718,66 @@
       "updatedAt": "2026-07-14T20:24:18.000Z"
     },
     {
+      "id": "22c37c8e83185130",
+      "source": "supabase-status",
+      "publisher": "Supabase",
+      "category": "cloud",
+      "kind": "incident",
+      "title": "Customer Login Issues",
+      "url": "https://status.supabase.com//incidents/01MAW7MQ44VZY83863VYA4Y06N",
+      "status": "notice",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-12-27T19:02:30.000Z",
+      "firstSeen": "2026-12-27",
+      "updatedAt": "2026-12-27T19:02:30.000Z"
+    },
+    {
+      "id": "b8dc43b2062de316",
+      "source": "supabase-status",
+      "publisher": "Supabase",
+      "category": "cloud",
+      "kind": "incident",
+      "title": "Free Projects failed to restore from idle or paused for some users",
+      "url": "https://status.supabase.com//incidents/01MAVFEPVR4XFCJBSM1VV12RW1",
+      "status": "notice",
+      "severity": "incident",
+      "lang": "en",
+      "publishedAt": "2026-12-27T06:59:00.000Z",
+      "firstSeen": "2026-12-27",
+      "updatedAt": "2026-12-27T06:59:00.000Z"
+    },
+    {
+      "id": "e22406dc98990898",
+      "source": "meshtastic-releases",
+      "publisher": "Meshtastic",
+      "category": "outdoor",
+      "kind": "update",
+      "title": "firmware Meshtastic Firmware 2.8.4.518d1da Alpha",
+      "url": "https://github.com/meshtastic/firmware/releases/tag/v2.8.4.518d1da",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-27T04:51:35.000Z",
+      "firstSeen": "2026-12-27",
+      "updatedAt": "2026-12-27T04:51:35.000Z"
+    },
+    {
+      "id": "3cf9582ce7581325",
+      "source": "debian-security",
+      "publisher": "Debian",
+      "category": "os",
+      "kind": "update",
+      "title": "DSA-6733-1 emacs - security update",
+      "url": "https://lists.debian.org/debian-security-announce/2026/msg00657.html",
+      "status": "notice",
+      "severity": "update",
+      "lang": "en",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "firstSeen": "2026-12-27",
+      "updatedAt": "2026-12-27T00:00:00.000Z"
+    },
+    {
       "id": "ae265ef09188483d",
       "source": "unity-status",
       "publisher": "Unity",
@@ -1768,7 +1828,7 @@
       "publisher": "Meshtastic",
       "category": "outdoor",
       "kind": "update",
-      "title": "firmware Meshtastic Firmware 2.8.4.24904d0 Alpha",
+      "title": "firmware Meshtastic Firmware 2.8.4.24904d0 Alpha (Revoked)",
       "url": "https://github.com/meshtastic/firmware/releases/tag/v2.8.4.24904d0",
       "status": "notice",
       "severity": "update",
@@ -2234,36 +2294,6 @@
       "updatedAt": "2026-12-21T16:51:56.000Z"
     },
     {
-      "id": "41ad51097e4da977",
-      "source": "supabase-status",
-      "publisher": "Supabase",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Maintenance: Scheduled Maintenance for Shared Pooler in eu-north-1 and eu-west-3",
-      "url": "https://status.supabase.com//incidents/01MACR3S7WGENMP00V8FY0YZKD",
-      "status": "notice",
-      "severity": "maintenance",
-      "lang": "en",
-      "publishedAt": "2026-12-21T16:49:16.000Z",
-      "firstSeen": "2026-12-21",
-      "updatedAt": "2026-12-21T16:49:16.000Z"
-    },
-    {
-      "id": "5fcfe41dce36f519",
-      "source": "supabase-status",
-      "publisher": "Supabase",
-      "category": "cloud",
-      "kind": "incident",
-      "title": "Errors while connecting to projects in eu-west-1 on 21 December",
-      "url": "https://status.supabase.com//incidents/01MAFX82HQ07TBWW25NMMNW6B4",
-      "status": "notice",
-      "severity": "incident",
-      "lang": "en",
-      "publishedAt": "2026-12-21T04:30:00.000Z",
-      "firstSeen": "2026-12-23",
-      "updatedAt": "2026-12-21T04:30:00.000Z"
-    },
-    {
       "id": "848d4c1765da5967",
       "source": "openwrt-releases",
       "publisher": "OpenWrt",
@@ -2277,21 +2307,6 @@
       "publishedAt": "2026-12-21T02:14:09.000Z",
       "firstSeen": "2026-12-21",
       "updatedAt": "2026-12-21T02:14:09.000Z"
-    },
-    {
-      "id": "808ac8c9c743743a",
-      "source": "debian-security",
-      "publisher": "Debian",
-      "category": "os",
-      "kind": "update",
-      "title": "DSA-6728-1 webkit2gtk - security update",
-      "url": "https://lists.debian.org/debian-security-announce/2026/msg00651.html",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "firstSeen": "2026-12-23",
-      "updatedAt": "2026-12-21T00:00:00.000Z"
     },
     {
       "id": "b54290a8a8f974ee",
@@ -3854,21 +3869,6 @@
       "publishedAt": "2026-09-14T22:31:02.000Z",
       "firstSeen": "2026-12-07",
       "updatedAt": "2026-09-14T22:31:02.000Z"
-    },
-    {
-      "id": "d74f447c355b7f87",
-      "source": "meshtastic-releases",
-      "publisher": "Meshtastic",
-      "category": "outdoor",
-      "kind": "update",
-      "title": "firmware Meshtastic Firmware 2.8.0.47db0e3 Alpha (Revoked)",
-      "url": "https://github.com/meshtastic/firmware/releases/tag/v2.8.0.47db0e3",
-      "status": "notice",
-      "severity": "update",
-      "lang": "en",
-      "publishedAt": "2026-09-01T10:56:13.000Z",
-      "firstSeen": "2026-12-07",
-      "updatedAt": "2026-09-01T10:56:13.000Z"
     },
     {
       "id": "897ca5f640da5bdf",
