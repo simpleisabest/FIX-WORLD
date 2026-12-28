@@ -25,6 +25,10 @@ export default {
     const response = await (openNextWorker as Worker).fetch(request, env, ctx);
     const headers = new Headers(response.headers);
     headers.set("strict-transport-security", HSTS);
+    headers.set("x-content-type-options", "nosniff");
+    headers.set("x-frame-options", "SAMEORIGIN");
+    headers.set("referrer-policy", "strict-origin-when-cross-origin");
+    headers.set("permissions-policy", "geolocation=(), camera=(), microphone=()");
 
     // 공개 HTML 문서만 공용 캐시에 태운다. 로그인·개인화 응답(set-cookie)은 그대로 둔다.
     const contentType = headers.get("content-type") ?? "";
